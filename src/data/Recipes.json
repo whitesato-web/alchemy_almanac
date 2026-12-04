@@ -2914,5 +2914,43 @@
     ],
     "outputKeywords": [],
     "fullEffect": "Synthesized from 4 master components. Permanently shatters petrification curses across an entire area, fully restoring flesh and life."
+  },
+  {
+    "id": "rec-holy-water",
+    "name": "Holy Water",
+    "pdfName": "Holy Water",
+    "type": "Potion",
+    "tableName": "Standard Recipes",
+    "tool": "Alchemist's supplies",
+    "outputType": "potion",
+    "rarity": "Uncommon",
+    "requiredKeywords": [
+      "Water",
+      "Radiant",
+      "Protection",
+      "Life"
+    ],
+    "outputKeywords": [],
+    "fullEffect": "As an Action, hurl a vial up to 20 feet. Undead and fiends in the impact area take 2d6 radiant damage, or half with a successful DC 13 Dexterity save."
+  },
+  {
+    "id": "rec-vampirism-cure",
+    "name": "Vampirism Cure",
+    "pdfName": "Vampirism Cure",
+    "type": "Potion",
+    "tableName": "Standard Recipes",
+    "tool": "Alchemist's supplies",
+    "outputType": "potion",
+    "rarity": "Rare",
+    "requiredKeywords": [
+      "Life",
+      "Radiant",
+      "Necrotic",
+      "Transformation",
+      "Protection",
+      "Arcane"
+    ],
+    "outputKeywords": [],
+    "fullEffect": "Cures vampirism and removes vampiric compulsions, sunlight sensitivity, and blood dependency. It can stabilize a newly transformed creature, but cannot restore a vampire destroyed or dead before treatment begins."
   }
 ]
