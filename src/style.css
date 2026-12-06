@@ -429,7 +429,7 @@ h3 { font-size: 18px; }
 .inventory-entry > summary .item-quantity { grid-column: 3; }
 .inventory-entry-details { padding: 3px 12px 12px 28px; }
 .inventory-entry-details .item-note + .item-note { margin-top: 4px; }
-.inventory-entry-details .button { margin-top: 7px; }
+.inventory-quantity-controls { display: flex; gap: 6px; margin-top: 7px; }
 .item-card {
   display: flex;
   align-items: center;

@@ -66,3 +66,23 @@ test('crafted inventory profiles synchronize by ID or unique recipe name', () =>
 	assert.deepEqual(result.map(item => item.keywords), [['Restore'], ['Restore']]);
 	assert.equal(synchronizeCraftedInventory(result, recipes), result);
 });
+
+test('crafted inventory synchronizes output tags from its recipe', () => {
+	const result = synchronizeCraftedInventory([{
+		name: 'Tanglefoot Bag',
+		recipeId: 'tanglefoot',
+		category: 'concoction',
+		crafted: true,
+		outputType: 'Potion',
+		isIntermediate: false,
+		keywords: ['Life']
+	}], [{
+		id: 'tanglefoot',
+		name: 'Tanglefoot Bag',
+		outputType: 'Throwable',
+		outputKeywords: ['Life']
+	}]);
+
+	assert.equal(result[0].outputType, 'Throwable');
+	assert.equal(result[0].isIntermediate, false);
+});
