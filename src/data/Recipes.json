@@ -2973,5 +2973,21 @@
     ],
     "outputKeywords": [],
     "fullEffect": "The imbiber or a creature splashed by a thrown vial in a 5-foot area is affected as by the Sleep spell. Roll 5d8 to determine the creature hit points affected, starting with the lowest-current-hit-points creature. Affected creatures fall unconscious for 1 minute or until damaged or shaken awake. Constructs and undead are unaffected."
+  },
+  {
+    "id": "rec-sleep-bomb",
+    "name": "Sleep Bomb",
+    "pdfName": "Sleep Bomb",
+    "type": "Bomb",
+    "tableName": "Standard Recipes",
+    "tool": "Alchemist's supplies",
+    "outputType": "Potion",
+    "rarity": "Common",
+    "requiredKeywords": [
+      "Mind",
+      "Air"
+    ],
+    "outputKeywords": [],
+    "fullEffect": "As an action, you can throw this glass vial up to 30 feet, shattering it on impact and releasing a 10-foot-radius cloud of silvery, soporific mist. Roll 5d8; the total is how many hit points of creatures this vapor can affect. Creatures within the area are affected in ascending order of their current hit points (ignoring unconscious creatures). Starting with the creature that has the lowest current hit points, each creature affected by this vapor falls unconscious for 1 minute, until the sleeper takes damage, or until someone uses an action to shake or slap the sleeper awake. Subtract each creature's hit points from the total before moving on to the creature with the next lowest hit points. A creature's hit points must be equal to or less than the remaining total for that creature to be affected. Undead and creatures immune to being charmed aren't affected by this vapor."
   }
 ]

@@ -11,7 +11,7 @@ const readCatalog = async name => JSON.parse(
 
 test('Flora catalog covers each d20 result for all eight PDF terrains', async () => {
 	const flora = await readCatalog('Flora.json');
-	const categories = new Set(['Water', 'Fire', 'Earth', 'Air', 'Life', 'Shadow']);
+	const categories = new Set(['Water', 'Fire', 'Earth', 'Air', 'Life', 'Shadow', 'Mind']);
 	assert.equal(flora.length, 8);
 	for (const table of flora) {
 		assert.equal(table.entries.length, 6);
