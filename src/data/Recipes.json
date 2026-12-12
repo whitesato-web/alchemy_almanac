@@ -2952,5 +2952,26 @@
     ],
     "outputKeywords": [],
     "fullEffect": "Cures vampirism and removes vampiric compulsions, sunlight sensitivity, and blood dependency. It can stabilize a newly transformed creature, but cannot restore a vampire destroyed or dead before treatment begins."
+  },
+  {
+    "id": "rec-sleep-potion",
+    "name": "Potion of Sleep",
+    "pdfName": "Potion of Sleep",
+    "type": "Potion",
+    "tableName": "Standard Recipes",
+    "tool": "Alchemist's supplies",
+    "outputType": "potion",
+    "rarity": "Uncommon",
+    "relations": [
+      "Sleep"
+    ],
+    "requiredKeywords": [
+      "Mind",
+      "Shadow",
+      "Necrotic",
+      "Life"
+    ],
+    "outputKeywords": [],
+    "fullEffect": "The imbiber or a creature splashed by a thrown vial in a 5-foot area is affected as by the Sleep spell. Roll 5d8 to determine the creature hit points affected, starting with the lowest-current-hit-points creature. Affected creatures fall unconscious for 1 minute or until damaged or shaken awake. Constructs and undead are unaffected."
   }
 ]
