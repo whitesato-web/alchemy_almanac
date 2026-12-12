@@ -32,11 +32,13 @@ export function synchronizeRecipeCatalog(savedRecipes, catalogRecipes) {
 		if (!catalogRecipe) return saved;
 		if (saved.name === catalogRecipe.name &&
 			profile(saved) === profile(catalogRecipe) &&
-			outputProfile(saved) === outputProfile(catalogRecipe)) return saved;
+			outputProfile(saved) === outputProfile(catalogRecipe) &&
+			(!catalogRecipe.outputType || saved.outputType === catalogRecipe.outputType)) return saved;
 		changed = true;
 		return {
 			...saved,
 			name: catalogRecipe.name,
+			...(catalogRecipe.outputType ? { outputType: catalogRecipe.outputType } : {}),
 			requiredKeywords: [...catalogRecipe.requiredKeywords],
 			outputKeywords: getRecipeOutputKeywords(catalogRecipe)
 		};
@@ -65,18 +67,30 @@ export function synchronizeCraftedInventory(inventory, recipes) {
 	}
 	let changed = false;
 	const synchronized = inventory.map(item => {
-		const crafted = item.crafted ||
+		const crafted = item.crafted || item.isIntermediate ||
 			normalize(item.category || item.Category) === 'concoction' ||
 			normalize(item.source || item.Source) === 'craft' ||
 			normalize(item.type || item.Type) === 'potion';
-		if (!crafted || item.isIntermediate) return item;
+		if (!crafted) return item;
 		const namedRecipes = recipesByName.get(normalize(item.name || item.Name));
 		const recipe = recipesById.get(item.recipeId) ||
 			(namedRecipes?.length === 1 ? namedRecipes[0] : undefined);
-		if (!recipe || normalizeKeywords(item.keywords).join('|') ===
-			normalizeKeywords(recipe.outputKeywords).join('|')) return item;
+		if (!recipe) return item;
+		const outputNeedsSync = Boolean(recipe.outputType) &&
+			(item.outputType !== recipe.outputType ||
+				Boolean(item.isIntermediate) !== (recipe.outputType === 'Intermediate'));
+		const keywordsNeedSync = normalizeKeywords(item.keywords).join('|') !==
+			normalizeKeywords(recipe.outputKeywords).join('|');
+		if (!outputNeedsSync && !keywordsNeedSync) return item;
 		changed = true;
-		return { ...item, keywords: [...recipe.outputKeywords] };
+		return {
+			...item,
+			...(recipe.outputType ? {
+				outputType: recipe.outputType,
+				isIntermediate: recipe.outputType === 'Intermediate'
+			} : {}),
+			...(keywordsNeedSync ? { keywords: [...recipe.outputKeywords] } : {})
+		};
 	});
 	return changed ? synchronized : inventory;
 }

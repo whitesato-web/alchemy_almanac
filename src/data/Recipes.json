@@ -6,7 +6,7 @@
     "type": "herbalAlchemy",
     "tableName": "Herbal Alchemy",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Throwable",
     "rarity": "Common",
     "requiredKeywords": [
       "Acid",
@@ -22,7 +22,7 @@
     "type": "herbalAlchemy",
     "tableName": "Herbal Alchemy",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Throwable",
     "rarity": "Common",
     "requiredKeywords": [
       "Acid",
@@ -39,7 +39,7 @@
     "type": "herbalAlchemy",
     "tableName": "Herbal Alchemy",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Throwable",
     "rarity": "Common",
     "requiredKeywords": [
       "Acid",
@@ -56,7 +56,7 @@
     "type": "herbalAlchemy",
     "tableName": "Herbal Alchemy",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Throwable",
     "rarity": "Common",
     "requiredKeywords": [
       "Fire",
@@ -72,7 +72,7 @@
     "type": "herbalAlchemy",
     "tableName": "Herbal Alchemy",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Common",
     "requiredKeywords": [
       "Fire",
@@ -88,7 +88,7 @@
     "type": "herbalAlchemy",
     "tableName": "Herbal Alchemy",
     "tool": "Herbalism kit",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Common",
     "requiredKeywords": [
       "Life",
@@ -104,7 +104,7 @@
     "type": "herbalAlchemy",
     "tableName": "Herbal Alchemy",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Common",
     "requiredKeywords": [
       "Mind",
@@ -120,7 +120,7 @@
     "type": "herbalAlchemy",
     "tableName": "Herbal Alchemy",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Uncommon",
     "requiredKeywords": [
       "Fire",
@@ -138,7 +138,7 @@
     "type": "herbalAlchemy",
     "tableName": "Herbal Alchemy",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Uncommon",
     "requiredKeywords": [
       "Earth",
@@ -156,7 +156,7 @@
     "type": "herbalAlchemy",
     "tableName": "Herbal Alchemy",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Throwable",
     "rarity": "Common",
     "requiredKeywords": [
       "Earth",
@@ -172,7 +172,7 @@
     "type": "herbalAlchemy",
     "tableName": "Herbal Alchemy",
     "tool": "Herbalism kit",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Common",
     "requiredKeywords": [
       "Earth",
@@ -188,7 +188,7 @@
     "type": "herbalAlchemy",
     "tableName": "Herbal Alchemy",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Uncommon",
     "requiredKeywords": [
       "Fire",
@@ -206,7 +206,7 @@
     "type": "herbalAlchemy",
     "tableName": "Herbal Alchemy",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Common",
     "requiredKeywords": [
       "Life",
@@ -222,7 +222,7 @@
     "type": "herbalAlchemy",
     "tableName": "Herbal Alchemy",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Uncommon",
     "requiredKeywords": [
       "Air",
@@ -240,7 +240,7 @@
     "type": "herbalAlchemy",
     "tableName": "Herbal Alchemy",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Uncommon",
     "requiredKeywords": [
       "Fire",
@@ -258,7 +258,7 @@
     "type": "herbalAlchemy",
     "tableName": "Herbal Alchemy",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Common",
     "requiredKeywords": [
       "Fire",
@@ -274,7 +274,7 @@
     "type": "herbalAlchemy",
     "tableName": "Herbal Alchemy",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Uncommon",
     "requiredKeywords": [
       "Water",
@@ -292,7 +292,7 @@
     "type": "herbalAlchemy",
     "tableName": "Herbal Alchemy",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Very Rare",
     "requiredKeywords": [
       "Air",
@@ -314,7 +314,7 @@
     "type": "herbalAlchemy",
     "tableName": "Herbal Alchemy",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Uncommon",
     "requiredKeywords": [
       "Water",
@@ -332,7 +332,7 @@
     "type": "herbalAlchemy",
     "tableName": "Herbal Alchemy",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Common",
     "requiredKeywords": [
       "Life",
@@ -348,7 +348,7 @@
     "type": "herbalAlchemy",
     "tableName": "Herbal Alchemy",
     "tool": "Herbalism kit",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Common",
     "requiredKeywords": [
       "Water",
@@ -364,7 +364,7 @@
     "type": "herbalAlchemy",
     "tableName": "Herbal Alchemy",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Uncommon",
     "requiredKeywords": [
       "Water",
@@ -382,7 +382,7 @@
     "type": "herbalAlchemy",
     "tableName": "Herbal Alchemy",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Rare",
     "requiredKeywords": [
       "Water",
@@ -402,7 +402,7 @@
     "type": "herbalAlchemy",
     "tableName": "Herbal Alchemy",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Very Rare",
     "requiredKeywords": [
       "Water",
@@ -424,7 +424,7 @@
     "type": "herbalAlchemy",
     "tableName": "Herbal Alchemy",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Common",
     "requiredKeywords": [
       "Water",
@@ -440,7 +440,7 @@
     "type": "herbalAlchemy",
     "tableName": "Herbal Alchemy",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Uncommon",
     "requiredKeywords": [
       "Fire",
@@ -458,7 +458,7 @@
     "type": "herbalAlchemy",
     "tableName": "Herbal Alchemy",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Very Rare",
     "requiredKeywords": [
       "Life",
@@ -480,7 +480,7 @@
     "type": "herbalAlchemy",
     "tableName": "Herbal Alchemy",
     "tool": "Herbalism kit",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Common",
     "requiredKeywords": [
       "Earth",
@@ -496,7 +496,7 @@
     "type": "herbalAlchemy",
     "tableName": "Herbal Alchemy",
     "tool": "Herbalism kit",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Uncommon",
     "requiredKeywords": [
       "Water",
@@ -514,7 +514,7 @@
     "type": "herbalAlchemy",
     "tableName": "Herbal Alchemy",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Uncommon",
     "requiredKeywords": [
       "Life",
@@ -532,7 +532,7 @@
     "type": "herbalAlchemy",
     "tableName": "Herbal Alchemy",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Uncommon",
     "requiredKeywords": [
       "Necrotic",
@@ -550,7 +550,7 @@
     "type": "herbalAlchemy",
     "tableName": "Herbal Alchemy",
     "tool": "Herbalism kit",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Common",
     "requiredKeywords": [
       "Earth",
@@ -566,7 +566,7 @@
     "type": "herbalAlchemy",
     "tableName": "Herbal Alchemy",
     "tool": "Herbalism kit",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Uncommon",
     "requiredKeywords": [
       "Water",
@@ -584,7 +584,7 @@
     "type": "herbalAlchemy",
     "tableName": "Herbal Alchemy",
     "tool": "Herbalism kit",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Uncommon",
     "requiredKeywords": [
       "Water",
@@ -602,7 +602,7 @@
     "type": "herbalAlchemy",
     "tableName": "Herbal Alchemy",
     "tool": "Herbalism kit",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Uncommon",
     "requiredKeywords": [
       "Life",
@@ -620,7 +620,7 @@
     "type": "herbalAlchemy",
     "tableName": "Herbal Alchemy",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Common",
     "requiredKeywords": [
       "Earth",
@@ -636,7 +636,7 @@
     "type": "herbalAlchemy",
     "tableName": "Herbal Alchemy",
     "tool": "Herbalism kit",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Uncommon",
     "requiredKeywords": [
       "Earth",
@@ -654,7 +654,7 @@
     "type": "herbalAlchemy",
     "tableName": "Herbal Alchemy",
     "tool": "Herbalism kit",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Common",
     "requiredKeywords": [
       "Earth",
@@ -670,7 +670,7 @@
     "type": "herbalAlchemy",
     "tableName": "Herbal Alchemy",
     "tool": "Herbalism kit",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Rare",
     "requiredKeywords": [
       "Air",
@@ -690,7 +690,7 @@
     "type": "herbalAlchemy",
     "tableName": "Herbal Alchemy",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Common",
     "requiredKeywords": [
       "Earth",
@@ -706,7 +706,7 @@
     "type": "herbalAlchemy",
     "tableName": "Herbal Alchemy",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Rare",
     "requiredKeywords": [
       "Earth",
@@ -726,7 +726,7 @@
     "type": "herbalAlchemy",
     "tableName": "Herbal Alchemy",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Rare",
     "requiredKeywords": [
       "Water",
@@ -746,7 +746,7 @@
     "type": "herbalAlchemy",
     "tableName": "Herbal Alchemy",
     "tool": "Herbalism kit",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Common",
     "requiredKeywords": [
       "Water",
@@ -762,7 +762,7 @@
     "type": "herbalAlchemy",
     "tableName": "Herbal Alchemy",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Rare",
     "requiredKeywords": [
       "Fire",
@@ -782,7 +782,7 @@
     "type": "herbalAlchemy",
     "tableName": "Herbal Alchemy",
     "tool": "Herbalism kit",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Uncommon",
     "requiredKeywords": [
       "Fire",
@@ -800,7 +800,7 @@
     "type": "herbalAlchemy",
     "tableName": "Herbal Alchemy",
     "tool": "Herbalism kit",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Common",
     "requiredKeywords": [
       "Life",
@@ -816,7 +816,7 @@
     "type": "herbalAlchemy",
     "tableName": "Herbal Alchemy",
     "tool": "Herbalism kit",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Uncommon",
     "requiredKeywords": [
       "Life",
@@ -834,7 +834,7 @@
     "type": "herbalAlchemy",
     "tableName": "Herbal Alchemy",
     "tool": "Herbalism kit",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Rare",
     "requiredKeywords": [
       "Life",
@@ -854,7 +854,7 @@
     "type": "herbalAlchemy",
     "tableName": "Herbal Alchemy",
     "tool": "Herbalism kit",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Very Rare",
     "requiredKeywords": [
       "Life",
@@ -876,7 +876,7 @@
     "type": "herbalAlchemy",
     "tableName": "Herbal Alchemy",
     "tool": "Herbalism kit",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Rare",
     "requiredKeywords": [
       "Fire",
@@ -896,7 +896,7 @@
     "type": "herbalAlchemy",
     "tableName": "Herbal Alchemy",
     "tool": "Herbalism kit",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Common",
     "requiredKeywords": [
       "Fire",
@@ -912,7 +912,7 @@
     "type": "herbalAlchemy",
     "tableName": "Herbal Alchemy",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Very Rare",
     "requiredKeywords": [
       "Water",
@@ -934,7 +934,7 @@
     "type": "herbalAlchemy",
     "tableName": "Herbal Alchemy",
     "tool": "Herbalism kit",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Uncommon",
     "requiredKeywords": [
       "Air",
@@ -952,7 +952,7 @@
     "type": "herbalAlchemy",
     "tableName": "Herbal Alchemy",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Rare",
     "requiredKeywords": [
       "Fire",
@@ -972,7 +972,7 @@
     "type": "herbalAlchemy",
     "tableName": "Herbal Alchemy",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Uncommon",
     "requiredKeywords": [
       "Earth",
@@ -990,7 +990,7 @@
     "type": "herbalAlchemy",
     "tableName": "Herbal Alchemy",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Very Rare",
     "requiredKeywords": [
       "Fire",
@@ -1012,7 +1012,7 @@
     "type": "herbalAlchemy",
     "tableName": "Herbal Alchemy",
     "tool": "Herbalism kit",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Uncommon",
     "requiredKeywords": [
       "Water",
@@ -1030,7 +1030,7 @@
     "type": "herbalAlchemy",
     "tableName": "Herbal Alchemy",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Common",
     "requiredKeywords": [
       "Air",
@@ -1046,7 +1046,7 @@
     "type": "herbalAlchemy",
     "tableName": "Herbal Alchemy",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Uncommon",
     "requiredKeywords": [
       "Fire",
@@ -1064,7 +1064,7 @@
     "type": "herbalAlchemy",
     "tableName": "Herbal Alchemy",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Rare",
     "requiredKeywords": [
       "Earth",
@@ -1084,7 +1084,7 @@
     "type": "herbalAlchemy",
     "tableName": "Herbal Alchemy",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Rare",
     "requiredKeywords": [
       "Air",
@@ -1104,7 +1104,7 @@
     "type": "herbalAlchemy",
     "tableName": "Herbal Alchemy",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Uncommon",
     "requiredKeywords": [
       "Water",
@@ -1122,7 +1122,7 @@
     "type": "herbalAlchemy",
     "tableName": "Herbal Alchemy",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Uncommon",
     "requiredKeywords": [
       "Life",
@@ -1140,7 +1140,7 @@
     "type": "herbalAlchemy",
     "tableName": "Herbal Alchemy",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Uncommon",
     "requiredKeywords": [
       "Necrotic",
@@ -1158,7 +1158,7 @@
     "type": "herbalAlchemy",
     "tableName": "Herbal Alchemy",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Uncommon",
     "requiredKeywords": [
       "Earth",
@@ -1176,7 +1176,7 @@
     "type": "herbalAlchemy",
     "tableName": "Herbal Alchemy",
     "tool": "Herbalism kit",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Common",
     "requiredKeywords": [
       "Life",
@@ -1193,7 +1193,7 @@
     "type": "herbalAlchemy",
     "tableName": "Herbal Alchemy",
     "tool": "Herbalism kit",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Common",
     "requiredKeywords": [
       "Life",
@@ -1210,7 +1210,7 @@
     "type": "herbalAlchemy",
     "tableName": "Herbal Alchemy",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Uncommon",
     "requiredKeywords": [
       "Fire",
@@ -1228,7 +1228,7 @@
     "type": "herbalAlchemy",
     "tableName": "Herbal Alchemy",
     "tool": "Herbalism kit",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Rare",
     "requiredKeywords": [
       "Water",
@@ -1248,7 +1248,7 @@
     "type": "herbalAlchemy",
     "tableName": "Herbal Alchemy",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Uncommon",
     "requiredKeywords": [
       "Fire",
@@ -1266,7 +1266,7 @@
     "type": "herbalAlchemy",
     "tableName": "Herbal Alchemy",
     "tool": "Herbalism kit",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Rare",
     "requiredKeywords": [
       "Fire",
@@ -1286,7 +1286,7 @@
     "type": "herbalAlchemy",
     "tableName": "Herbal Alchemy",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Common",
     "requiredKeywords": [
       "Water",
@@ -1303,7 +1303,7 @@
     "type": "herbalAlchemy",
     "tableName": "Herbal Alchemy",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Very Rare",
     "requiredKeywords": [
       "Fire",
@@ -1325,7 +1325,7 @@
     "type": "herbalAlchemy",
     "tableName": "Herbal Alchemy",
     "tool": "Herbalism kit",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Common",
     "requiredKeywords": [
       "Fire",
@@ -1341,7 +1341,7 @@
     "type": "herbalAlchemy",
     "tableName": "Herbal Alchemy",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Uncommon",
     "requiredKeywords": [
       "Water",
@@ -1359,7 +1359,7 @@
     "type": "herbalAlchemy",
     "tableName": "Herbal Alchemy",
     "tool": "Herbalism kit",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Uncommon",
     "requiredKeywords": [
       "Water",
@@ -1377,7 +1377,7 @@
     "type": "herbalAlchemy",
     "tableName": "Herbal Alchemy",
     "tool": "Herbalism kit",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Uncommon",
     "requiredKeywords": [
       "Water",
@@ -1395,7 +1395,7 @@
     "type": "herbalAlchemy",
     "tableName": "Herbal Alchemy",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Common",
     "requiredKeywords": [
       "Water",
@@ -1411,7 +1411,7 @@
     "type": "herbalAlchemy",
     "tableName": "Herbal Alchemy",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Throwable",
     "rarity": "Common",
     "requiredKeywords": [
       "Earth",
@@ -1427,7 +1427,7 @@
     "type": "herbalAlchemy",
     "tableName": "Herbal Alchemy",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Throwable",
     "rarity": "Common",
     "requiredKeywords": [
       "Air",
@@ -1443,7 +1443,7 @@
     "type": "tissueTransmutation",
     "tableName": "Tissue Transmutation",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Common",
     "requiredKeywords": [
       "Acid",
@@ -1459,7 +1459,7 @@
     "type": "tissueTransmutation",
     "tableName": "Tissue Transmutation",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Uncommon",
     "requiredKeywords": [
       "Life",
@@ -1477,7 +1477,7 @@
     "type": "tissueTransmutation",
     "tableName": "Tissue Transmutation",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Very Rare",
     "requiredKeywords": [
       "Phase",
@@ -1499,7 +1499,7 @@
     "type": "tissueTransmutation",
     "tableName": "Tissue Transmutation",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Common",
     "requiredKeywords": [
       "Creature",
@@ -1515,7 +1515,7 @@
     "type": "tissueTransmutation",
     "tableName": "Tissue Transmutation",
     "tool": "Herbalism kit",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Uncommon",
     "requiredKeywords": [
       "Creature",
@@ -1533,7 +1533,7 @@
     "type": "tissueTransmutation",
     "tableName": "Tissue Transmutation",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Rare",
     "requiredKeywords": [
       "Creature",
@@ -1553,7 +1553,7 @@
     "type": "tissueTransmutation",
     "tableName": "Tissue Transmutation",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Rare",
     "requiredKeywords": [
       "Creature",
@@ -1573,7 +1573,7 @@
     "type": "tissueTransmutation",
     "tableName": "Tissue Transmutation",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Common",
     "requiredKeywords": [
       "Movement",
@@ -1589,7 +1589,7 @@
     "type": "tissueTransmutation",
     "tableName": "Tissue Transmutation",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Common",
     "requiredKeywords": [
       "Creature",
@@ -1605,7 +1605,7 @@
     "type": "tissueTransmutation",
     "tableName": "Tissue Transmutation",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Uncommon",
     "requiredKeywords": [
       "Creature",
@@ -1623,7 +1623,7 @@
     "type": "tissueTransmutation",
     "tableName": "Tissue Transmutation",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Common",
     "requiredKeywords": [
       "Creature",
@@ -1639,7 +1639,7 @@
     "type": "tissueTransmutation",
     "tableName": "Tissue Transmutation",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Rare",
     "requiredKeywords": [
       "Creature",
@@ -1659,7 +1659,7 @@
     "type": "tissueTransmutation",
     "tableName": "Tissue Transmutation",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Uncommon",
     "requiredKeywords": [
       "Fire",
@@ -1677,7 +1677,7 @@
     "type": "tissueTransmutation",
     "tableName": "Tissue Transmutation",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Very Rare",
     "requiredKeywords": [
       "Air",
@@ -1699,7 +1699,7 @@
     "type": "tissueTransmutation",
     "tableName": "Tissue Transmutation",
     "tool": "Herbalism kit",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Common",
     "requiredKeywords": [
       "Protection",
@@ -1715,7 +1715,7 @@
     "type": "tissueTransmutation",
     "tableName": "Tissue Transmutation",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Very Rare",
     "requiredKeywords": [
       "Creature",
@@ -1737,7 +1737,7 @@
     "type": "tissueTransmutation",
     "tableName": "Tissue Transmutation",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Rare",
     "requiredKeywords": [
       "Creature",
@@ -1757,7 +1757,7 @@
     "type": "tissueTransmutation",
     "tableName": "Tissue Transmutation",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Rare",
     "requiredKeywords": [
       "Creature",
@@ -1777,7 +1777,7 @@
     "type": "tissueTransmutation",
     "tableName": "Tissue Transmutation",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Uncommon",
     "requiredKeywords": [
       "Creature",
@@ -1795,7 +1795,7 @@
     "type": "tissueTransmutation",
     "tableName": "Tissue Transmutation",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Rare",
     "requiredKeywords": [
       "Creature",
@@ -1815,7 +1815,7 @@
     "type": "tissueTransmutation",
     "tableName": "Tissue Transmutation",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Very Rare",
     "requiredKeywords": [
       "Creature",
@@ -1837,7 +1837,7 @@
     "type": "tissueTransmutation",
     "tableName": "Tissue Transmutation",
     "tool": "Herbalism kit",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Uncommon",
     "requiredKeywords": [
       "Creature",
@@ -1855,7 +1855,7 @@
     "type": "tissueTransmutation",
     "tableName": "Tissue Transmutation",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Uncommon",
     "requiredKeywords": [
       "Creature",
@@ -1873,7 +1873,7 @@
     "type": "tissueTransmutation",
     "tableName": "Tissue Transmutation",
     "tool": "Herbalism kit",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Common",
     "requiredKeywords": [
       "Life",
@@ -1889,7 +1889,7 @@
     "type": "tissueTransmutation",
     "tableName": "Tissue Transmutation",
     "tool": "Herbalism kit",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Very Rare",
     "requiredKeywords": [
       "Life",
@@ -1911,7 +1911,7 @@
     "type": "tissueTransmutation",
     "tableName": "Tissue Transmutation",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Uncommon",
     "requiredKeywords": [
       "Creature",
@@ -1929,7 +1929,7 @@
     "type": "tissueTransmutation",
     "tableName": "Tissue Transmutation",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Very Rare",
     "requiredKeywords": [
       "Acid",
@@ -1951,7 +1951,7 @@
     "type": "tissueTransmutation",
     "tableName": "Tissue Transmutation",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Very Rare",
     "requiredKeywords": [
       "Cold",
@@ -1973,7 +1973,7 @@
     "type": "tissueTransmutation",
     "tableName": "Tissue Transmutation",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Very Rare",
     "requiredKeywords": [
       "Fire",
@@ -1995,7 +1995,7 @@
     "type": "tissueTransmutation",
     "tableName": "Tissue Transmutation",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Very Rare",
     "requiredKeywords": [
       "Lightning",
@@ -2017,7 +2017,7 @@
     "type": "tissueTransmutation",
     "tableName": "Tissue Transmutation",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Very Rare",
     "requiredKeywords": [
       "Creature",
@@ -2039,7 +2039,7 @@
     "type": "tissueTransmutation",
     "tableName": "Tissue Transmutation",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Very Rare",
     "requiredKeywords": [
       "Creature",
@@ -2061,7 +2061,7 @@
     "type": "tissueTransmutation",
     "tableName": "Tissue Transmutation",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Rare",
     "requiredKeywords": [
       "Creature",
@@ -2081,7 +2081,7 @@
     "type": "tissueTransmutation",
     "tableName": "Tissue Transmutation",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Uncommon",
     "requiredKeywords": [
       "Creature",
@@ -2099,7 +2099,7 @@
     "type": "tissueTransmutation",
     "tableName": "Tissue Transmutation",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Very Rare",
     "requiredKeywords": [
       "Creature",
@@ -2121,7 +2121,7 @@
     "type": "tissueTransmutation",
     "tableName": "Tissue Transmutation",
     "tool": "Herbalism kit",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Common",
     "requiredKeywords": [
       "Creature",
@@ -2137,7 +2137,7 @@
     "type": "tissueTransmutation",
     "tableName": "Tissue Transmutation",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Rare",
     "requiredKeywords": [
       "Creature",
@@ -2157,7 +2157,7 @@
     "type": "tissueTransmutation",
     "tableName": "Tissue Transmutation",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Uncommon",
     "requiredKeywords": [
       "Creature",
@@ -2175,7 +2175,7 @@
     "type": "tissueTransmutation",
     "tableName": "Tissue Transmutation",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Uncommon",
     "requiredKeywords": [
       "Creature",
@@ -2193,7 +2193,7 @@
     "type": "tissueTransmutation",
     "tableName": "Tissue Transmutation",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Uncommon",
     "requiredKeywords": [
       "Creature",
@@ -2211,7 +2211,7 @@
     "type": "tissueTransmutation",
     "tableName": "Tissue Transmutation",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Uncommon",
     "requiredKeywords": [
       "Cold",
@@ -2229,7 +2229,7 @@
     "type": "tissueTransmutation",
     "tableName": "Tissue Transmutation",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Uncommon",
     "requiredKeywords": [
       "Fire",
@@ -2247,7 +2247,7 @@
     "type": "tissueTransmutation",
     "tableName": "Tissue Transmutation",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Uncommon",
     "requiredKeywords": [
       "Lightning",
@@ -2265,7 +2265,7 @@
     "type": "tissueTransmutation",
     "tableName": "Tissue Transmutation",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Uncommon",
     "requiredKeywords": [
       "Necrotic",
@@ -2283,7 +2283,7 @@
     "type": "tissueTransmutation",
     "tableName": "Tissue Transmutation",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Uncommon",
     "requiredKeywords": [
       "Poison",
@@ -2301,7 +2301,7 @@
     "type": "tissueTransmutation",
     "tableName": "Tissue Transmutation",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Uncommon",
     "requiredKeywords": [
       "Mind",
@@ -2319,7 +2319,7 @@
     "type": "tissueTransmutation",
     "tableName": "Tissue Transmutation",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Uncommon",
     "requiredKeywords": [
       "Necrotic",
@@ -2337,7 +2337,7 @@
     "type": "tissueTransmutation",
     "tableName": "Tissue Transmutation",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Rare",
     "requiredKeywords": [
       "Phase",
@@ -2357,7 +2357,7 @@
     "type": "tissueTransmutation",
     "tableName": "Tissue Transmutation",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Uncommon",
     "requiredKeywords": [
       "Movement",
@@ -2375,7 +2375,7 @@
     "type": "tissueTransmutation",
     "tableName": "Tissue Transmutation",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Very Rare",
     "requiredKeywords": [
       "Creature",
@@ -2397,7 +2397,7 @@
     "type": "tissueTransmutation",
     "tableName": "Tissue Transmutation",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Very Rare",
     "requiredKeywords": [
       "Creature",
@@ -2419,7 +2419,7 @@
     "type": "tissueTransmutation",
     "tableName": "Tissue Transmutation",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Rare",
     "requiredKeywords": [
       "Earth",
@@ -2439,7 +2439,7 @@
     "type": "tissueTransmutation",
     "tableName": "Tissue Transmutation",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Very Rare",
     "requiredKeywords": [
       "Creature",
@@ -2461,7 +2461,7 @@
     "type": "tissueTransmutation",
     "tableName": "Tissue Transmutation",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Very Rare",
     "requiredKeywords": [
       "Protection",
@@ -2483,7 +2483,7 @@
     "type": "tissueTransmutation",
     "tableName": "Tissue Transmutation",
     "tool": "Herbalism kit",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Very Rare",
     "requiredKeywords": [
       "Life",
@@ -2505,7 +2505,7 @@
     "type": "tissueTransmutation",
     "tableName": "Tissue Transmutation",
     "tool": "Herbalism kit",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Rare",
     "requiredKeywords": [
       "Earth",
@@ -2525,7 +2525,7 @@
     "type": "intermediate",
     "tableName": "Keyword crafting example",
     "tool": "Alchemist's supplies",
-    "outputType": "intermediate",
+    "outputType": "Intermediate",
     "rarity": "Uncommon",
     "requiredKeywords": [
       "Fire",
@@ -2548,7 +2548,7 @@
     "type": "Potion",
     "tableName": "Standard Recipes",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Common",
     "requiredKeywords": [
       "Life"
@@ -2563,7 +2563,7 @@
     "type": "Potion",
     "tableName": "Standard Recipes",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Uncommon",
     "requiredKeywords": [
       "Life",
@@ -2581,7 +2581,7 @@
     "type": "Potion",
     "tableName": "Standard Recipes",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Rare",
     "requiredKeywords": [
       "Life",
@@ -2601,7 +2601,7 @@
     "type": "Potion",
     "tableName": "Standard Recipes",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Very Rare",
     "requiredKeywords": [
       "Life",
@@ -2623,7 +2623,7 @@
     "type": "Flask",
     "tableName": "Standard Recipes",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Throwable",
     "rarity": "Common",
     "requiredKeywords": [
       "Fire",
@@ -2639,7 +2639,7 @@
     "type": "Flask",
     "tableName": "Standard Recipes",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Throwable",
     "rarity": "Common",
     "requiredKeywords": [
       "Acid",
@@ -2655,7 +2655,7 @@
     "type": "Flask",
     "tableName": "Standard Recipes",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Throwable",
     "rarity": "Uncommon",
     "requiredKeywords": [
       "Lightning",
@@ -2673,7 +2673,7 @@
     "type": "Oil",
     "tableName": "Standard Recipes",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Common",
     "requiredKeywords": [
       "Cold",
@@ -2689,7 +2689,7 @@
     "type": "Potion",
     "tableName": "Standard Recipes",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Common",
     "requiredKeywords": [
       "Movement",
@@ -2705,7 +2705,7 @@
     "type": "Potion",
     "tableName": "Standard Recipes",
     "tool": "Herbalism kit",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Uncommon",
     "requiredKeywords": [
       "Air",
@@ -2723,7 +2723,7 @@
     "type": "Potion",
     "tableName": "Standard Recipes",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Uncommon",
     "requiredKeywords": [
       "Movement",
@@ -2741,7 +2741,7 @@
     "type": "Potion",
     "tableName": "Standard Recipes",
     "tool": "Herbalism kit",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Common",
     "requiredKeywords": [
       "Earth",
@@ -2758,7 +2758,7 @@
     "type": "Potion",
     "tableName": "Standard Recipes",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Uncommon",
     "requiredKeywords": [
       "Mind",
@@ -2776,7 +2776,7 @@
     "type": "Intermediate",
     "tableName": "Synthesis Loops",
     "tool": "Alchemist's supplies",
-    "outputType": "intermediate",
+    "outputType": "Intermediate",
     "rarity": "Uncommon",
     "requiredKeywords": [
       "Earth",
@@ -2798,7 +2798,7 @@
     "type": "Intermediate",
     "tableName": "Synthesis Loops",
     "tool": "Alchemist's supplies",
-    "outputType": "intermediate",
+    "outputType": "Intermediate",
     "rarity": "Rare",
     "requiredKeywords": [
       "Phase",
@@ -2821,7 +2821,7 @@
     "type": "Oil",
     "tableName": "Master Crafts",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Very Rare",
     "requiredKeywords": [
       "Vorpal",
@@ -2843,7 +2843,7 @@
     "type": "Salve",
     "tableName": "Campaign Arc",
     "tool": "Herbalism kit",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Common",
     "requiredKeywords": [
       "Earth",
@@ -2860,7 +2860,7 @@
     "type": "Potion",
     "tableName": "Campaign Arc",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Uncommon",
     "requiredKeywords": [
       "Acid",
@@ -2878,7 +2878,7 @@
     "type": "Potion",
     "tableName": "Campaign Arc",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Rare",
     "requiredKeywords": [
       "Phase",
@@ -2899,7 +2899,7 @@
     "type": "Master Cure",
     "tableName": "Campaign Arc",
     "tool": "Alchemist's supplies & Herbalism kit",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Legendary",
     "requiredKeywords": [
       "Life",
@@ -2922,7 +2922,7 @@
     "type": "Potion",
     "tableName": "Standard Recipes",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Throwable",
     "rarity": "Uncommon",
     "requiredKeywords": [
       "Water",
@@ -2940,7 +2940,7 @@
     "type": "Potion",
     "tableName": "Standard Recipes",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Rare",
     "requiredKeywords": [
       "Life",

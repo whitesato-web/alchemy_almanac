@@ -337,6 +337,31 @@ test('failed keyword crafting leaves inventory unchanged', () => {
 	assert.equal(inventory[0].quantity, 4);
 });
 
+test('recipe output types use canonical labels and persist on crafted inventory', () => {
+	const ingredient = reagent('leaf', 'Moonleaf', ['Fire', 'Water', 'Life', 'Earth']);
+	const recipe = createRecipe({
+		id: 'tanglefoot',
+		name: 'Tanglefoot Bag',
+		requiredKeywords: ['Fire', 'Water', 'Life', 'Earth'],
+		outputType: 'throwable'
+	});
+	assert.equal(recipe.outputType, 'Throwable');
+	assert.equal(createRecipe({
+		name: 'Legacy potion',
+		requiredKeywords: ['Life'],
+		outputType: 'potion'
+	}).outputType, 'Potion');
+	const crafted = craftWithKeywords({
+		recipe,
+		inventory: [ingredient],
+		selections: [{ id: 'leaf', quantity: 1 }],
+		player: createPlayerState({ level: 15 })
+	});
+	assert.equal(crafted.success, true);
+	assert.equal(crafted.inventory[1].outputType, 'Throwable');
+	assert.equal(crafted.inventory[1].isIntermediate, false);
+});
+
 test('crafted intermediate products can supply wild-unavailable keywords', () => {
 	const ingredient = reagent('leaf', 'Moonleaf', ['Fire', 'Water', 'Life', 'Earth']);
 	const intermediateRecipe = createRecipe({

@@ -281,7 +281,7 @@ export function craftWithKeywords({ recipe, inventory, selections, player, quant
 		: { description: recipe.fullEffect || recipe.effect || '', keywordMagnitudes: magnitudes };
 	const craftedItem = updatedInventory.find(item =>
 		(item.crafted || normalize(item.category || item.Category) === 'concoction' || normalize(item.type || item.Type) === 'potion') &&
-		Boolean(item.isIntermediate) === (recipe.outputType === 'intermediate') &&
+		Boolean(item.isIntermediate) === (recipe.outputType === 'Intermediate') &&
 		(item.recipeId === recipe.id || normalize(item.name || item.Name) === normalize(recipe.name))
 	);
 	if (craftedItem) {
@@ -289,6 +289,8 @@ export function craftWithKeywords({ recipe, inventory, selections, player, quant
 			: Object.hasOwn(craftedItem, 'stock') ? 'stock'
 				: 'Stock';
 		craftedItem[stockKey] = getStock(craftedItem) + batchSize;
+		craftedItem.outputType = recipe.outputType;
+		craftedItem.isIntermediate = recipe.outputType === 'Intermediate';
 		if (recipe.outputKeywords.length && !craftedItem.keywords?.length) {
 			craftedItem.keywords = [...recipe.outputKeywords];
 		}
@@ -302,7 +304,8 @@ export function craftWithKeywords({ recipe, inventory, selections, player, quant
 			source: 'Craft',
 			quantity: batchSize,
 			crafted: true,
-			isIntermediate: recipe.outputType === 'intermediate',
+			isIntermediate: recipe.outputType === 'Intermediate',
+			outputType: recipe.outputType,
 			recipeId: recipe.id,
 			notes: recipe.fullEffect || recipe.effect || '',
 			effectProfile: effect

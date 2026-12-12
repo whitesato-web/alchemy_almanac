@@ -57,13 +57,13 @@ function migrateLegacyState(parsed) {
 	const legacyIngredientKeywords = ['Life', 'Nature', 'Water', 'Earth', 'Air', 'Fire', 'Shadow'];
 	return {
 		recipes: parsed.recipes.map(recipe => {
-			const outputType = recipe.outputType || recipe.outputtype || 'potion';
+			const outputType = recipe.outputType || recipe.outputtype || 'Potion';
 			return normalizeSavedRecipe({
 				...recipe,
 				outputType,
 				outputKeywords: normalizeKeywords(recipe.outputKeywords).length
 					? recipe.outputKeywords
-					: outputType === 'intermediate'
+					: normalizeName(outputType) === 'intermediate'
 						? completeLegacyKeywords([], ['Arcane', 'Force', 'Light', 'Mind'])
 						: []
 			});
@@ -114,6 +114,17 @@ function isCraftedItem(item) {
 
 function canBeIngredient(item) {
 	return !isCraftedItem(item) || item.isIntermediate || (Array.isArray(item.keywords) && item.keywords.length > 0);
+}
+
+function inventoryQuantityOf(item) {
+	return Math.max(0, Number(item.stock ?? item.quantity ?? item.Stock) || 0);
+}
+
+function inventoryQuantityKey(item) {
+	if (Object.hasOwn(item, 'stock')) return 'stock';
+	if (Object.hasOwn(item, 'quantity')) return 'quantity';
+	if (Object.hasOwn(item, 'Stock')) return 'Stock';
+	return 'quantity';
 }
 
 function readState() {
@@ -330,10 +341,9 @@ function renderRecipeList() {
 }
 
 function renderInventoryList() {
-	const quantityOf = item => Math.max(0, Number(item.stock ?? item.quantity ?? item.Stock) || 0);
 	const totalStock = state.inventory
 		.filter(item => !isCraftedItem(item))
-		.reduce((total, item) => total + quantityOf(item), 0);
+		.reduce((total, item) => total + inventoryQuantityOf(item), 0);
 	document.getElementById('inventory-count').textContent = `${state.inventory.length} ${state.inventory.length === 1 ? 'item' : 'items'}`;
 	document.getElementById('ingredient-count').textContent = `${totalStock} in stock`;
 	const groups = [
@@ -351,21 +361,28 @@ function renderInventoryList() {
 		buckets.get(groupId).push(item);
 	}
 	const container = document.getElementById('inventory-groups');
+	const categoryOpenStates = new Map([...container.querySelectorAll('.inventory-category[data-inventory-category]')]
+		.map(section => [section.dataset.inventoryCategory, section.open]));
+	const entryOpenStates = new Map([...container.querySelectorAll('.inventory-entry[data-inventory-entry]')]
+		.map(entry => [entry.dataset.inventoryEntry, entry.open]));
 	container.replaceChildren();
 	for (const group of groups) {
 		const items = buckets.get(group.id);
 		if (!items.length) continue;
 		const section = document.createElement('details');
 		section.className = 'inventory-category';
-		section.open = true;
+		section.dataset.inventoryCategory = group.id;
+		section.open = categoryOpenStates.get(group.id) ?? true;
 		const heading = document.createElement('summary');
 		heading.append(createElement('h3', '', group.label));
-		heading.append(createElement('span', 'count-pill', `${items.length} · ${items.reduce((total, item) => total + quantityOf(item), 0)}`));
+		heading.append(createElement('span', 'count-pill', `${items.length} · ${items.reduce((total, item) => total + inventoryQuantityOf(item), 0)}`));
 		section.append(heading);
 		const list = createElement('div', 'inventory-item-list');
 		for (const item of items) {
 			const entry = document.createElement('details');
 			entry.className = 'inventory-entry';
+			entry.dataset.inventoryEntry = item.id;
+			entry.open = entryOpenStates.get(item.id) ?? false;
 			const summary = document.createElement('summary');
 			const title = createElement('span', 'inventory-entry-title');
 			title.append(createElement('span', 'inventory-entry-name', String(item.name || item.Name || '')));
@@ -383,7 +400,7 @@ function renderInventoryList() {
 				}
 			}
 			title.append(tags);
-			summary.append(title, createElement('span', 'item-quantity', `× ${quantityOf(item)}`));
+			summary.append(title, createElement('span', 'item-quantity', `× ${inventoryQuantityOf(item)}`));
 			entry.append(summary);
 			const expanded = createElement('div', 'inventory-entry-details');
 			const metadata = [item.type || item.Type].filter(Boolean).join(' · ');
@@ -392,11 +409,20 @@ function renderInventoryList() {
 			if (item.notes || item.Notes) expanded.append(createElement('p', 'item-note', item.notes || item.Notes));
 			const effectDescription = formatEffectProfile(item.effectProfile || {});
 			if (effectDescription) expanded.append(createElement('p', 'item-note', effectDescription));
-			const remove = createElement('button', 'button button-small button-outline', 'Remove');
-			remove.type = 'button';
-			remove.dataset.removeInventory = item.id;
-			remove.setAttribute('aria-label', `Remove ${item.name || item.Name} from inventory`);
-			expanded.append(remove);
+			const quantityControls = createElement('div', 'inventory-quantity-controls');
+			const decrement = createElement('button', 'button button-small button-outline', '-1');
+			decrement.type = 'button';
+			decrement.dataset.inventoryId = item.id;
+			decrement.dataset.inventoryDelta = '-1';
+			decrement.disabled = inventoryQuantityOf(item) === 0;
+			decrement.setAttribute('aria-label', `Decrease ${item.name || item.Name} quantity by 1`);
+			const increment = createElement('button', 'button button-small button-outline', '+1');
+			increment.type = 'button';
+			increment.dataset.inventoryId = item.id;
+			increment.dataset.inventoryDelta = '1';
+			increment.setAttribute('aria-label', `Increase ${item.name || item.Name} quantity by 1`);
+			quantityControls.append(decrement, increment);
+			expanded.append(quantityControls);
 			entry.append(expanded);
 			list.append(entry);
 		}
@@ -412,6 +438,10 @@ function getInventoryGroup(item) {
 	}
 	if (item.isIntermediate) return 'components';
 	const recipe = state.recipes.find(candidate => candidate.id === item.recipeId);
+	const outputType = normalizeName(item.outputType || recipe?.outputType);
+	if (outputType === 'intermediate') return 'components';
+	if (outputType === 'throwable') return 'throwables';
+	if (outputType === 'potion') return 'potions';
 	const type = normalizeName(item.itemType || item.type || item.Type || recipe?.type || recipe?.tableName);
 	const name = normalizeName(item.name || item.Name);
 	if (/\b(bomb|throw|grenade|pellet|alchemist'?s fire|tanglefoot)\b/.test(`${type} ${name}`)) return 'throwables';
@@ -824,7 +854,8 @@ async function loadPdfCatalog() {
 		catalogFile('Recipes.json')
 	]);
 	const fauna = normalizeFaunaCatalog(rawFauna);
-	const { validRecipes: recipes, skippedRecipes } = partitionRecipeCatalog(catalogRecipes);
+	const { validRecipes: catalogEntries, skippedRecipes } = partitionRecipeCatalog(catalogRecipes);
+	const recipes = catalogEntries.map(recipe => createRecipe(recipe));
 	if (!Array.isArray(flora) || !flora.length || flora.some(table =>
 		!String(table.terrain || '').trim() || !Array.isArray(table.entries) || !table.entries.length ||
 		table.entries.some(entry => normalizeKeywords(entry.keywords).length !== 4)
@@ -847,7 +878,7 @@ async function loadPdfCatalog() {
 		const productKeywords = getRecipeOutputKeywords(recipe);
 		return normalizeKeywords(recipe.requiredKeywords).length < 1 ||
 			normalizeKeywords(recipe.requiredKeywords).length > 9 ||
-			(recipe.outputType === 'intermediate'
+			(normalizeName(recipe.outputType) === 'intermediate'
 				? productKeywords.length < 1 || productKeywords.length > 4
 				: productKeywords.length > 4);
 	})) {
@@ -987,7 +1018,7 @@ function importCsvRows(rows, type) {
 				rarity: String(row.rarity || '').trim(),
 				tier: String(row.tier || '').trim(),
 				requiredKeywords,
-				outputType: row.outputtype || 'potion',
+				outputType: row.outputtype || 'Potion',
 				outputRarity: row.outputrarity || '',
 				outputKeywords: normalizeKeywords(row.outputkeywords || row.productkeywords),
 				fullEffect: String(row.fulleffect || row.effect || '').trim(),
@@ -1020,13 +1051,16 @@ function importCsvRows(rows, type) {
 		const isWild = row.iswild === undefined
 			? normalizeName(row.source) !== 'craft'
 			: !['false', '0', 'no'].includes(String(row.iswild).toLowerCase());
-		const isExplicitlyIntermediate = ['true', '1', 'yes'].includes(String(row.isintermediate || '').toLowerCase());
+		const outputType = String(row.outputtype || '').trim();
+		const isExplicitlyIntermediate = ['true', '1', 'yes'].includes(String(row.isintermediate || '').toLowerCase()) ||
+			normalizeName(outputType) === 'intermediate';
 		const isIntermediate = isExplicitlyIntermediate ||
 			((!isWild || normalizeName(row.source) === 'craft') &&
 				normalizeName(row.category || row.type) !== 'concoction' &&
 				normalizeName(row.type) !== 'potion');
 		const isCrafted = !isWild || isIntermediate ||
 			normalizeName(row.category || row.type) === 'concoction' ||
+			Boolean(outputType) ||
 			normalizeName(row.type) === 'potion' ||
 			normalizeName(row.source) === 'craft';
 		if (isCrafted
@@ -1042,6 +1076,7 @@ function importCsvRows(rows, type) {
 			type: String(row.type || row.category || '').trim(),
 			category: row.category || row.type,
 			rarity: row.rarity,
+			outputType,
 			keywords,
 			isWild,
 			isIntermediate: isExplicitlyIntermediate,
@@ -1069,13 +1104,15 @@ function validateBackup(value) {
 	for (const recipe of value.recipes) {
 		const keywordCount = normalizeKeywords(recipe && (recipe.requiredKeywords || recipe.keywordPool)).length;
 		const productKeywordCount = getRecipeOutputKeywords(recipe || {}).length;
+		const outputType = normalizeName(recipe && (recipe.outputType || recipe.outputtype) || 'Potion');
 		if (!recipe || !String(recipe.name || '').trim() ||
 			keywordCount < 1 || keywordCount > 9 ||
 			normalizeKeywords(recipe && (recipe.requiredKeywords || recipe.keywordPool))
 				.some(keyword => normalizeName(keyword) === 'any') ||
-			(recipe.outputType === 'intermediate' &&
+			!['potion', 'throwable', 'intermediate'].includes(outputType) ||
+			(outputType === 'intermediate' &&
 				(productKeywordCount < 1 || productKeywordCount > 4)) ||
-			(recipe.outputType !== 'intermediate' && productKeywordCount > 4)) {
+			(outputType !== 'intermediate' && productKeywordCount > 4)) {
 			throw new Error('Every backup recipe must have a name and one to nine required keywords without Any wildcards; crafted outputs may have one to four product keywords.');
 		}
 	}
@@ -1205,7 +1242,7 @@ function bindEvents() {
 				};
 				const existing = nextState.inventory.find(item =>
 					isCraftedItem(item) &&
-					Boolean(item.isIntermediate) === (recipe.outputType === 'intermediate') &&
+					Boolean(item.isIntermediate) === (recipe.outputType === 'Intermediate') &&
 					(item.recipeId === recipe.id || normalizeName(item.name || item.Name) === normalizeName(recipe.name))
 				);
 				if (existing) {
@@ -1223,7 +1260,8 @@ function bindEvents() {
 						source: 'Craft',
 						quantity: 1,
 						crafted: true,
-						isIntermediate: recipe.outputType === 'intermediate',
+						isIntermediate: recipe.outputType === 'Intermediate',
+						outputType: recipe.outputType,
 						recipeId: recipe.id,
 						notes: recipe.fullEffect || recipe.effect || '',
 						effectProfile: recipe.effectProfile || {}
@@ -1500,34 +1538,54 @@ function bindEvents() {
 			return;
 		}
 		try {
-			updateState(nextState => nextState.inventory.push(createInventoryItem({
-				name: catalogItem.name,
-				quantity: 1,
-				rarity: catalogItem.rarity || 'Common',
-				category: catalogItem.category,
-				keywords,
-				isWild: true,
-				source: 'Forage'
-			})));
+			let quantityIncreased = false;
+			updateState(nextState => {
+				const existing = nextState.inventory.find(item =>
+					!isCraftedItem(item) &&
+					normalizeName(item.name || item.Name) === normalizeName(catalogItem.name) &&
+					normalizeName(item.category || item.Category) === normalizeName(catalogItem.category)
+				);
+				if (existing) {
+					existing[inventoryQuantityKey(existing)] = inventoryQuantityOf(existing) + 1;
+					quantityIncreased = true;
+					return;
+				}
+				nextState.inventory.push(createInventoryItem({
+					name: catalogItem.name,
+					quantity: 1,
+					rarity: catalogItem.rarity || 'Common',
+					category: catalogItem.category,
+					keywords,
+					isWild: true,
+					source: 'Forage'
+				}));
+			});
 			event.currentTarget.reset();
 			suggestionList.hidden = true;
 			inventoryName.setAttribute('aria-expanded', 'false');
-			showNotice('Item added to inventory.');
+			showNotice(quantityIncreased
+				? `Increased ${catalogItem.name} quantity by 1.`
+				: 'Item added to inventory.');
 		} catch (error) {
 			showNotice(`Could not save the item: ${error.message}`, true);
 		}
 	});
 
 	document.getElementById('inventory-groups').addEventListener('click', event => {
-		const button = event.target.closest('[data-remove-inventory]');
+		const button = event.target.closest('[data-inventory-delta]');
 		if (!button) return;
+		const delta = Number(button.dataset.inventoryDelta);
+		if (!Number.isInteger(delta) || !delta) return;
 		try {
 			updateState(nextState => {
-				const index = nextState.inventory.findIndex(item => item.id === button.dataset.removeInventory);
-				if (index >= 0) nextState.inventory.splice(index, 1);
+				const item = nextState.inventory.find(candidate => candidate.id === button.dataset.inventoryId);
+				if (!item) return;
+				const quantity = inventoryQuantityOf(item);
+				if (delta < 0 && quantity === 0) return;
+				item[inventoryQuantityKey(item)] = Math.max(0, quantity + delta);
 			});
 		} catch (error) {
-			showNotice(`Could not remove the item: ${error.message}`, true);
+			showNotice(`Could not update the item quantity: ${error.message}`, true);
 		}
 	});
 

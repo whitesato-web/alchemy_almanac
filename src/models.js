@@ -1,6 +1,7 @@
 export const RARITIES = Object.freeze(['Common', 'Uncommon', 'Rare', 'Very Rare', 'Legendary']);
 export const INGREDIENT_CATEGORIES = Object.freeze(['flora', 'fauna', 'concoction']);
 export const RECIPE_TIERS = Object.freeze(['Novice', 'Adept', 'Expert', 'Master']);
+export const RECIPE_OUTPUT_TYPES = Object.freeze(['Potion', 'Throwable', 'Intermediate']);
 export const ABILITY_SCORES = Object.freeze([
 	{ id: 'strength', label: 'Strength', abbreviation: 'STR' },
 	{ id: 'dexterity', label: 'Dexterity', abbreviation: 'DEX' },
@@ -31,6 +32,10 @@ export const SKILL_ABILITIES = Object.freeze({
 });
 
 const rarityKey = value => String(value || 'Common').trim().toLowerCase();
+const outputTypeKey = value => {
+	const outputType = String(value || '').trim().toLowerCase();
+	return RECIPE_OUTPUT_TYPES.find(type => type.toLowerCase() === outputType) || '';
+};
 const categoryKey = value => {
 	const category = String(value || '').trim().toLowerCase();
 	if (['fauna', 'biological', 'biological fauna', 'monster', 'monster part'].includes(category)) return 'fauna';
@@ -105,15 +110,21 @@ export function createIngredient(input = {}, {
 export function createInventoryItem(input = {}) {
 	const category = categoryKey(input.category || input.Category || input.type || input.Type);
 	const source = String(input.source || input.Source || '').toLowerCase();
+	const outputTypeValue = input.outputType ?? input.outputtype;
+	const outputType = outputTypeKey(outputTypeValue);
+	if (String(outputTypeValue || '').trim() && !outputType) {
+		throw new TypeError('Inventory outputType must be Potion, Throwable, or Intermediate.');
+	}
 	const explicitIntermediate = input.isIntermediate === true ||
-		['true', '1', 'yes'].includes(String(input.isIntermediate || '').toLowerCase());
+		['true', '1', 'yes'].includes(String(input.isIntermediate || '').toLowerCase()) ||
+		outputType === 'Intermediate';
 	const isWild = input.isWild ?? input.wild ?? input.IsWild;
 	const inferredIntermediate = (source === 'craft' || isWild === false) &&
 		category !== 'concoction' &&
 		String(input.type || input.Type || '').toLowerCase() !== 'potion';
 	const isIntermediate = explicitIntermediate || inferredIntermediate;
 	const crafted = Boolean(input.crafted) || category === 'concoction' ||
-		source === 'craft' || isWild === false;
+		source === 'craft' || isWild === false || Boolean(outputType);
 	const ingredientKeywords = normalizeKeywords(input.keywords ?? input.Keywords);
 	if (crafted && isIntermediate && ingredientKeywords.length === 0) {
 		throw new RangeError('An intermediate ingredient must have at least one keyword.');
@@ -135,6 +146,7 @@ export function createInventoryItem(input = {}) {
 		quantity: Number.isFinite(quantity) && quantity >= 0 ? quantity : 0,
 		crafted,
 		isIntermediate,
+		...(outputType ? { outputType } : {}),
 		recipeId: String(input.recipeId || ''),
 		notes: String(input.notes || input.Notes || '').trim(),
 		effectProfile: { ...effectProfile }
@@ -170,6 +182,7 @@ export function createForageEntry(input = {}) {
  * @property {string} id
  * @property {string} name
  * @property {string} tier
+ * @property {'Potion'|'Throwable'|'Intermediate'} outputType
  * @property {string[]} requiredKeywords A one-to-nine-keyword multiset.
  * @property {string[]} outputKeywords Optional one-to-four-keyword product profile.
  * @property {string} fullEffect
@@ -189,15 +202,13 @@ export function createRecipe(input = {}) {
 	if (requiredKeywords.some(keyword => rarityKey(keyword) === 'any')) {
 		throw new TypeError('Recipe requirements cannot use the deprecated Any wildcard.');
 	}
-	const outputType = String(input.outputType || input.outputtype || 'potion').trim().toLowerCase();
-	if (!['potion', 'intermediate'].includes(outputType)) {
-		throw new TypeError('Recipe outputType must be potion or intermediate.');
-	}
+	const outputType = outputTypeKey(input.outputType || input.outputtype || 'Potion');
+	if (!outputType) throw new TypeError('Recipe outputType must be Potion, Throwable, or Intermediate.');
 	const outputKeywords = getRecipeOutputKeywords(input);
 	if (outputKeywords.length > 4) {
 		throw new RangeError('Recipes can define up to four product keywords.');
 	}
-	if (outputType === 'intermediate' && outputKeywords.length < 1) {
+	if (outputType === 'Intermediate' && outputKeywords.length < 1) {
 		throw new RangeError('Intermediate recipes must define at least one product keyword.');
 	}
 	const effectProfile = input.effectProfile ?? {};
