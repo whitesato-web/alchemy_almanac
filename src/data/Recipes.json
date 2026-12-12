@@ -2960,7 +2960,7 @@
     "type": "Potion",
     "tableName": "Standard Recipes",
     "tool": "Alchemist's supplies",
-    "outputType": "potion",
+    "outputType": "Potion",
     "rarity": "Uncommon",
     "relations": [
       "Sleep"
