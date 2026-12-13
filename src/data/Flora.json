@@ -31,15 +31,15 @@
       {
         "rollMin": 12,
         "rollMax": 14,
-        "name": "Kanishta",
+        "name": "Glacier Lichen",
         "rarity": "Uncommon",
         "keywords": [
-          "Earth",
+          "Cold",
           "Water",
-          "Nature",
-          "Healing"
+          "Earth",
+          "Protection"
         ],
-        "description": "A low, cold-climate creeper with broad, soft leaves and a thick, dark root beneath the soil."
+        "description": "A crystalline, pale-blue lichen that clings to glacial ice. Its thallus absorbs ambient heat, numbing skin on contact and stabilizing frost-based alchemical brews."
       },
       {
         "rollMin": 15,
@@ -280,15 +280,15 @@
       {
         "rollMin": 12,
         "rollMax": 14,
-        "name": "Weirwood Bark",
+        "name": "Lumen-Cap Toadstool",
         "rarity": "Uncommon",
         "keywords": [
-          "Earth",
-          "Protection",
-          "Fire",
-          "Nature"
+          "Radiant",
+          "Mind",
+          "Air",
+          "Protection"
         ],
-        "description": "A towering, sacred tree has silver-brown leaves and velvet-dark undersides. Its wood resists ordinary fire and is valued for a clear tone in instruments."
+        "description": "A pale, saucer-shaped mushroom that gives off a soft bioluminescent halo in deep shade, highlighting nearby silhouettes and spore trails."
       },
       {
         "rollMin": 15,
@@ -389,15 +389,15 @@
       {
         "rollMin": 18,
         "rollMax": 19,
-        "name": "Lusiri Blossom",
+        "name": "Sunburst Reed",
         "rarity": "Rare",
         "keywords": [
-          "Water",
-          "Mind",
-          "Nature",
-          "Transformation"
+          "Radiant",
+          "Fire",
+          "Life",
+          "Protection"
         ],
-        "description": "A herb with dull red, lip-shaped leaves. Ingestion brings vivid hallucinations and an urge to undertake a distant spirit quest."
+        "description": "Tall golden reeds whose hollow stalks store concentrated solar luminescence, releasing a warm, purifying glow when crushed or distilled."
       },
       {
         "rollMin": 20,
@@ -446,15 +446,15 @@
       {
         "rollMin": 12,
         "rollMax": 14,
-        "name": "Arctic Creeper",
+        "name": "Stormcap Moss",
         "rarity": "Uncommon",
         "keywords": [
+          "Lightning",
+          "Air",
           "Water",
-          "Poison",
-          "Earth",
           "Force"
         ],
-        "description": "A low, gray-stemmed creeper grows among cold, high rocks. Its dried leaves can be used in common poisons that change damage to cold or necrotic."
+        "description": "A bristling, copper-tinted moss growing on wind-scoured peaks that crackles with static charge before mountain thunderstorms."
       },
       {
         "rollMin": 15,
@@ -625,28 +625,28 @@
       {
         "rollMin": 15,
         "rollMax": 17,
-        "name": "Quicksilver Lichen",
-        "rarity": "Uncommon",
+        "name": "Rift-Bramble Vine",
+        "rarity": "Rare",
         "keywords": [
-          "Water",
-          "Poison",
-          "Protection",
-          "Nature"
+          "Phase",
+          "Force",
+          "Earth",
+          "Protection"
         ],
-        "description": "A glittering silver lichen can be ground into a flavorless powder that wards against poison for a short time."
+        "description": "Tough, thorny tendrils growing near planar fault lines that briefly phase out of solid matter before snapping back with kinetic force."
       },
       {
         "rollMin": 18,
         "rollMax": 19,
-        "name": "Ghost Tendrils",
+        "name": "Rift-Root Bulb",
         "rarity": "Rare",
         "keywords": [
-          "Life",
-          "Shadow",
-          "Nature",
-          "Light"
+          "Phase",
+          "Air",
+          "Mind",
+          "Arcane"
         ],
-        "description": "A pale fungus spreads tendrils through recent corpses and can animate them imperfectly. It avoids sunlight and is often found in crypts and caves."
+        "description": "A translucent, violet-veined subterranean tuber that flickers slightly out of visual alignment when disturbed, prized for spatial and planar distillations."
       },
       {
         "rollMin": 20,
@@ -662,101 +662,5 @@
         "description": "A rare cave fungus has a translucent blue cap. Proper preparation can make a creature transparent for a short time without making it invisible."
       }
     ]
-  },
-    {
-    "terrain": "Arctic",
-    "entry": {
-      "rollMin": 12,
-      "rollMax": 14,
-      "name": "Glacier Lichen",
-      "rarity": "Uncommon",
-      "keywords": [
-        "Cold",
-        "Water",
-        "Earth",
-        "Protection"
-      ],
-      "description": "A crystalline, pale-blue lichen that clings to glacial ice. Its thallus absorbs ambient heat, numbing skin on contact and stabilizing frost-based alchemical brews."
-    }
-  },
-  {
-    "terrain": "Grassland",
-    "entry": {
-      "rollMin": 18,
-      "rollMax": 19,
-      "name": "Sunburst Reed",
-      "rarity": "Rare",
-      "keywords": [
-        "Radiant",
-        "Fire",
-        "Life",
-        "Protection"
-      ],
-      "description": "Tall golden reeds whose hollow stalks store concentrated solar luminescence, releasing a warm, purifying glow when crushed or distilled."
-    }
-  },
-  {
-    "terrain": "Mountain",
-    "entry": {
-      "rollMin": 12,
-      "rollMax": 14,
-      "name": "Stormcap Moss",
-      "rarity": "Uncommon",
-      "keywords": [
-        "Lightning",
-        "Air",
-        "Water",
-        "Force"
-      ],
-      "description": "A bristling, copper-tinted moss growing on wind-scoured peaks that crackles with static charge before mountain thunderstorms."
-    }
-  },
-  {
-    "terrain": "Underground",
-    "entry": {
-      "rollMin": 18,
-      "rollMax": 19,
-      "name": "Rift-Root Bulb",
-      "rarity": "Rare",
-      "keywords": [
-        "Phase",
-        "Air",
-        "Mind",
-        "Arcane"
-      ],
-      "description": "A translucent, violet-veined subterranean tuber that flickers slightly out of visual alignment when disturbed, prized for spatial and planar distillations."
-    }
-  },
-    {
-    "terrain": "Forest",
-    "entry": {
-      "rollMin": 12,
-      "rollMax": 14,
-      "name": "Lumen-Cap Toadstool",
-      "rarity": "Uncommon",
-      "keywords": [
-        "Radiant",
-        "Mind",
-        "Air",
-        "Protection"
-      ],
-      "description": "A pale, saucer-shaped mushroom that gives off a soft bioluminescent halo in deep shade, highlighting nearby silhouettes and spore trails."
-    }
-  },
-  {
-    "terrain": "Underground",
-    "entry": {
-      "rollMin": 15,
-      "rollMax": 17,
-      "name": "Rift-Bramble Vine",
-      "rarity": "Rare",
-      "keywords": [
-        "Phase",
-        "Force",
-        "Earth",
-        "Protection"
-      ],
-      "description": "Tough, thorny tendrils growing near planar fault lines that briefly phase out of solid matter before snapping back with kinetic force."
-    }
   }
 ]
