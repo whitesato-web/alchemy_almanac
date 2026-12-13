@@ -726,5 +726,37 @@
       ],
       "description": "A translucent, violet-veined subterranean tuber that flickers slightly out of visual alignment when disturbed, prized for spatial and planar distillations."
     }
+  },
+    {
+    "terrain": "Forest",
+    "entry": {
+      "rollMin": 12,
+      "rollMax": 14,
+      "name": "Lumen-Cap Toadstool",
+      "rarity": "Uncommon",
+      "keywords": [
+        "Radiant",
+        "Mind",
+        "Air",
+        "Protection"
+      ],
+      "description": "A pale, saucer-shaped mushroom that gives off a soft bioluminescent halo in deep shade, highlighting nearby silhouettes and spore trails."
+    }
+  },
+  {
+    "terrain": "Underground",
+    "entry": {
+      "rollMin": 15,
+      "rollMax": 17,
+      "name": "Rift-Bramble Vine",
+      "rarity": "Rare",
+      "keywords": [
+        "Phase",
+        "Force",
+        "Earth",
+        "Protection"
+      ],
+      "description": "Tough, thorny tendrils growing near planar fault lines that briefly phase out of solid matter before snapping back with kinetic force."
+    }
   }
 ]

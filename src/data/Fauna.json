@@ -444,5 +444,37 @@
         "Arcane"
       ]
     }
+  },
+    {
+    "id": "fauna-015",
+    "name": "Gargoyle",
+    "creatureType": "Elemental",
+    "challengeRating": "2",
+    "habitat": [
+      "Mountain",
+      "Underground"
+    ],
+    "normalHarvest": {
+      "itemName": "Resonant Stone Splinter",
+      "rarity": "Uncommon",
+      "quantity": 2,
+      "keywords": [
+        "Thunder",
+        "Force",
+        "Earth",
+        "Protection"
+      ]
+    },
+    "criticalHarvest": {
+      "itemName": "Harmonic Heartstone",
+      "rarity": "Rare",
+      "quantity": 1,
+      "keywords": [
+        "Thunder",
+        "Earth",
+        "Earth",
+        "Force"
+      ]
+    }
   }
 ]

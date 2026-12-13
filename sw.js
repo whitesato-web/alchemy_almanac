@@ -1,4 +1,4 @@
-const CACHE_NAME = 'almanac-shell-v54';
+const CACHE_NAME = 'almanac-shell-v55';
 const APP_ASSETS = [
   './',
   './index.html',
