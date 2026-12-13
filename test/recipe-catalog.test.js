@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {
 	partitionRecipeCatalog,
+	reconcileOutdatedRecipes,
 	synchronizeCraftedInventory,
 	synchronizeRecipeCatalog
 } from '../src/recipe-catalog.js';
@@ -85,4 +86,37 @@ test('crafted inventory synchronizes output tags from its recipe', () => {
 
 	assert.equal(result[0].outputType, 'Throwable');
 	assert.equal(result[0].isIntermediate, false);
+});
+
+test('removed cached recipes become reviewable outdated records instead of active recipes', () => {
+	const saved = [
+		{ id: 'magic-stones', name: 'Oil of Magic Stones', requiredKeywords: ['Earth'], fullEffect: 'Old effect' },
+		{ id: 'healing', name: 'Potion of Healing', requiredKeywords: ['Life'] }
+	];
+	const result = reconcileOutdatedRecipes(saved, {
+		'magic-stones': { discovered: true, progress: 1 },
+		'healing': { discovered: true, progress: 1 }
+	}, [{
+		id: 'healing',
+		name: 'Potion of Healing',
+		requiredKeywords: ['Life'],
+		outputType: 'Potion'
+	}]);
+
+	assert.deepEqual(result.activeRecipes.map(recipe => recipe.id), ['healing']);
+	assert.equal(result.outdated.length, 1);
+	assert.equal(result.outdated[0].id, 'magic-stones');
+	assert.equal(result.outdated[0].discovered, true);
+	assert.equal(result.outdated[0].status, 'removed');
+});
+
+test('undiscovered custom recipes remain available without becoming outdated', () => {
+	const result = reconcileOutdatedRecipes([{
+		id: 'custom',
+		name: 'Custom Mixture',
+		requiredKeywords: ['Fire']
+	}], {}, []);
+
+	assert.deepEqual(result.activeRecipes.map(recipe => recipe.id), ['custom']);
+	assert.equal(result.outdated.length, 0);
 });

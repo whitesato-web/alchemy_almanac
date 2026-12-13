@@ -78,6 +78,24 @@ main { padding: 24px 0 42px; }
 }
 .notice-error { border-color: var(--red); background: #f0d7c6; color: var(--red); }
 
+.status-dashboard {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
+  margin: 0 0 14px;
+  padding: 9px 10px;
+  border: 1px solid var(--line);
+  background: #fbf2dfc9;
+}
+.status-dashboard div {
+  display: grid;
+  gap: 2px;
+  text-align: center;
+}
+.status-dashboard span { color: var(--muted); font-size: 11px; }
+.status-dashboard strong { font-size: 16px; }
+.mobile-nav { display: none; }
+
 .tabs {
   display: flex;
   gap: 3px;
@@ -315,6 +333,28 @@ h3 { font-size: 18px; }
   color: var(--muted);
 }
 .field textarea { min-height: 68px; resize: vertical; }
+.filter-field {
+  display: grid;
+  gap: 5px;
+  margin: 0 0 12px;
+  max-width: 420px;
+}
+.filter-field > span { font-size: 14px; font-weight: 600; }
+.filter-field input,
+.filter-field select {
+  width: 100%;
+  min-height: 40px;
+  padding: 8px 9px;
+  border: 1px solid #a68e67;
+  background: #fbf2dfc9;
+  color: var(--ink);
+}
+.inventory-filter-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 180px;
+  gap: 12px;
+  margin-top: 12px;
+}
 .field-wide { grid-column: 1 / -1; }
 .field-action { align-self: end; }
 .harvest-form .field-action {
@@ -377,6 +417,27 @@ h3 { font-size: 18px; }
 }
 .result-success { border-color: var(--green); }
 .result-error { border-color: var(--red); background: #f0d7c6; color: var(--red); }
+
+.outdated-recipes:empty { display: none; }
+.outdated-banner {
+  margin: 0 0 16px;
+  padding: 12px;
+  border: 2px solid #9b5b38;
+  background: #f2dfc0;
+}
+.outdated-banner h3 { margin-bottom: 5px; color: #743824; }
+.outdated-record {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 6px 10px;
+  margin-top: 8px;
+  padding: 9px;
+  border: 1px solid #d2a77e;
+  background: #fff7e7;
+}
+.outdated-record p { grid-column: 1 / -1; margin: 0; }
+.outdated-record .button { grid-column: 2; grid-row: 1 / span 2; align-self: center; }
+.outdated-banner > .button { margin-top: 10px; }
 
 .item-list { display: grid; gap: 0; margin-top: 10px; }
 .inventory-groups { display: grid; gap: 10px; margin-top: 20px; }
@@ -481,6 +542,33 @@ h3 { font-size: 18px; }
 
 @media (max-width: 600px) {
   .app-shell { width: 100%; padding: 0 26px 0 40px; }
+  .status-dashboard { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .inventory-filter-row { grid-template-columns: 1fr; }
+  .tabs { display: none; }
+  .mobile-nav {
+    position: fixed;
+    z-index: 50;
+    right: 8px;
+    bottom: 8px;
+    left: 8px;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    border: 1px solid var(--ink);
+    background: var(--paper-light);
+    box-shadow: 0 -4px 18px #30291f26;
+  }
+  .mobile-nav button {
+    min-height: 52px;
+    border: 0;
+    border-right: 1px solid var(--line);
+    background: transparent;
+    color: var(--muted);
+    font-size: 12px;
+    font-weight: 700;
+  }
+  .mobile-nav button:last-child { border-right: 0; }
+  .mobile-nav button.active { background: var(--green); color: #fff3d8; }
+  main { padding-bottom: 82px; }
   .site-header { min-height: 60px; }
   .brand strong { font-size: 17px; }
   main { padding-top: 17px; }

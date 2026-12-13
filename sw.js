@@ -1,4 +1,4 @@
-const CACHE_NAME = 'almanac-shell-v56';
+const CACHE_NAME = 'almanac-shell-v57';
 const APP_ASSETS = [
   './',
   './index.html',
@@ -34,6 +34,10 @@ self.addEventListener('activate', event => {
         .map(key => caches.delete(key))))
       .then(() => self.clients.claim())
   );
+});
+
+self.addEventListener('message', event => {
+  if (event.data?.type === 'SKIP_WAITING') self.skipWaiting();
 });
 
 self.addEventListener('fetch', event => {

@@ -21,7 +21,7 @@ import {
 	rollFloraGathering
 } from './fieldcraft-engine.js';
 import { getKeywordAudit } from './keyword-audit.js';
-import { partitionRecipeCatalog, synchronizeCraftedInventory, synchronizeRecipeCatalog } from './recipe-catalog.js';
+import { partitionRecipeCatalog, reconcileOutdatedRecipes, synchronizeCraftedInventory, synchronizeRecipeCatalog } from './recipe-catalog.js';
 import { normalizeFaunaCatalog } from './catalog-adapters.js';
 
 const STORAGE_KEY = 'alchemists-almanac:data:v3';
@@ -31,6 +31,7 @@ let installPrompt;
 let floraTables = [];
 let faunaCatalog = [];
 let ingredientCatalog = [];
+let activeCatalogRecipes = [];
 let keywordAuditSort = { key: 'keyword', direction: 'asc' };
 let skippedCatalogRecipes = [];
 let validCatalogRecipeCount = 0;
@@ -143,6 +144,7 @@ function readState() {
 			recipes: [],
 			inventory: [],
 			forageTable: [],
+			outdatedRecipes: [],
 			player: createPlayerState({
 				...(legacyPlayer || {}),
 				discoveredKeywords: [],
@@ -158,6 +160,9 @@ function readState() {
 	const normalized = {
 		...parsed,
 		recipes: normalizedRecipes,
+		outdatedRecipes: Array.isArray(parsed.outdatedRecipes)
+			? parsed.outdatedRecipes.filter(record => record?.id && record?.name)
+			: [],
 		inventory: parsed.inventory.map(item => createInventoryItem({
 			...item,
 			id: item.id || item.inventoryId,
@@ -173,6 +178,7 @@ function readState() {
 				.some(keyword => normalizeName(keyword) === 'any')) ||
 		parsed.recipes.some(recipe => !recipe.id) ||
 		parsed.inventory.some(item => !item.id || item.quantity === undefined) ||
+		parsed.outdatedRecipes !== undefined && !Array.isArray(parsed.outdatedRecipes) ||
 		!Array.isArray(parsed.forageTable)) {
 		localStorage.setItem(STORAGE_KEY, JSON.stringify(normalized));
 	}
@@ -182,6 +188,7 @@ function readState() {
 function updateState(updater) {
 	const nextState = {
 		recipes: state.recipes.map(recipe => ({ ...recipe })),
+		outdatedRecipes: (state.outdatedRecipes || []).map(record => ({ ...record })),
 		inventory: state.inventory.map(item => ({ ...item })),
 		forageTable: state.forageTable.map(entry => ({ ...entry, ingredient: { ...entry.ingredient } })),
 		player: createPlayerState(state.player)
@@ -320,8 +327,14 @@ function effectProfileFromFields(fields) {
 function renderRecipeList() {
 	const list = document.getElementById('recipe-list');
 	list.replaceChildren();
+	renderOutdatedRecipes();
+	const outdatedIds = new Set((state.outdatedRecipes || []).map(record => record.id));
+	const search = normalizeName(document.getElementById('recipe-search')?.value || '');
 	const playerRecipes = state.recipes
+		.filter(recipe => !outdatedIds.has(recipe.id))
 		.filter(recipe => state.player.recipeDiscoveries[recipe.id]?.discovered === true)
+		.filter(recipe => !search ||
+			normalizeName(`${recipe.name} ${recipe.fullEffect}`).includes(search))
 		.sort((left, right) => left.name.localeCompare(right.name, undefined, { sensitivity: 'base' }));
 	const recipeCount = playerRecipes.length;
 	document.getElementById('recipe-count').textContent = `${recipeCount} ${recipeCount === 1 ? 'recipe' : 'recipes'}`;
@@ -340,6 +353,48 @@ function renderRecipeList() {
 	if (!recipeCount) list.append(createElement('p', 'empty-state', 'No discovered recipes yet.'));
 }
 
+function renderOutdatedRecipes() {
+	const container = document.getElementById('outdated-recipes');
+	if (!container) return;
+	container.replaceChildren();
+	const records = state.outdatedRecipes || [];
+	if (!records.length) return;
+	const banner = createElement('section', 'outdated-banner');
+	banner.append(createElement('h3', '', `${records.length} outdated recipe ${records.length === 1 ? 'record' : 'records'}`));
+	banner.append(createElement('p', 'section-copy',
+		'These recipes were in your known-recipes cache but are no longer in the active catalog. They cannot be crafted or discovered.'));
+	for (const record of records) {
+		const row = createElement('article', 'outdated-record');
+		row.append(createElement('strong', '', record.name));
+		row.append(createElement('span', 'rarity', record.discovered ? 'Previously discovered' : 'Cached record'));
+		if (record.fullEffect) row.append(createElement('p', 'item-note', record.fullEffect));
+		const remove = createElement('button', 'button button-small button-outline', 'Remove from Known Recipes');
+		remove.type = 'button';
+		remove.dataset.removeOutdatedRecipe = record.id;
+		row.append(remove);
+		banner.append(row);
+	}
+	const removeAll = createElement('button', 'button button-dedicated', 'Remove All Outdated Recipes');
+	removeAll.type = 'button';
+	removeAll.id = 'remove-all-outdated';
+	banner.append(removeAll);
+	container.append(banner);
+}
+
+function renderStatusDashboard() {
+	const stock = state.inventory
+		.filter(item => !isCraftedItem(item))
+		.reduce((total, item) => total + inventoryQuantityOf(item), 0);
+	const outdatedIds = new Set((state.outdatedRecipes || []).map(record => record.id));
+	const knownRecipes = state.recipes
+		.filter(recipe => !outdatedIds.has(recipe.id))
+		.filter(recipe => state.player.recipeDiscoveries[recipe.id]?.discovered === true).length;
+	document.getElementById('dashboard-level').textContent = String(state.player.level);
+	document.getElementById('dashboard-stock').textContent = String(stock);
+	document.getElementById('dashboard-recipes').textContent = String(knownRecipes);
+	document.getElementById('dashboard-keywords').textContent = String(state.player.discoveredKeywords.length);
+}
+
 function renderInventoryList() {
 	const totalStock = state.inventory
 		.filter(item => !isCraftedItem(item))
@@ -356,8 +411,22 @@ function renderInventoryList() {
 		{ id: 'other', label: 'Other Concoctions' }
 	];
 	const buckets = new Map(groups.map(group => [group.id, []]));
+	const search = normalizeName(document.getElementById('inventory-search')?.value || '');
+	const filter = document.getElementById('inventory-filter')?.value || 'all';
 	for (const item of state.inventory) {
 		const groupId = getInventoryGroup(item);
+		const haystack = normalizeName([
+			item.name || item.Name,
+			item.rarity,
+			item.category || item.Category,
+			...(item.keywords || [])
+		].join(' '));
+		if (search && !haystack.includes(search)) continue;
+		if (filter === 'flora' && groupId !== 'flora') continue;
+		if (filter === 'fauna' && groupId !== 'fauna') continue;
+		if (filter === 'components' && groupId !== 'components') continue;
+		if (filter === 'products' && !isCraftedItem(item)) continue;
+		if (filter === 'low' && inventoryQuantityOf(item) > 2) continue;
 		buckets.get(groupId).push(item);
 	}
 	const container = document.getElementById('inventory-groups');
@@ -457,7 +526,9 @@ function renderCraftForm() {
 	const placeholder = createElement('option', '', 'Choose a recipe');
 	placeholder.value = '';
 	select.append(placeholder);
+	const outdatedIds = new Set((state.outdatedRecipes || []).map(record => record.id));
 	for (const recipe of state.recipes.filter(item =>
+		!outdatedIds.has(item.id) &&
 		state.player.recipeDiscoveries[item.id]?.discovered === true
 	)) {
 		const option = createElement('option', '', recipe.name);
@@ -465,6 +536,7 @@ function renderCraftForm() {
 		select.append(option);
 	}
 	const knownRecipes = state.recipes.filter(recipe =>
+		!outdatedIds.has(recipe.id) &&
 		state.player.recipeDiscoveries[recipe.id]?.discovered === true
 	);
 	select.value = knownRecipes.some(recipe => recipe.id === selectedRecipeId) ? selectedRecipeId : '';
@@ -492,6 +564,7 @@ function renderCraftForm() {
 }
 
 function render() {
+	renderStatusDashboard();
 	renderRecipeList();
 	renderInventoryList();
 	renderCraftForm();
@@ -886,6 +959,7 @@ async function loadPdfCatalog() {
 	}
 	floraTables = flora;
 	faunaCatalog = fauna;
+	activeCatalogRecipes = recipes;
 	skippedCatalogRecipes = skippedRecipes;
 	validCatalogRecipeCount = recipes.length;
 	renderKeywordAudit();
@@ -952,12 +1026,29 @@ async function loadPdfCatalog() {
 	}
 	ingredientCatalog = [...catalogByName.values()];
 
-	const synchronizedRecipes = synchronizeRecipeCatalog(state.recipes, recipes);
+	const reconciled = reconcileOutdatedRecipes(state.recipes, state.player.recipeDiscoveries, recipes);
+	const reconciledOutdated = new Map((state.outdatedRecipes || []).map(record => [record.id, record]));
+	for (const record of reconciled.outdated) {
+		reconciledOutdated.set(record.id, {
+			...reconciledOutdated.get(record.id),
+			...record
+		});
+	}
+	const currentOutdatedIds = new Set(reconciled.outdated.map(record => record.id));
+	for (const record of reconciledOutdated.values()) {
+		if (recipes.some(recipe => recipe.id === record.id)) reconciledOutdated.delete(record.id);
+	}
+	const synchronizedRecipes = synchronizeRecipeCatalog(reconciled.activeRecipes, recipes);
 	const synchronizedInventory = synchronizeCraftedInventory(state.inventory, synchronizedRecipes);
-	if (synchronizedRecipes !== state.recipes || synchronizedInventory !== state.inventory) {
+	const outdatedRecipes = [...reconciledOutdated.values()];
+	if (synchronizedRecipes !== state.recipes ||
+		synchronizedInventory !== state.inventory ||
+		outdatedRecipes.some(record => !state.outdatedRecipes?.some(saved => saved.id === record.id)) ||
+		(state.outdatedRecipes?.length || 0) !== outdatedRecipes.length) {
 		updateState(nextState => {
 			nextState.recipes = synchronizedRecipes;
 			nextState.inventory = synchronizedInventory;
+			nextState.outdatedRecipes = outdatedRecipes;
 		});
 	}
 	render();
@@ -1109,7 +1200,7 @@ function validateBackup(value) {
 			keywordCount < 1 || keywordCount > 9 ||
 			normalizeKeywords(recipe && (recipe.requiredKeywords || recipe.keywordPool))
 				.some(keyword => normalizeName(keyword) === 'any') ||
-			!['potion', 'throwable', 'intermediate'].includes(outputType) ||
+			!['potion', 'throwable', 'oil', 'gear', 'intermediate'].includes(outputType) ||
 			(outputType === 'intermediate' &&
 				(productKeywordCount < 1 || productKeywordCount > 4)) ||
 			(outputType !== 'intermediate' && productKeywordCount > 4)) {
@@ -1132,6 +1223,9 @@ function validateBackup(value) {
 	}
 	return {
 		recipes: value.recipes.map(recipe => ({ ...recipe })),
+		outdatedRecipes: Array.isArray(value.outdatedRecipes)
+			? value.outdatedRecipes.filter(record => record?.id && record?.name)
+			: [],
 		inventory: value.inventory.map(item => ({ ...item })),
 		forageTable: (value.forageTable || []).map(entry => createForageEntry(entry)),
 		player: value.player ? createPlayerState(value.player) : createPlayerState()
@@ -1154,15 +1248,44 @@ function bindEvents() {
 	document.querySelectorAll('[data-tab]').forEach(button => {
 		button.addEventListener('click', () => {
 			document.querySelectorAll('[data-tab]').forEach(tab => {
-				const active = tab === button;
+				const active = tab.dataset.tab === button.dataset.tab;
 				tab.classList.toggle('active', active);
 				tab.setAttribute('aria-selected', String(active));
 			});
+
+			document.getElementById('recipe-search').addEventListener('input', renderRecipeList);
+			document.getElementById('inventory-search').addEventListener('input', renderInventoryList);
+			document.getElementById('inventory-filter').addEventListener('change', renderInventoryList);
 			document.querySelectorAll('[data-panel]').forEach(panel => {
 				panel.hidden = panel.dataset.panel !== button.dataset.tab;
 			});
 			showNotice('');
 		});
+	});
+
+	document.getElementById('outdated-recipes').addEventListener('click', event => {
+		const removeButton = event.target.closest('[data-remove-outdated-recipe]');
+		const removeAll = event.target.closest('#remove-all-outdated');
+		if (!removeButton && !removeAll) return;
+		if (removeAll) {
+			if (!window.confirm(`Remove all ${state.outdatedRecipes.length} outdated recipe records from known recipes?`)) return;
+			updateState(nextState => {
+				for (const record of nextState.outdatedRecipes) {
+					delete nextState.player.recipeDiscoveries[record.id];
+				}
+				nextState.outdatedRecipes = [];
+			});
+			showNotice('All outdated recipe records were removed.');
+			return;
+		}
+		const id = removeButton.dataset.removeOutdatedRecipe;
+		const record = state.outdatedRecipes.find(item => item.id === id);
+		if (!record || !window.confirm(`Remove "${record.name}" from your known recipes?`)) return;
+		updateState(nextState => {
+			nextState.outdatedRecipes = nextState.outdatedRecipes.filter(item => item.id !== id);
+			delete nextState.player.recipeDiscoveries[id];
+		});
+		showNotice(`Removed outdated recipe "${record.name}".`);
 	});
 
 	document.getElementById('keyword-audit').addEventListener('click', event => {
@@ -1185,7 +1308,11 @@ function bindEvents() {
 	document.getElementById('experiment-ingredients').addEventListener('change', renderExperimentIngredientSelectors);
 	document.getElementById('craft-form').addEventListener('submit', event => {
 		event.preventDefault();
-		const recipe = state.recipes.find(item => item.id === document.getElementById('craft-recipe').value);
+		const recipeId = document.getElementById('craft-recipe').value;
+		const outdatedIds = new Set((state.outdatedRecipes || []).map(record => record.id));
+		const recipe = !outdatedIds.has(recipeId)
+			? state.recipes.find(item => item.id === recipeId)
+			: null;
 		const result = !recipe
 			? { success: false, message: 'Choose a known recipe before crafting.' }
 			: !state.player.recipeDiscoveries[recipe.id]?.discovered
@@ -1212,10 +1339,12 @@ function bindEvents() {
 
 	document.getElementById('experiment-button').addEventListener('click', () => {
 		const selections = getSelections('experiment-ingredients');
+		const outdatedIds = new Set((state.outdatedRecipes || []).map(record => record.id));
+		const eligibleRecipes = state.recipes.filter(recipe => !outdatedIds.has(recipe.id));
 		const result = experimentWithIngredients({
 			inventory: state.inventory,
 			selections,
-			recipes: state.recipes,
+			recipes: eligibleRecipes,
 			knownRecipeIds: Object.entries(state.player.recipeDiscoveries)
 				.filter(([, discovery]) => discovery?.discovered === true)
 				.map(([recipeId]) => recipeId),
@@ -1600,10 +1729,24 @@ function bindEvents() {
 			let message;
 			if (type === 'backup') {
 				const imported = validateBackup(JSON.parse(contents));
+				let restoredOutdated = imported.outdatedRecipes;
+				let restoredRecipes = imported.recipes;
+				if (activeCatalogRecipes.length) {
+					const reconciled = reconcileOutdatedRecipes(
+						imported.recipes,
+						createPlayerState(imported.player).recipeDiscoveries,
+						activeCatalogRecipes
+					);
+					restoredRecipes = reconciled.activeRecipes;
+					const existingOutdated = new Map(restoredOutdated.map(record => [record.id, record]));
+					for (const record of reconciled.outdated) existingOutdated.set(record.id, record);
+					restoredOutdated = [...existingOutdated.values()];
+				}
 				updateState(nextState => {
-					nextState.recipes = imported.recipes.map(recipe => createRecipe(recipe));
+					nextState.recipes = restoredRecipes.map(recipe => createRecipe(recipe));
 					nextState.inventory = imported.inventory.map(item => createInventoryItem(item));
 					nextState.forageTable = Array.isArray(imported.forageTable) ? imported.forageTable : [];
+					nextState.outdatedRecipes = restoredOutdated;
 					nextState.player = createPlayerState(imported.player);
 				});
 				message = `Backup restored: ${imported.recipes.length} recipes and ${imported.inventory.length} inventory items.`;
@@ -1623,6 +1766,7 @@ function bindEvents() {
 				version: 2,
 				exportedAt: new Date().toISOString(),
 				recipes: state.recipes,
+				outdatedRecipes: state.outdatedRecipes || [],
 				inventory: state.inventory,
 				forageTable: state.forageTable,
 				player: state.player

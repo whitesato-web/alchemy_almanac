@@ -56,6 +56,40 @@ export function synchronizeRecipeCatalog(savedRecipes, catalogRecipes) {
 	return changed ? synchronized : savedRecipes;
 }
 
+export function reconcileOutdatedRecipes(savedRecipes, playerRecipeDiscoveries, catalogRecipes) {
+	const catalogById = new Map(catalogRecipes.filter(recipe => recipe.id).map(recipe => [recipe.id, recipe]));
+	const activeRecipes = [];
+	const outdated = [];
+	for (const saved of savedRecipes) {
+		const catalogRecipe = catalogById.get(saved.id);
+		if (catalogRecipe) {
+			activeRecipes.push(saved);
+			continue;
+		}
+		const discovery = playerRecipeDiscoveries?.[saved.id];
+		if (!discovery?.discovered) {
+			activeRecipes.push(saved);
+			continue;
+		}
+		outdated.push({
+			id: saved.id,
+			name: saved.name || 'Unnamed recipe',
+			fullEffect: saved.fullEffect || '',
+			status: 'removed',
+			discovered: discovery?.discovered === true,
+			preservedAt: discovery?.outdatedPreservedAt || new Date().toISOString(),
+			requiredKeywords: [...normalizeKeywords(saved.requiredKeywords)],
+			outputKeywords: getRecipeOutputKeywords(saved)
+		});
+	}
+	for (const catalogRecipe of catalogRecipes) {
+		if (!activeRecipes.some(recipe => recipe.id === catalogRecipe.id)) {
+			activeRecipes.push(createRecipe(catalogRecipe));
+		}
+	}
+	return { activeRecipes, outdated };
+}
+
 export function synchronizeCraftedInventory(inventory, recipes) {
 	const recipesById = new Map(recipes.map(recipe => [recipe.id, recipe]));
 	const recipesByName = new Map();

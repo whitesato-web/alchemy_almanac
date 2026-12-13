@@ -19,10 +19,17 @@
         <strong>Alchemy Notebook</strong>
       </a>
       <button id="install-button" class="button button-outline" type="button" hidden>Install app</button>
+      <button id="update-button" class="button button-outline" type="button" hidden>Update available</button>
     </header>
 
     <main>
       <div id="app-notice" class="notice" role="status" aria-live="polite" hidden></div>
+      <aside id="status-dashboard" class="status-dashboard" aria-label="Almanac status">
+        <div><span>Level</span><strong id="dashboard-level">1</strong></div>
+        <div><span>Stock</span><strong id="dashboard-stock">0</strong></div>
+        <div><span>Known recipes</span><strong id="dashboard-recipes">0</strong></div>
+        <div><span>Discovered keywords</span><strong id="dashboard-keywords">0</strong></div>
+      </aside>
 
       <nav class="tabs" aria-label="Almanac sections">
         <button class="tab active" type="button" data-tab="craft" aria-selected="true">Craft</button>
@@ -33,6 +40,12 @@
         <button class="tab" type="button" data-tab="player" aria-selected="false">Player</button>
         <button class="tab" type="button" data-tab="data" aria-selected="false">Import / Export</button>
         <button class="tab" type="button" data-tab="sanity-check" aria-selected="false">Admin · SanityCheck</button>
+      </nav>
+      <nav class="mobile-nav" aria-label="Primary mobile sections">
+        <button type="button" data-tab="craft" class="active" aria-selected="true">Craft</button>
+        <button type="button" data-tab="forage" aria-selected="false">Forage</button>
+        <button type="button" data-tab="experiment" aria-selected="false">Experiment</button>
+        <button type="button" data-tab="inventory" aria-selected="false">Inventory</button>
       </nav>
 
       <section class="panel" data-panel="craft">
@@ -129,6 +142,11 @@
           <span id="recipe-count" class="count-pill">0 recipes</span>
         </div>
         <p class="section-copy">Recipes you have discovered through experimentation.</p>
+        <label class="filter-field">
+          <span>Search known recipes</span>
+          <input id="recipe-search" type="search" placeholder="Name or effect">
+        </label>
+        <div id="outdated-recipes" class="outdated-recipes" role="region" aria-live="polite"></div>
         <div id="recipe-list" class="item-list"></div>
       </section>
 
@@ -137,6 +155,23 @@
           <h2>Inventory</h2>
           <span id="inventory-count" class="count-pill">0 items</span>
         </div>
+          <div class="inventory-filter-row">
+            <label class="filter-field">
+              <span>Search inventory</span>
+              <input id="inventory-search" type="search" placeholder="Name, rarity, or keyword">
+            </label>
+            <label class="filter-field">
+              <span>Filter</span>
+              <select id="inventory-filter">
+                <option value="all">All items</option>
+                <option value="flora">Flora</option>
+                <option value="fauna">Fauna</option>
+                <option value="components">Components</option>
+                <option value="products">Crafted products</option>
+                <option value="low">Low stock</option>
+              </select>
+            </label>
+          </div>
         <form id="inventory-form" class="form-grid inventory-entry-form">
           <label class="field">
             <span>Name</span>
@@ -231,13 +266,30 @@
   <script>
     if ('serviceWorker' in navigator) {
       window.addEventListener('load', () => {
-        navigator.serviceWorker.register('../sw.js', { scope: '../' })
-          .catch(error => {
-            const notice = document.getElementById('app-notice');
-            notice.hidden = false;
-            notice.textContent = `Offline support could not be enabled: ${error.message}`;
-            notice.classList.add('notice-error');
+        navigator.serviceWorker.register('../sw.js', { scope: '../' }).then(registration => {
+          const showUpdate = worker => {
+            const button = document.getElementById('update-button');
+            button.hidden = false;
+            button.onclick = () => {
+              button.disabled = true;
+              worker.postMessage({ type: 'SKIP_WAITING' });
+            };
+          };
+          if (registration.waiting) showUpdate(registration.waiting);
+          registration.addEventListener('updatefound', () => {
+            const worker = registration.installing;
+            if (!worker) return;
+            worker.addEventListener('statechange', () => {
+              if (worker.state === 'installed' && navigator.serviceWorker.controller) showUpdate(worker);
+            });
           });
+        }).catch(error => {
+          const notice = document.getElementById('app-notice');
+          notice.hidden = false;
+          notice.textContent = `Offline support could not be enabled: ${error.message}`;
+          notice.classList.add('notice-error');
+        });
+        navigator.serviceWorker.addEventListener('controllerchange', () => window.location.reload());
       });
     }
   </script>
