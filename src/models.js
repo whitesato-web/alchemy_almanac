@@ -1,7 +1,7 @@
 export const RARITIES = Object.freeze(['Common', 'Uncommon', 'Rare', 'Very Rare', 'Legendary']);
 export const INGREDIENT_CATEGORIES = Object.freeze(['flora', 'fauna', 'concoction']);
 export const RECIPE_TIERS = Object.freeze(['Novice', 'Adept', 'Expert', 'Master']);
-export const RECIPE_OUTPUT_TYPES = Object.freeze(['Potion', 'Throwable', 'Intermediate']);
+export const RECIPE_OUTPUT_TYPES = Object.freeze(['Potion', 'Throwable', 'Oil', 'Gear', 'Intermediate']);
 export const ABILITY_SCORES = Object.freeze([
 	{ id: 'strength', label: 'Strength', abbreviation: 'STR' },
 	{ id: 'dexterity', label: 'Dexterity', abbreviation: 'DEX' },
@@ -113,7 +113,7 @@ export function createInventoryItem(input = {}) {
 	const outputTypeValue = input.outputType ?? input.outputtype;
 	const outputType = outputTypeKey(outputTypeValue);
 	if (String(outputTypeValue || '').trim() && !outputType) {
-		throw new TypeError('Inventory outputType must be Potion, Throwable, or Intermediate.');
+		throw new TypeError('Inventory outputType must be Potion, Throwable, Oil, Gear, or Intermediate.');
 	}
 	const explicitIntermediate = input.isIntermediate === true ||
 		['true', '1', 'yes'].includes(String(input.isIntermediate || '').toLowerCase()) ||
@@ -182,7 +182,7 @@ export function createForageEntry(input = {}) {
  * @property {string} id
  * @property {string} name
  * @property {string} tier
- * @property {'Potion'|'Throwable'|'Intermediate'} outputType
+ * @property {'Potion'|'Throwable'|'Oil'|'Gear'|'Intermediate'} outputType
  * @property {string[]} requiredKeywords A one-to-nine-keyword multiset.
  * @property {string[]} outputKeywords Optional one-to-four-keyword product profile.
  * @property {string} fullEffect
@@ -203,7 +203,7 @@ export function createRecipe(input = {}) {
 		throw new TypeError('Recipe requirements cannot use the deprecated Any wildcard.');
 	}
 	const outputType = outputTypeKey(input.outputType || input.outputtype || 'Potion');
-	if (!outputType) throw new TypeError('Recipe outputType must be Potion, Throwable, or Intermediate.');
+	if (!outputType) throw new TypeError('Recipe outputType must be Potion, Throwable, Oil, Gear, or Intermediate.');
 	const outputKeywords = getRecipeOutputKeywords(input);
 	if (outputKeywords.length > 4) {
 		throw new RangeError('Recipes can define up to four product keywords.');

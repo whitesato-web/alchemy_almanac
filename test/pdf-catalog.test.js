@@ -74,7 +74,7 @@ test('Recipes catalog preserves supported keyword recipes and product profiles',
 	assert.ok(craftableRecipes.length > 0);
 	assert.doesNotThrow(() => craftableRecipes.forEach(recipe => createRecipe(recipe)));
 	assert.ok(recipes.every(recipe => requiredCount(recipe) <= 9));
-	assert.ok(recipes.every(recipe => ['Potion', 'Throwable', 'Intermediate'].includes(recipe.outputType)));
+	assert.ok(recipes.every(recipe => ['Potion', 'Throwable', 'Oil', 'Gear', 'Intermediate'].includes(recipe.outputType)));
 	assert.equal(recipes.find(recipe => recipe.name === 'Tanglefoot Bag')?.outputType, 'Throwable');
 	assert.ok(recipes.filter(recipe => recipe.outputType === 'Intermediate')
 		.every(recipe => recipe.outputKeywords.length >= 1 && recipe.outputKeywords.length <= 4));

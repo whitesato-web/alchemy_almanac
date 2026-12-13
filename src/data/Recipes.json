@@ -26,8 +26,7 @@
     "rarity": "Common",
     "requiredKeywords": [
       "Acid",
-      "Fire",
-      "Water"
+      "Fire"
     ],
     "outputKeywords": [],
     "fullEffect": "Concentrated acid solution. Deals 2d4 acid damage on impact and dissolves nonmagical metal locks over 1 minute."
@@ -43,8 +42,7 @@
     "rarity": "Common",
     "requiredKeywords": [
       "Acid",
-      "Water",
-      "Necrotic"
+      "Water"
     ],
     "outputKeywords": [],
     "fullEffect": "Highly reactive acid tincture. Deals 2d6 acid damage and bypasses stone/organic natural armor."
@@ -72,7 +70,7 @@
     "type": "herbalAlchemy",
     "tableName": "Herbal Alchemy",
     "tool": "Alchemist's supplies",
-    "outputType": "Potion",
+    "outputType": "Gear",
     "rarity": "Common",
     "requiredKeywords": [
       "Fire",
@@ -120,7 +118,7 @@
     "type": "herbalAlchemy",
     "tableName": "Herbal Alchemy",
     "tool": "Alchemist's supplies",
-    "outputType": "Potion",
+    "outputType": "Throwable",
     "rarity": "Uncommon",
     "requiredKeywords": [
       "Fire",
@@ -182,24 +180,6 @@
     "fullEffect": "Mixed into food or drink; grants 1d6 temporary hit points for 8 hours."
   },
   {
-    "id": "pdf-recipe-012",
-    "name": "Gunpowder (8lbs) ↑",
-    "pdfName": "Gunpowder (8lbs) ↑",
-    "type": "herbalAlchemy",
-    "tableName": "Herbal Alchemy",
-    "tool": "Alchemist's supplies",
-    "outputType": "Potion",
-    "rarity": "Uncommon",
-    "requiredKeywords": [
-      "Fire",
-      "Earth",
-      "Air",
-      "Force"
-    ],
-    "outputKeywords": [],
-    "fullEffect": "Explodes if exposed to flame or spark. Deals 3d6 bludgeoning damage in a 10-foot radius (DC 12 Dex save for half)."
-  },
-  {
     "id": "pdf-recipe-013",
     "name": "Liquid Courage",
     "pdfName": "Liquid Courage",
@@ -240,7 +220,7 @@
     "type": "herbalAlchemy",
     "tableName": "Herbal Alchemy",
     "tool": "Alchemist's supplies",
-    "outputType": "Potion",
+    "outputType": "Oil",
     "rarity": "Uncommon",
     "requiredKeywords": [
       "Fire",
@@ -258,7 +238,7 @@
     "type": "herbalAlchemy",
     "tableName": "Herbal Alchemy",
     "tool": "Alchemist's supplies",
-    "outputType": "Potion",
+    "outputType": "Oil",
     "rarity": "Common",
     "requiredKeywords": [
       "Fire",
@@ -274,7 +254,7 @@
     "type": "herbalAlchemy",
     "tableName": "Herbal Alchemy",
     "tool": "Alchemist's supplies",
-    "outputType": "Potion",
+    "outputType": "Oil",
     "rarity": "Uncommon",
     "requiredKeywords": [
       "Water",
@@ -292,7 +272,7 @@
     "type": "herbalAlchemy",
     "tableName": "Herbal Alchemy",
     "tool": "Alchemist's supplies",
-    "outputType": "Potion",
+    "outputType": "Oil",
     "rarity": "Very Rare",
     "requiredKeywords": [
       "Air",
@@ -314,7 +294,7 @@
     "type": "herbalAlchemy",
     "tableName": "Herbal Alchemy",
     "tool": "Alchemist's supplies",
-    "outputType": "Potion",
+    "outputType": "Oil",
     "rarity": "Uncommon",
     "requiredKeywords": [
       "Water",
@@ -332,7 +312,7 @@
     "type": "herbalAlchemy",
     "tableName": "Herbal Alchemy",
     "tool": "Alchemist's supplies",
-    "outputType": "Potion",
+    "outputType": "Oil",
     "rarity": "Common",
     "requiredKeywords": [
       "Life",
@@ -342,29 +322,13 @@
     "fullEffect": "Coats an object to emit bright light in a 20-foot radius and dim light for an additional 20 feet for 1 hour."
   },
   {
-    "id": "pdf-recipe-021",
-    "name": "Oil of Magic Stones",
-    "pdfName": "Oil of Magic Stones",
-    "type": "herbalAlchemy",
-    "tableName": "Herbal Alchemy",
-    "tool": "Herbalism kit",
-    "outputType": "Potion",
-    "rarity": "Common",
-    "requiredKeywords": [
-      "Water",
-      "Earth"
-    ],
-    "outputKeywords": [],
-    "fullEffect": "Coats up to 3 pebbles. Thrown or slung pebbles deal 1d6 + spellcasting ability modifier magical damage."
-  },
-  {
     "id": "pdf-recipe-022",
     "name": "Oil of Magic Vestment",
     "pdfName": "Oil of Magic Vestment",
     "type": "herbalAlchemy",
     "tableName": "Herbal Alchemy",
     "tool": "Alchemist's supplies",
-    "outputType": "Potion",
+    "outputType": "Oil",
     "rarity": "Uncommon",
     "requiredKeywords": [
       "Water",
@@ -382,7 +346,7 @@
     "type": "herbalAlchemy",
     "tableName": "Herbal Alchemy",
     "tool": "Alchemist's supplies",
-    "outputType": "Potion",
+    "outputType": "Oil",
     "rarity": "Rare",
     "requiredKeywords": [
       "Water",
@@ -402,7 +366,7 @@
     "type": "herbalAlchemy",
     "tableName": "Herbal Alchemy",
     "tool": "Alchemist's supplies",
-    "outputType": "Potion",
+    "outputType": "Oil",
     "rarity": "Very Rare",
     "requiredKeywords": [
       "Water",
@@ -424,7 +388,7 @@
     "type": "herbalAlchemy",
     "tableName": "Herbal Alchemy",
     "tool": "Alchemist's supplies",
-    "outputType": "Potion",
+    "outputType": "Oil",
     "rarity": "Common",
     "requiredKeywords": [
       "Water",
@@ -440,7 +404,7 @@
     "type": "herbalAlchemy",
     "tableName": "Herbal Alchemy",
     "tool": "Alchemist's supplies",
-    "outputType": "Potion",
+    "outputType": "Oil",
     "rarity": "Uncommon",
     "requiredKeywords": [
       "Fire",
@@ -458,7 +422,7 @@
     "type": "herbalAlchemy",
     "tableName": "Herbal Alchemy",
     "tool": "Alchemist's supplies",
-    "outputType": "Potion",
+    "outputType": "Oil",
     "rarity": "Very Rare",
     "requiredKeywords": [
       "Life",
@@ -474,29 +438,13 @@
     "fullEffect": "Coats a weapon or 5 pieces of ammunition. Grants +3 bonus to attack and damage rolls for 1 hour."
   },
   {
-    "id": "pdf-recipe-028",
-    "name": "Oil of Shillelagh",
-    "pdfName": "Oil of Shillelagh",
-    "type": "herbalAlchemy",
-    "tableName": "Herbal Alchemy",
-    "tool": "Herbalism kit",
-    "outputType": "Potion",
-    "rarity": "Common",
-    "requiredKeywords": [
-      "Earth",
-      "Life"
-    ],
-    "outputKeywords": [],
-    "fullEffect": "Applied to a wooden club or quarterstaff for 1 minute. Damage die becomes 1d8 bludgeoning and uses spellcasting modifier for attacks."
-  },
-  {
     "id": "pdf-recipe-029",
     "name": "Oil of Slipperiness",
     "pdfName": "Oil of Slipperiness",
     "type": "herbalAlchemy",
     "tableName": "Herbal Alchemy",
     "tool": "Herbalism kit",
-    "outputType": "Potion",
+    "outputType": "Oil",
     "rarity": "Uncommon",
     "requiredKeywords": [
       "Water",
@@ -532,7 +480,7 @@
     "type": "herbalAlchemy",
     "tableName": "Herbal Alchemy",
     "tool": "Alchemist's supplies",
-    "outputType": "Potion",
+    "outputType": "Throwable",
     "rarity": "Uncommon",
     "requiredKeywords": [
       "Necrotic",
@@ -550,7 +498,7 @@
     "type": "herbalAlchemy",
     "tableName": "Herbal Alchemy",
     "tool": "Herbalism kit",
-    "outputType": "Potion",
+    "outputType": "Gear",
     "rarity": "Common",
     "requiredKeywords": [
       "Earth",
@@ -890,22 +838,6 @@
     "fullEffect": "Grants 10 temporary hit points and Bless spell effect for 1 hour."
   },
   {
-    "id": "pdf-recipe-051",
-    "name": "Potion of Hope",
-    "pdfName": "Potion of Hope",
-    "type": "herbalAlchemy",
-    "tableName": "Herbal Alchemy",
-    "tool": "Herbalism kit",
-    "outputType": "Potion",
-    "rarity": "Common",
-    "requiredKeywords": [
-      "Fire",
-      "Earth"
-    ],
-    "outputKeywords": [],
-    "fullEffect": "Advantage on Wisdom saving throws and death saving throws for 8 hours."
-  },
-  {
     "id": "pdf-recipe-052",
     "name": "Potion of Invisibility",
     "pdfName": "Potion of Invisibility",
@@ -1004,24 +936,6 @@
     ],
     "outputKeywords": [],
     "fullEffect": "Reduces imbiber's physical age by 1d6 + 6 years."
-  },
-  {
-    "id": "pdf-recipe-057",
-    "name": "Potion of Magic Circle",
-    "pdfName": "Potion of Magic Circle",
-    "type": "herbalAlchemy",
-    "tableName": "Herbal Alchemy",
-    "tool": "Herbalism kit",
-    "outputType": "Potion",
-    "rarity": "Uncommon",
-    "requiredKeywords": [
-      "Water",
-      "Earth",
-      "Protection",
-      "Arcane"
-    ],
-    "outputKeywords": [],
-    "fullEffect": "Poured on the ground to create a 10-foot radius Magic Circle protecting against fiends, undead, or fey for 1 hour."
   },
   {
     "id": "pdf-recipe-058",
@@ -1170,23 +1084,6 @@
     "fullEffect": "Grants resistance to nonmagical ranged weapon damage for 1 hour."
   },
   {
-    "id": "pdf-recipe-066",
-    "name": "Potion of Protection from Evil and Good",
-    "pdfName": "Potion of Protection from Evil and Good",
-    "type": "herbalAlchemy",
-    "tableName": "Herbal Alchemy",
-    "tool": "Herbalism kit",
-    "outputType": "Potion",
-    "rarity": "Common",
-    "requiredKeywords": [
-      "Life",
-      "Necrotic",
-      "Protection"
-    ],
-    "outputKeywords": [],
-    "fullEffect": "Grants Protection from Evil and Good spell effect for 10 minutes."
-  },
-  {
     "id": "pdf-recipe-067",
     "name": "Potion of Protection from Poison",
     "pdfName": "Potion of Protection from Poison",
@@ -1197,7 +1094,6 @@
     "rarity": "Common",
     "requiredKeywords": [
       "Life",
-      "Necrotic",
       "Protection"
     ],
     "outputKeywords": [],
@@ -1290,7 +1186,6 @@
     "rarity": "Common",
     "requiredKeywords": [
       "Water",
-      "Life",
       "Protection"
     ],
     "outputKeywords": [],
@@ -1395,7 +1290,7 @@
     "type": "herbalAlchemy",
     "tableName": "Herbal Alchemy",
     "tool": "Alchemist's supplies",
-    "outputType": "Potion",
+    "outputType": "Throwable",
     "rarity": "Common",
     "requiredKeywords": [
       "Water",
@@ -1431,7 +1326,7 @@
     "rarity": "Common",
     "requiredKeywords": [
       "Air",
-      "Thunder"
+      "Force"
     ],
     "outputKeywords": [],
     "fullEffect": "Hurled (20 ft); shatters with concussive sonic blast. Creatures within 10 feet take 1d6 thunder damage and fall prone (DC 11 Con save)."
@@ -1477,7 +1372,7 @@
     "type": "tissueTransmutation",
     "tableName": "Tissue Transmutation",
     "tool": "Alchemist's supplies",
-    "outputType": "Potion",
+    "outputType": "Oil",
     "rarity": "Very Rare",
     "requiredKeywords": [
       "Phase",
@@ -2131,26 +2026,6 @@
     "fullEffect": "Derived from viper venom glands; cures poison and grants resistance to poison damage for 1 hour."
   },
   {
-    "id": "pdf-recipe-117",
-    "name": "Potion of Raise Undead",
-    "pdfName": "Potion of Raise Undead",
-    "type": "tissueTransmutation",
-    "tableName": "Tissue Transmutation",
-    "tool": "Alchemist's supplies",
-    "outputType": "Potion",
-    "rarity": "Rare",
-    "requiredKeywords": [
-      "Creature",
-      "Necrotic",
-      "Necrotic",
-      "Arcane",
-      "Life",
-      "Force"
-    ],
-    "outputKeywords": [],
-    "fullEffect": "Poured over corpse; animates it as a Skeleton or Zombie under creator control for 24 hours."
-  },
-  {
     "id": "pdf-recipe-118",
     "name": "Potion of Rampage",
     "pdfName": "Potion of Rampage",
@@ -2505,7 +2380,7 @@
     "type": "tissueTransmutation",
     "tableName": "Tissue Transmutation",
     "tool": "Herbalism kit",
-    "outputType": "Potion",
+    "outputType": "Oil",
     "rarity": "Rare",
     "requiredKeywords": [
       "Earth",
@@ -2536,7 +2411,7 @@
     "outputKeywords": [
       "Arcane",
       "Force",
-      "Light",
+      "Radiant",
       "Mind"
     ],
     "fullEffect": "A concentrated intermediate catalyst; its Arcane keyword can fuel a higher-tier recipe."
@@ -2673,7 +2548,7 @@
     "type": "Oil",
     "tableName": "Standard Recipes",
     "tool": "Alchemist's supplies",
-    "outputType": "Potion",
+    "outputType": "Oil",
     "rarity": "Common",
     "requiredKeywords": [
       "Cold",
@@ -2745,8 +2620,7 @@
     "rarity": "Common",
     "requiredKeywords": [
       "Earth",
-      "Protection",
-      "Life"
+      "Protection"
     ],
     "outputKeywords": [],
     "fullEffect": "Grants +1 AC and 1d6 + 2 temporary hit points for 1 hour."
@@ -2758,7 +2632,7 @@
     "type": "Potion",
     "tableName": "Standard Recipes",
     "tool": "Alchemist's supplies",
-    "outputType": "Potion",
+    "outputType": "Gear",
     "rarity": "Uncommon",
     "requiredKeywords": [
       "Mind",
@@ -2821,7 +2695,7 @@
     "type": "Oil",
     "tableName": "Master Crafts",
     "tool": "Alchemist's supplies",
-    "outputType": "Potion",
+    "outputType": "Oil",
     "rarity": "Very Rare",
     "requiredKeywords": [
       "Vorpal",
@@ -2843,11 +2717,10 @@
     "type": "Salve",
     "tableName": "Campaign Arc",
     "tool": "Herbalism kit",
-    "outputType": "Potion",
+    "outputType": "Oil",
     "rarity": "Common",
     "requiredKeywords": [
       "Earth",
-      "Water",
       "Life"
     ],
     "outputKeywords": [],
@@ -2860,7 +2733,7 @@
     "type": "Potion",
     "tableName": "Campaign Arc",
     "tool": "Alchemist's supplies",
-    "outputType": "Potion",
+    "outputType": "Oil",
     "rarity": "Uncommon",
     "requiredKeywords": [
       "Acid",
@@ -2885,7 +2758,6 @@
       "Arcane",
       "Arcane",
       "Necrotic",
-      "Life",
       "Life",
       "Water"
     ],
@@ -2967,7 +2839,7 @@
     ],
     "requiredKeywords": [
       "Mind",
-      "Shadow",
+      "Mind",
       "Necrotic",
       "Life"
     ],
@@ -2981,7 +2853,7 @@
     "type": "Bomb",
     "tableName": "Standard Recipes",
     "tool": "Alchemist's supplies",
-    "outputType": "Potion",
+    "outputType": "Throwable",
     "rarity": "Common",
     "requiredKeywords": [
       "Mind",
@@ -3016,7 +2888,7 @@
     "outputType": "Throwable",
     "rarity": "Common",
     "requiredKeywords": [
-      "Thunder",
+      "Force",
       "Force"
     ],
     "outputKeywords": [],
@@ -3079,7 +2951,7 @@
     "type": "Oil",
     "tableName": "Standard Recipes",
     "tool": "Alchemist's supplies",
-    "outputType": "Potion",
+    "outputType": "Oil",
     "rarity": "Uncommon",
     "requiredKeywords": [
       "Fire",
@@ -3212,7 +3084,7 @@
     "type": "Oil",
     "tableName": "Standard Recipes",
     "tool": "Alchemist's supplies",
-    "outputType": "Potion",
+    "outputType": "Oil",
     "rarity": "Very Rare",
     "requiredKeywords": [
       "Transformation",
@@ -3291,5 +3163,271 @@
     ],
     "outputKeywords": [],
     "fullEffect": "As an Action, hurl up to 60 feet. Shatters to erect an immobile, invisible 20-foot-cube prison (or 10-foot solid box) of magical force for 1 hour that blocks physical and planar travel."
+  },
+  {
+    "id": "rec-spell-017",
+    "name": "Faerie Fire Flask",
+    "pdfName": "Faerie Fire Flask",
+    "type": "Bomb",
+    "tableName": "Standard Recipes",
+    "tool": "Alchemist's supplies",
+    "outputType": "Throwable",
+    "rarity": "Common",
+    "requiredKeywords": [
+      "Radiant",
+      "Mind"
+    ],
+    "outputKeywords": [],
+    "fullEffect": "As an Action, hurl up to 60 feet. Shatters in a 20-foot cube, coating objects and creatures in glowing light (DC 12 Dexterity save to avoid). Attack rolls against affected targets have advantage, and invisible targets gain no benefit from being invisible."
+  },
+  {
+    "id": "rec-spell-018",
+    "name": "Draught of False Life",
+    "pdfName": "Draught of False Life",
+    "type": "Potion",
+    "tableName": "Standard Recipes",
+    "tool": "Alchemist's supplies",
+    "outputType": "Potion",
+    "rarity": "Common",
+    "requiredKeywords": [
+      "Necrotic",
+      "Life"
+    ],
+    "outputKeywords": [],
+    "fullEffect": "Upon drinking, the imbiber gains 2d4 + 4 temporary hit points for 1 hour."
+  },
+  {
+    "id": "rec-spell-019",
+    "name": "Web Grenade",
+    "pdfName": "Web Grenade",
+    "type": "Bomb",
+    "tableName": "Standard Recipes",
+    "tool": "Alchemist's supplies",
+    "outputType": "Throwable",
+    "rarity": "Uncommon",
+    "requiredKeywords": [
+      "Earth",
+      "Water",
+      "Force"
+    ],
+    "outputKeywords": [],
+    "fullEffect": "As an Action, hurl up to 60 feet to fill a 20-foot cube with thick, sticky webbing for 1 hour (difficult terrain, lightly obscured). Creatures in or entering the area make a DC 13 Dexterity save or become Restrained until they succeed on a DC 13 Strength check as an Action. Fire burns a 5-foot cube per round, dealing 2d4 fire damage to creatures starting their turn in the flames."
+  },
+  {
+    "id": "rec-spell-020",
+    "name": "Shatter Bomb",
+    "pdfName": "Shatter Bomb",
+    "type": "Bomb",
+    "tableName": "Standard Recipes",
+    "tool": "Alchemist's supplies",
+    "outputType": "Throwable",
+    "rarity": "Uncommon",
+    "requiredKeywords": [
+      "Force",
+      "Force",
+      "Earth"
+    ],
+    "outputKeywords": [],
+    "fullEffect": "As an Action, hurl up to 60 feet. A sudden ringing crash erupts in a 10-foot-radius sphere; creatures make a DC 13 Constitution save, taking 3d8 thunder damage on a failure or half on a success. Nonmagical inorganic objects in the area take maximum damage."
+  },
+  {
+    "id": "rec-spell-021",
+    "name": "Spike Growth Flask",
+    "pdfName": "Spike Growth Flask",
+    "type": "Bomb",
+    "tableName": "Standard Recipes",
+    "tool": "Herbalism kit",
+    "outputType": "Throwable",
+    "rarity": "Uncommon",
+    "requiredKeywords": [
+      "Earth",
+      "Earth",
+      "Force"
+    ],
+    "outputKeywords": [],
+    "fullEffect": "As an Action, hurl up to 150 feet to warp a 20-foot-radius area of ground into twisting spikes and thorns for 10 minutes (difficult terrain). A creature moving 5 feet through the area takes 2d4 piercing damage for every 5 feet traveled."
+  },
+  {
+    "id": "rec-spell-022",
+    "name": "Terror Mist Bomb",
+    "pdfName": "Terror Mist Bomb",
+    "type": "Bomb",
+    "tableName": "Standard Recipes",
+    "tool": "Alchemist's supplies",
+    "outputType": "Throwable",
+    "rarity": "Rare",
+    "requiredKeywords": [
+      "Mind",
+      "Mind",
+      "Necrotic",
+      "Air",
+      "Arcane"
+    ],
+    "outputKeywords": [],
+    "fullEffect": "As an Action, hurl up to 30 feet to release a 30-foot cone of hallucinatory dread. Creatures in the cone make a DC 15 Wisdom save or become Frightened for 1 minute, forced to take the Dash action and move away by the safest route on their turns (repeating the save at the end of their turns if out of line of sight)."
+  },
+  {
+    "id": "rec-spell-023",
+    "name": "Wall of Fire Oil",
+    "pdfName": "Wall of Fire Oil",
+    "type": "Oil",
+    "tableName": "Standard Recipes",
+    "tool": "Alchemist's supplies",
+    "outputType": "Oil",
+    "rarity": "Rare",
+    "requiredKeywords": [
+      "Fire",
+      "Fire",
+      "Protection",
+      "Force",
+      "Arcane"
+    ],
+    "outputKeywords": [],
+    "fullEffect": "Poured along a line up to 60 feet long, 20 feet high, and 1 foot thick (or a 20-foot-diameter ring) within 120 feet for 1 minute. Creatures on one chosen side take 5d8 fire damage when entering or ending their turn within 10 feet (DC 15 Dexterity save for half)."
+  },
+  {
+    "id": "rec-spell-024",
+    "name": "Banishment Vial",
+    "pdfName": "Banishment Vial",
+    "type": "Bomb",
+    "tableName": "Standard Recipes",
+    "tool": "Alchemist's supplies",
+    "outputType": "Throwable",
+    "rarity": "Rare",
+    "requiredKeywords": [
+      "Phase",
+      "Phase",
+      "Force",
+      "Protection",
+      "Arcane"
+    ],
+    "outputKeywords": [],
+    "fullEffect": "As an Action, hurl up to 60 feet at one creature you can see. On a failed DC 15 Charisma save, the target is banished to a harmless demiplane for 1 minute (or permanently if native to another plane and kept there for the full duration)."
+  },
+  {
+    "id": "rec-spell-025",
+    "name": "Chain Lightning Capacitor",
+    "pdfName": "Chain Lightning Capacitor",
+    "type": "Bomb",
+    "tableName": "Master Crafts",
+    "tool": "Alchemist's supplies",
+    "outputType": "Throwable",
+    "rarity": "Very Rare",
+    "requiredKeywords": [
+      "Lightning",
+      "Lightning",
+      "Force",
+      "Air",
+      "Movement",
+      "Arcane",
+      "Arcane"
+    ],
+    "outputKeywords": [],
+    "fullEffect": "As an Action, hurl up to 150 feet at a primary target, then arc lightning to up to three additional targets within 30 feet of that target. Each target makes a DC 17 Dexterity save, taking 10d8 lightning damage on a failed save or half as much on a successful one."
+  },
+  {
+    "id": "rec-spell-026",
+    "name": "Sunbeam Prism Bomb",
+    "pdfName": "Sunbeam Prism Bomb",
+    "type": "Bomb",
+    "tableName": "Master Crafts",
+    "tool": "Alchemist's supplies",
+    "outputType": "Throwable",
+    "rarity": "Very Rare",
+    "requiredKeywords": [
+      "Radiant",
+      "Radiant",
+      "Fire",
+      "Force",
+      "Protection",
+      "Arcane",
+      "Arcane"
+    ],
+    "outputKeywords": [],
+    "fullEffect": "As an Action, hurl up to 60 feet to detonate a searing 5-foot-wide, 60-foot-long line of sunlight. Creatures in the line make a DC 17 Constitution save, taking 6d8 radiant damage and becoming Blinded until your next turn on a failure (half damage and no blindness on a success). Undead and oozes have disadvantage on the save."
+  },
+  {
+    "id": "rec-spell-027",
+    "name": "Plant Growth Flask",
+    "pdfName": "Plant Growth Flask",
+    "type": "Bomb",
+    "tableName": "Standard Recipes",
+    "tool": "Herbalism kit",
+    "outputType": "Throwable",
+    "rarity": "Rare",
+    "requiredKeywords": [
+      "Earth",
+      "Earth",
+      "Life",
+      "Transformation",
+      "Movement"
+    ],
+    "outputKeywords": [],
+    "fullEffect": "As an Action, hurl up to 150 feet to force plants and undergrowth within a 100-foot radius to grow thick and twisted for 1 hour (or permanently enrich normal plants over 8 hours). Every 1 foot of movement through the overgrown area costs 4 feet of movement."
+  },
+  {
+    "id": "rec-spell-028",
+    "name": "Incendiary Cloud Bomb",
+    "pdfName": "Incendiary Cloud Bomb",
+    "type": "Bomb",
+    "tableName": "Master Crafts",
+    "tool": "Alchemist's supplies",
+    "outputType": "Throwable",
+    "rarity": "Very Rare",
+    "requiredKeywords": [
+      "Fire",
+      "Fire",
+      "Fire",
+      "Air",
+      "Force",
+      "Arcane",
+      "Arcane"
+    ],
+    "outputKeywords": [],
+    "fullEffect": "As an Action, hurl up to 150 feet to release a 20-foot-radius cloud of swirling embers and heavy smoke that heavily obscures the area for 1 minute and drifts 10 feet away each round. A creature that enters the cloud or starts its turn there makes a DC 17 Dexterity save, taking 10d8 fire damage on a failed save or half on a success."
+  },
+  {
+    "id": "rec-spell-029",
+    "name": "Sunburst Bomb",
+    "pdfName": "Sunburst Bomb",
+    "type": "Bomb",
+    "tableName": "Master Crafts",
+    "tool": "Alchemist's supplies",
+    "outputType": "Throwable",
+    "rarity": "Very Rare",
+    "requiredKeywords": [
+      "Radiant",
+      "Radiant",
+      "Radiant",
+      "Fire",
+      "Force",
+      "Protection",
+      "Arcane",
+      "Arcane"
+    ],
+    "outputKeywords": [],
+    "fullEffect": "As an Action, hurl up to 150 feet to unleash blinding sunlight in a 60-foot-radius sphere, dispelling magical darkness in the area. Creatures in the sphere make a DC 18 Constitution save, taking 12d6 radiant damage and becoming Blinded for 1 minute on a failed save (half damage and no blindness on a success). Undead and oozes have disadvantage on the save."
+  },
+  {
+    "id": "rec-spell-030",
+    "name": "Elixir of Regeneration",
+    "pdfName": "Elixir of Regeneration",
+    "type": "Potion",
+    "tableName": "Master Crafts",
+    "tool": "Alchemist's supplies & Herbalism kit",
+    "outputType": "Potion",
+    "rarity": "Very Rare",
+    "requiredKeywords": [
+      "Life",
+      "Life",
+      "Life",
+      "Life",
+      "Transformation",
+      "Protection",
+      "Arcane",
+      "Arcane"
+    ],
+    "outputKeywords": [],
+    "fullEffect": "Upon drinking, the imbiber regains 4d8 + 15 hit points immediately and regains 10 hit points at the start of each of their turns for 1 hour. Severed body parts (fingers, limbs, tail) are restored if held to the stump for 1 minute."
   }
 ]
