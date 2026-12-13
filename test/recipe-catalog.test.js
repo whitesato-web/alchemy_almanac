@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {
 	partitionRecipeCatalog,
+	isOutdatedRecipeProduct,
 	reconcileOutdatedRecipes,
 	synchronizeCraftedInventory,
 	synchronizeRecipeCatalog
@@ -119,4 +120,22 @@ test('undiscovered custom recipes remain available without becoming outdated', (
 
 	assert.deepEqual(result.activeRecipes.map(recipe => recipe.id), ['custom']);
 	assert.equal(result.outdated.length, 0);
+});
+
+test('outdated recipes match inventory products by recipe ID and common name variants', () => {
+	const removed = [{ id: 'pdf-recipe-021', name: 'Oil of Magic Stones' }];
+
+	assert.equal(isOutdatedRecipeProduct({
+		name: 'Stone Oil',
+		recipeId: 'pdf-recipe-021'
+	}, [], removed), true);
+	assert.equal(isOutdatedRecipeProduct({
+		name: 'Potion of Magic Stones'
+	}, [], removed), true);
+	assert.equal(isOutdatedRecipeProduct({
+		name: 'Magic Stones Potion'
+	}, [], removed), true);
+	assert.equal(isOutdatedRecipeProduct({
+		name: 'Healing Potion'
+	}, [], removed), false);
 });

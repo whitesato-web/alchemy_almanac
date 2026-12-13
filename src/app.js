@@ -21,7 +21,7 @@ import {
 	rollFloraGathering
 } from './fieldcraft-engine.js';
 import { getKeywordAudit } from './keyword-audit.js';
-import { partitionRecipeCatalog, reconcileOutdatedRecipes, synchronizeCraftedInventory, synchronizeRecipeCatalog } from './recipe-catalog.js';
+import { isOutdatedRecipeProduct, partitionRecipeCatalog, reconcileOutdatedRecipes, synchronizeCraftedInventory, synchronizeRecipeCatalog } from './recipe-catalog.js';
 import { normalizeFaunaCatalog } from './catalog-adapters.js';
 
 const STORAGE_KEY = 'alchemists-almanac:data:v3';
@@ -139,12 +139,10 @@ function inventoryQuantityKey(item) {
 
 function isObsoleteInventoryItem(item) {
 	if (item?.obsolete === true) return true;
-	const itemName = normalizeName(item?.name || item?.Name);
-	const itemRecipeId = String(item?.recipeId || '');
-	return (state?.outdatedRecipes || []).some(record =>
-		record.id === itemRecipeId || normalizeName(record.name) === itemName
-	) || REMOVED_RECIPE_CATALOG_ENTRIES.some(record =>
-		record.id === itemRecipeId || normalizeName(record.name) === itemName
+	return isOutdatedRecipeProduct(
+		item,
+		state?.outdatedRecipes || [],
+		REMOVED_RECIPE_CATALOG_ENTRIES
 	);
 }
 
@@ -1063,8 +1061,7 @@ async function loadPdfCatalog() {
 	}
 	for (const removed of REMOVED_RECIPE_CATALOG_ENTRIES) {
 		const inventoryMatch = state.inventory.some(item =>
-			String(item.recipeId || '') === removed.id ||
-			normalizeName(item.name || item.Name) === normalizeName(removed.name)
+			isOutdatedRecipeProduct(item, [], [removed])
 		);
 		const knownDiscovery = state.player.recipeDiscoveries?.[removed.id]?.discovered === true;
 		if (inventoryMatch || knownDiscovery) {

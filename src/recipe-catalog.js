@@ -1,8 +1,22 @@
 import { createRecipe, getRecipeOutputKeywords, normalizeKeywords } from './models.js';
 
 const normalize = value => String(value || '').trim().toLocaleLowerCase();
+const normalizeProductName = value => normalize(value)
+	.replace(/[^a-z0-9]+/g, ' ')
+	.replace(/^(oil|potion|elixir|draught|salve|philter) of /, '')
+	.replace(/ (oil|potion|elixir|draught|salve|philter)$/, '')
+	.trim();
 const profile = recipe => normalizeKeywords(recipe.requiredKeywords).map(normalize).join('|');
 const outputProfile = recipe => getRecipeOutputKeywords(recipe).map(normalize).join('|');
+
+export function isOutdatedRecipeProduct(item, outdatedRecipes, removedRecipes = []) {
+	const itemId = String(item?.recipeId || item?.obsoleteRecipeId || '');
+	const itemName = normalizeProductName(item?.name || item?.Name);
+	return [...(outdatedRecipes || []), ...removedRecipes].some(record =>
+		(itemId && record.id === itemId) ||
+		(itemName && normalizeProductName(record.name) === itemName)
+	);
+}
 
 export function partitionRecipeCatalog(catalogRecipes) {
 	if (!Array.isArray(catalogRecipes)) {
