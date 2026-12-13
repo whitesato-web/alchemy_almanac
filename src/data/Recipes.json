@@ -2989,5 +2989,307 @@
     ],
     "outputKeywords": [],
     "fullEffect": "As an action, you can throw this glass vial up to 30 feet, shattering it on impact and releasing a 10-foot-radius cloud of silvery, soporific mist. Roll 5d8; the total is how many hit points of creatures this vapor can affect. Creatures within the area are affected in ascending order of their current hit points (ignoring unconscious creatures). Starting with the creature that has the lowest current hit points, each creature affected by this vapor falls unconscious for 1 minute, until the sleeper takes damage, or until someone uses an action to shake or slap the sleeper awake. Subtract each creature's hit points from the total before moving on to the creature with the next lowest hit points. A creature's hit points must be equal to or less than the remaining total for that creature to be affected. Undead and creatures immune to being charmed aren't affected by this vapor."
+  },
+  {
+    "id": "rec-spell-001",
+    "name": "Fog Cloud Bomb",
+    "pdfName": "Fog Cloud Bomb",
+    "type": "Bomb",
+    "tableName": "Standard Recipes",
+    "tool": "Alchemist's supplies",
+    "outputType": "Throwable",
+    "rarity": "Common",
+    "requiredKeywords": [
+      "Air",
+      "Water"
+    ],
+    "outputKeywords": [],
+    "fullEffect": "As an Action, hurl up to 30 feet. Releases a 20-foot-radius sphere of thick fog that heavily obscures the area for 10 minutes or until dispersed by a moderate wind."
+  },
+  {
+    "id": "rec-spell-002",
+    "name": "Thunderwave Flask",
+    "pdfName": "Thunderwave Flask",
+    "type": "Bomb",
+    "tableName": "Standard Recipes",
+    "tool": "Alchemist's supplies",
+    "outputType": "Throwable",
+    "rarity": "Common",
+    "requiredKeywords": [
+      "Thunder",
+      "Force"
+    ],
+    "outputKeywords": [],
+    "fullEffect": "As an Action, hurl up to 20 feet. Detonates in a 15-foot cube; creatures inside make a DC 12 Constitution save, taking 2d8 thunder damage and being pushed 10 feet away on a failure, or half damage on a success."
+  },
+  {
+    "id": "rec-spell-003",
+    "name": "Potion of Expeditious Retreat",
+    "pdfName": "Potion of Expeditious Retreat",
+    "type": "Potion",
+    "tableName": "Standard Recipes",
+    "tool": "Herbalism kit",
+    "outputType": "Potion",
+    "rarity": "Common",
+    "requiredKeywords": [
+      "Movement",
+      "Air"
+    ],
+    "outputKeywords": [],
+    "fullEffect": "For 10 minutes, the imbiber can take the Dash action as a Bonus Action on each of their turns."
+  },
+  {
+    "id": "rec-spell-004",
+    "name": "Draught of Misty Step",
+    "pdfName": "Draught of Misty Step",
+    "type": "Potion",
+    "tableName": "Standard Recipes",
+    "tool": "Alchemist's supplies",
+    "outputType": "Potion",
+    "rarity": "Uncommon",
+    "requiredKeywords": [
+      "Phase",
+      "Air",
+      "Movement"
+    ],
+    "outputKeywords": [],
+    "fullEffect": "Upon drinking, the imbiber immediately teleports up to 30 feet to an unoccupied space they can see."
+  },
+  {
+    "id": "rec-spell-005",
+    "name": "Potion of Blur",
+    "pdfName": "Potion of Blur",
+    "type": "Potion",
+    "tableName": "Standard Recipes",
+    "tool": "Alchemist's supplies",
+    "outputType": "Potion",
+    "rarity": "Uncommon",
+    "requiredKeywords": [
+      "Phase",
+      "Protection",
+      "Mind"
+    ],
+    "outputKeywords": [],
+    "fullEffect": "The imbiber's body becomes blurred and shifting for 1 minute; any creature has disadvantage on attack rolls against them unless it does not rely on sight or uses Blindsight/Truesight."
+  },
+  {
+    "id": "rec-spell-006",
+    "name": "Oil of Flame Blade",
+    "pdfName": "Oil of Flame Blade",
+    "type": "Oil",
+    "tableName": "Standard Recipes",
+    "tool": "Alchemist's supplies",
+    "outputType": "Potion",
+    "rarity": "Uncommon",
+    "requiredKeywords": [
+      "Fire",
+      "Force",
+      "Protection"
+    ],
+    "outputKeywords": [],
+    "fullEffect": "Coats a weapon hilt or blade for 10 minutes, igniting it with a fiery scimitar-like aura that sheds bright light (10 ft) and deals 3d6 fire damage on melee attacks."
+  },
+  {
+    "id": "rec-spell-007",
+    "name": "Fireball Grenade",
+    "pdfName": "Fireball Grenade",
+    "type": "Bomb",
+    "tableName": "Standard Recipes",
+    "tool": "Alchemist's supplies",
+    "outputType": "Throwable",
+    "rarity": "Rare",
+    "requiredKeywords": [
+      "Fire",
+      "Fire",
+      "Force",
+      "Air",
+      "Arcane"
+    ],
+    "outputKeywords": [],
+    "fullEffect": "As an Action, hurl up to 60 feet. Explodes in a 20-foot-radius sphere; creatures inside make a DC 15 Dexterity save, taking 8d6 fire damage on a failure or half on a success."
+  },
+  {
+    "id": "rec-spell-008",
+    "name": "Lightning Bolt Flask",
+    "pdfName": "Lightning Bolt Flask",
+    "type": "Bomb",
+    "tableName": "Standard Recipes",
+    "tool": "Alchemist's supplies",
+    "outputType": "Throwable",
+    "rarity": "Rare",
+    "requiredKeywords": [
+      "Lightning",
+      "Lightning",
+      "Force",
+      "Air",
+      "Arcane"
+    ],
+    "outputKeywords": [],
+    "fullEffect": "As an Action, shatter at your feet or hurl up to 20 feet to discharge a 100-foot-long, 5-foot-wide stroke of lightning. Creatures in the line make a DC 15 Dexterity save, taking 8d6 lightning damage on a failure or half on a success."
+  },
+  {
+    "id": "rec-spell-009",
+    "name": "Ice Storm Canister",
+    "pdfName": "Ice Storm Canister",
+    "type": "Bomb",
+    "tableName": "Standard Recipes",
+    "tool": "Alchemist's supplies",
+    "outputType": "Throwable",
+    "rarity": "Rare",
+    "requiredKeywords": [
+      "Cold",
+      "Cold",
+      "Water",
+      "Earth",
+      "Force"
+    ],
+    "outputKeywords": [],
+    "fullEffect": "As an Action, hurl up to 40 feet. Hailstones pound a 20-foot-radius, 40-foot-high cylinder; creatures inside make a DC 15 Dexterity save, taking 2d8 bludgeoning and 4d6 cold damage on a failure (half on success), and turning the area into difficult terrain until the end of your next turn."
+  },
+  {
+    "id": "rec-spell-010",
+    "name": "Elixir of Dimension Door",
+    "pdfName": "Elixir of Dimension Door",
+    "type": "Potion",
+    "tableName": "Standard Recipes",
+    "tool": "Alchemist's supplies",
+    "outputType": "Potion",
+    "rarity": "Rare",
+    "requiredKeywords": [
+      "Phase",
+      "Phase",
+      "Air",
+      "Movement",
+      "Arcane"
+    ],
+    "outputKeywords": [],
+    "fullEffect": "Upon drinking, the imbiber teleports up to 500 feet to any spot they can see, visualize, or describe by distance and direction, optionally bringing one willing creature within 5 feet."
+  },
+  {
+    "id": "rec-spell-011",
+    "name": "Potion of Greater Invisibility",
+    "pdfName": "Potion of Greater Invisibility",
+    "type": "Potion",
+    "tableName": "Standard Recipes",
+    "tool": "Alchemist's supplies",
+    "outputType": "Potion",
+    "rarity": "Rare",
+    "requiredKeywords": [
+      "Phase",
+      "Air",
+      "Mind",
+      "Protection",
+      "Arcane"
+    ],
+    "outputKeywords": [],
+    "fullEffect": "The imbiber and anything they are wearing or carrying become invisible for 1 minute; the effect does not end early if the imbiber attacks or casts a spell."
+  },
+  {
+    "id": "rec-spell-012",
+    "name": "Cone of Cold Bomb",
+    "pdfName": "Cone of Cold Bomb",
+    "type": "Bomb",
+    "tableName": "Standard Recipes",
+    "tool": "Alchemist's supplies",
+    "outputType": "Throwable",
+    "rarity": "Very Rare",
+    "requiredKeywords": [
+      "Cold",
+      "Cold",
+      "Water",
+      "Air",
+      "Force",
+      "Arcane",
+      "Arcane"
+    ],
+    "outputKeywords": [],
+    "fullEffect": "As an Action, uncap and project a 60-foot cone of frigid air. Creatures in the cone make a DC 17 Constitution save, taking 8d8 cold damage on a failure or half on a success."
+  },
+  {
+    "id": "rec-spell-013",
+    "name": "Oil of Animate Objects",
+    "pdfName": "Oil of Animate Objects",
+    "type": "Oil",
+    "tableName": "Standard Recipes",
+    "tool": "Alchemist's supplies",
+    "outputType": "Potion",
+    "rarity": "Very Rare",
+    "requiredKeywords": [
+      "Transformation",
+      "Force",
+      "Force",
+      "Earth",
+      "Arcane",
+      "Arcane",
+      "Life"
+    ],
+    "outputKeywords": [],
+    "fullEffect": "Splashed over up to 10 nonmagical Tiny or Small objects within 10 feet, bringing them to life as loyal constructs under your command for 1 minute."
+  },
+  {
+    "id": "rec-spell-014",
+    "name": "Philter of Domination",
+    "pdfName": "Philter of Domination",
+    "type": "Potion",
+    "tableName": "Standard Recipes",
+    "tool": "Alchemist's supplies",
+    "outputType": "Potion",
+    "rarity": "Very Rare",
+    "requiredKeywords": [
+      "Mind",
+      "Mind",
+      "Creature",
+      "Transformation",
+      "Arcane",
+      "Arcane",
+      "Protection"
+    ],
+    "outputKeywords": [],
+    "fullEffect": "A humanoid that ingests this tasteless elixir must succeed on a DC 17 Wisdom save (with advantage if currently fighting you) or be charmed and telepathically controlled by you for 1 minute."
+  },
+  {
+    "id": "rec-spell-015",
+    "name": "Delayed Blast Fireball Core",
+    "pdfName": "Delayed Blast Fireball Core",
+    "type": "Bomb",
+    "tableName": "Master Crafts",
+    "tool": "Alchemist's supplies",
+    "outputType": "Throwable",
+    "rarity": "Very Rare",
+    "requiredKeywords": [
+      "Fire",
+      "Fire",
+      "Fire",
+      "Force",
+      "Force",
+      "Arcane",
+      "Arcane",
+      "Protection"
+    ],
+    "outputKeywords": [],
+    "fullEffect": "Placed or thrown up to 60 feet as a glowing bead that detonates after 1 minute or when triggered. Deals 12d6 fire damage plus 1d6 per round delayed (up to 10d6 extra) in a 20-foot-radius sphere (DC 18 Dexterity save for half)."
+  },
+  {
+    "id": "rec-spell-016",
+    "name": "Forcecage Containment Orb",
+    "pdfName": "Forcecage Containment Orb",
+    "type": "Bomb",
+    "tableName": "Master Crafts",
+    "tool": "Alchemist's supplies",
+    "outputType": "Throwable",
+    "rarity": "Legendary",
+    "requiredKeywords": [
+      "Force",
+      "Force",
+      "Force",
+      "Earth",
+      "Protection",
+      "Arcane",
+      "Arcane",
+      "Vorpal",
+      "Phase"
+    ],
+    "outputKeywords": [],
+    "fullEffect": "As an Action, hurl up to 60 feet. Shatters to erect an immobile, invisible 20-foot-cube prison (or 10-foot solid box) of magical force for 1 hour that blocks physical and planar travel."
   }
 ]

@@ -662,5 +662,69 @@
         "description": "A rare cave fungus has a translucent blue cap. Proper preparation can make a creature transparent for a short time without making it invisible."
       }
     ]
+  },
+    {
+    "terrain": "Arctic",
+    "entry": {
+      "rollMin": 12,
+      "rollMax": 14,
+      "name": "Glacier Lichen",
+      "rarity": "Uncommon",
+      "keywords": [
+        "Cold",
+        "Water",
+        "Earth",
+        "Protection"
+      ],
+      "description": "A crystalline, pale-blue lichen that clings to glacial ice. Its thallus absorbs ambient heat, numbing skin on contact and stabilizing frost-based alchemical brews."
+    }
+  },
+  {
+    "terrain": "Grassland",
+    "entry": {
+      "rollMin": 18,
+      "rollMax": 19,
+      "name": "Sunburst Reed",
+      "rarity": "Rare",
+      "keywords": [
+        "Radiant",
+        "Fire",
+        "Life",
+        "Protection"
+      ],
+      "description": "Tall golden reeds whose hollow stalks store concentrated solar luminescence, releasing a warm, purifying glow when crushed or distilled."
+    }
+  },
+  {
+    "terrain": "Mountain",
+    "entry": {
+      "rollMin": 12,
+      "rollMax": 14,
+      "name": "Stormcap Moss",
+      "rarity": "Uncommon",
+      "keywords": [
+        "Lightning",
+        "Air",
+        "Water",
+        "Force"
+      ],
+      "description": "A bristling, copper-tinted moss growing on wind-scoured peaks that crackles with static charge before mountain thunderstorms."
+    }
+  },
+  {
+    "terrain": "Underground",
+    "entry": {
+      "rollMin": 18,
+      "rollMax": 19,
+      "name": "Rift-Root Bulb",
+      "rarity": "Rare",
+      "keywords": [
+        "Phase",
+        "Air",
+        "Mind",
+        "Arcane"
+      ],
+      "description": "A translucent, violet-veined subterranean tuber that flickers slightly out of visual alignment when disturbed, prized for spatial and planar distillations."
+    }
   }
 ]

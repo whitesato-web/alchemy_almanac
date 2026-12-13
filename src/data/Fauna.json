@@ -316,5 +316,133 @@
         "Arcane"
       ]
     }
+  },
+    {
+    "id": "fauna-011",
+    "name": "Banshee",
+    "creatureType": "Undead",
+    "challengeRating": "4",
+    "habitat": [
+      "Crypts",
+      "Underground"
+    ],
+    "normalHarvest": {
+      "itemName": "Ectoplasmic Vocal Residue",
+      "rarity": "Uncommon",
+      "quantity": 1,
+      "keywords": [
+        "Thunder",
+        "Necrotic",
+        "Air",
+        "Force"
+      ]
+    },
+    "criticalHarvest": {
+      "itemName": "Resonant Wail Essence",
+      "rarity": "Rare",
+      "quantity": 1,
+      "keywords": [
+        "Thunder",
+        "Thunder",
+        "Necrotic",
+        "Mind"
+      ]
+    }
+  },
+  {
+    "id": "fauna-012",
+    "name": "Frost Salamander",
+    "creatureType": "Elemental",
+    "challengeRating": "9",
+    "habitat": [
+      "Arctic",
+      "Underground"
+    ],
+    "normalHarvest": {
+      "itemName": "Rime-Scale Plate",
+      "rarity": "Rare",
+      "quantity": 2,
+      "keywords": [
+        "Cold",
+        "Creature",
+        "Earth",
+        "Protection"
+      ]
+    },
+    "criticalHarvest": {
+      "itemName": "Heartfrost Gland",
+      "rarity": "Very Rare",
+      "quantity": 1,
+      "keywords": [
+        "Cold",
+        "Cold",
+        "Creature",
+        "Force"
+      ]
+    }
+  },
+  {
+    "id": "fauna-013",
+    "name": "Blue Dragon Wyrmling",
+    "creatureType": "Dragon",
+    "challengeRating": "3",
+    "habitat": [
+      "Desert",
+      "Coastal"
+    ],
+    "normalHarvest": {
+      "itemName": "Fulminating Scale",
+      "rarity": "Uncommon",
+      "quantity": 2,
+      "keywords": [
+        "Lightning",
+        "Creature",
+        "Earth",
+        "Protection"
+      ]
+    },
+    "criticalHarvest": {
+      "itemName": "Capacitor Breath Sac",
+      "rarity": "Rare",
+      "quantity": 1,
+      "keywords": [
+        "Lightning",
+        "Lightning",
+        "Air",
+        "Force"
+      ]
+    }
+  },
+  {
+    "id": "fauna-014",
+    "name": "Will-o'-Wisp",
+    "creatureType": "Undead",
+    "challengeRating": "2",
+    "habitat": [
+      "Swamp",
+      "Forest"
+    ],
+    "normalHarvest": {
+      "itemName": "Phosphor Vapor Vial",
+      "rarity": "Uncommon",
+      "quantity": 1,
+      "keywords": [
+        "Radiant",
+        "Phase",
+        "Air",
+        "Mind"
+      ]
+    },
+    "criticalHarvest": {
+      "itemName": "Captured Lantern Core",
+      "rarity": "Rare",
+      "quantity": 1,
+      "keywords": [
+        "Radiant",
+        "Lightning",
+        "Phase",
+        "Arcane"
+      ]
+    }
   }
 ]
