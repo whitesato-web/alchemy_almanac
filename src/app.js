@@ -26,6 +26,15 @@ import { normalizeFaunaCatalog } from './catalog-adapters.js';
 
 const STORAGE_KEY = 'alchemists-almanac:data:v3';
 const LEGACY_STORAGE_KEYS = ['alchemists-almanac:data:v2', 'alchemists-almanac:data:v1'];
+const REMOVED_RECIPE_CATALOG_ENTRIES = Object.freeze([
+	{ id: 'pdf-recipe-012', name: 'Gunpowder (8lbs) ↑' },
+	{ id: 'pdf-recipe-021', name: 'Oil of Magic Stones' },
+	{ id: 'pdf-recipe-028', name: 'Oil of Shillelagh' },
+	{ id: 'pdf-recipe-051', name: 'Potion of Hope' },
+	{ id: 'pdf-recipe-057', name: 'Potion of Magic Circle' },
+	{ id: 'pdf-recipe-066', name: 'Potion of Protection from Evil and Good' },
+	{ id: 'pdf-recipe-117', name: 'Potion of Raise Undead' }
+]);
 let state;
 let installPrompt;
 let floraTables = [];
@@ -126,6 +135,17 @@ function inventoryQuantityKey(item) {
 	if (Object.hasOwn(item, 'quantity')) return 'quantity';
 	if (Object.hasOwn(item, 'Stock')) return 'Stock';
 	return 'quantity';
+}
+
+function isObsoleteInventoryItem(item) {
+	if (item?.obsolete === true) return true;
+	const itemName = normalizeName(item?.name || item?.Name);
+	const itemRecipeId = String(item?.recipeId || '');
+	return (state?.outdatedRecipes || []).some(record =>
+		record.id === itemRecipeId || normalizeName(record.name) === itemName
+	) || REMOVED_RECIPE_CATALOG_ENTRIES.some(record =>
+		record.id === itemRecipeId || normalizeName(record.name) === itemName
+	);
 }
 
 function readState() {
@@ -456,6 +476,9 @@ function renderInventoryList() {
 			const title = createElement('span', 'inventory-entry-title');
 			title.append(createElement('span', 'inventory-entry-name', String(item.name || item.Name || '')));
 			if (item.rarity) title.append(createElement('span', 'rarity', item.rarity));
+			if (isObsoleteInventoryItem(item)) {
+				title.append(createElement('span', 'obsolete-badge', 'Obsolete'));
+			}
 			if (item.isIntermediate) title.append(createElement('span', 'rarity', 'Intermediate'));
 			const tags = createElement('span', 'inventory-entry-tags');
 			const keywords = item.keywords?.length ? getUnlockedKeywords(item, state.player.level) : [];
@@ -472,6 +495,10 @@ function renderInventoryList() {
 			summary.append(title, createElement('span', 'item-quantity', `× ${inventoryQuantityOf(item)}`));
 			entry.append(summary);
 			const expanded = createElement('div', 'inventory-entry-details');
+			if (isObsoleteInventoryItem(item)) {
+				expanded.append(createElement('p', 'obsolete-note',
+					'Obsolete catalog item — this recipe is no longer available and cannot be crafted or discovered.'));
+			}
 			const metadata = [item.type || item.Type].filter(Boolean).join(' · ');
 			if (metadata) expanded.append(createElement('p', 'item-note', metadata));
 			if (item.description) expanded.append(createElement('p', 'item-note', item.description));
@@ -1034,12 +1061,40 @@ async function loadPdfCatalog() {
 			...record
 		});
 	}
+	for (const removed of REMOVED_RECIPE_CATALOG_ENTRIES) {
+		const inventoryMatch = state.inventory.some(item =>
+			String(item.recipeId || '') === removed.id ||
+			normalizeName(item.name || item.Name) === normalizeName(removed.name)
+		);
+		const knownDiscovery = state.player.recipeDiscoveries?.[removed.id]?.discovered === true;
+		if (inventoryMatch || knownDiscovery) {
+			reconciledOutdated.set(removed.id, {
+				...reconciledOutdated.get(removed.id),
+				id: removed.id,
+				name: removed.name,
+				status: 'removed',
+				discovered: knownDiscovery,
+				preservedAt: reconciledOutdated.get(removed.id)?.preservedAt || new Date().toISOString()
+			});
+		}
+	}
 	const currentOutdatedIds = new Set(reconciled.outdated.map(record => record.id));
 	for (const record of reconciledOutdated.values()) {
 		if (recipes.some(recipe => recipe.id === record.id)) reconciledOutdated.delete(record.id);
 	}
 	const synchronizedRecipes = synchronizeRecipeCatalog(reconciled.activeRecipes, recipes);
-	const synchronizedInventory = synchronizeCraftedInventory(state.inventory, synchronizedRecipes);
+	let synchronizedInventory = synchronizeCraftedInventory(state.inventory, synchronizedRecipes);
+	synchronizedInventory = synchronizedInventory.map(item => {
+		if (!isObsoleteInventoryItem(item)) return item;
+		const record = [...reconciledOutdated.values()].find(candidate =>
+			candidate.id === item.recipeId || normalizeName(candidate.name) === normalizeName(item.name || item.Name)
+		);
+		return {
+			...item,
+			obsolete: true,
+			obsoleteRecipeId: record?.id || item.recipeId || ''
+		};
+	});
 	const outdatedRecipes = [...reconciledOutdated.values()];
 	if (synchronizedRecipes !== state.recipes ||
 		synchronizedInventory !== state.inventory ||

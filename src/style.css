@@ -439,6 +439,23 @@ h3 { font-size: 18px; }
 .outdated-record .button { grid-column: 2; grid-row: 1 / span 2; align-self: center; }
 .outdated-banner > .button { margin-top: 10px; }
 
+.obsolete-badge {
+  display: inline-flex;
+  align-items: center;
+  min-height: 22px;
+  padding: 2px 8px;
+  border: 1px solid #943d32;
+  background: #f0d7c6;
+  color: #743824;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+.obsolete-note {
+  color: #743824 !important;
+  font-weight: 700;
+}
+
 .item-list { display: grid; gap: 0; margin-top: 10px; }
 .inventory-groups { display: grid; gap: 10px; margin-top: 20px; }
 .inventory-category { border-bottom: 1px solid var(--line); }
@@ -558,7 +575,7 @@ h3 { font-size: 18px; }
     box-shadow: 0 -4px 18px #30291f26;
   }
   .mobile-nav button {
-    min-height: 52px;
+    min-height: 44px;
     border: 0;
     border-right: 1px solid var(--line);
     background: transparent;
@@ -568,7 +585,7 @@ h3 { font-size: 18px; }
   }
   .mobile-nav button:last-child { border-right: 0; }
   .mobile-nav button.active { background: var(--green); color: #fff3d8; }
-  main { padding-bottom: 82px; }
+  main { padding-bottom: 102px; }
   .site-header { min-height: 60px; }
   .brand strong { font-size: 17px; }
   main { padding-top: 17px; }

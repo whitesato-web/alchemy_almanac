@@ -503,6 +503,28 @@ test('fieldcraft fails without harvesting and rejects malformed terrain tables',
 	}), /cover each d20 result/);
 });
 
+test('obsolete inventory items cannot be used for keyword crafting', () => {
+	const result = craftWithKeywords({
+		recipe: createRecipe({
+			name: 'Active Recipe',
+			requiredKeywords: ['Earth']
+		}),
+		inventory: [{
+			id: 'obsolete',
+			name: 'Oil of Magic Stones',
+			category: 'concoction',
+			crafted: true,
+			obsolete: true,
+			keywords: ['Earth']
+		}],
+		selections: [{ id: 'obsolete', quantity: 1 }],
+		player: createPlayerState()
+	});
+
+	assert.equal(result.success, false);
+	assert.match(result.message, /obsolete/i);
+});
+
 test('models enforce the nine-slot recipe limit and ingredient keyword profiles', () => {
 	assert.throws(() => createRecipe({
 		name: 'Too Many',

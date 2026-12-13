@@ -77,6 +77,14 @@ export function analyzeCombination({ inventory, selections, playerLevel }) {
 			return { success: false, message: 'A selected ingredient is no longer in the inventory.', keywordCounts: {}, selected: [] };
 		}
 		const item = inventory[index];
+		if (item.obsolete === true) {
+			return {
+				success: false,
+				message: `${item.name || item.Name} is obsolete and cannot be used as an ingredient.`,
+				keywordCounts: {},
+				selected: []
+			};
+		}
 		const isCrafted = item.crafted ||
 			item.isIntermediate ||
 			normalize(item.category || item.Category) === 'concoction' ||
