@@ -399,20 +399,6 @@ function renderOutdatedRecipes() {
 	container.append(banner);
 }
 
-function renderStatusDashboard() {
-	const stock = state.inventory
-		.filter(item => !isCraftedItem(item))
-		.reduce((total, item) => total + inventoryQuantityOf(item), 0);
-	const outdatedIds = new Set((state.outdatedRecipes || []).map(record => record.id));
-	const knownRecipes = state.recipes
-		.filter(recipe => !outdatedIds.has(recipe.id))
-		.filter(recipe => state.player.recipeDiscoveries[recipe.id]?.discovered === true).length;
-	document.getElementById('dashboard-level').textContent = String(state.player.level);
-	document.getElementById('dashboard-stock').textContent = String(stock);
-	document.getElementById('dashboard-recipes').textContent = String(knownRecipes);
-	document.getElementById('dashboard-keywords').textContent = String(state.player.discoveredKeywords.length);
-}
-
 function renderInventoryList() {
 	const totalStock = state.inventory
 		.filter(item => !isCraftedItem(item))
@@ -517,6 +503,12 @@ function renderInventoryList() {
 			increment.setAttribute('aria-label', `Increase ${item.name || item.Name} quantity by 1`);
 			quantityControls.append(decrement, increment);
 			expanded.append(quantityControls);
+			if (isObsoleteInventoryItem(item)) {
+				const removeItem = createElement('button', 'button button-small button-dedicated', 'Remove obsolete item');
+				removeItem.type = 'button';
+				removeItem.dataset.removeObsoleteInventory = item.id;
+				expanded.append(removeItem);
+			}
 			entry.append(expanded);
 			list.append(entry);
 		}
@@ -589,7 +581,6 @@ function renderCraftForm() {
 }
 
 function render() {
-	renderStatusDashboard();
 	renderRecipeList();
 	renderInventoryList();
 	renderCraftForm();
@@ -1753,6 +1744,22 @@ function bindEvents() {
 	});
 
 	document.getElementById('inventory-groups').addEventListener('click', event => {
+		const removeButton = event.target.closest('[data-remove-obsolete-inventory]');
+		if (removeButton) {
+			const itemId = removeButton.dataset.removeObsoleteInventory;
+			const item = state.inventory.find(candidate => candidate.id === itemId);
+			if (!item || !isObsoleteInventoryItem(item)) return;
+			if (!window.confirm(`Remove ${item.name || item.Name} (×${inventoryQuantityOf(item)}) from your inventory?`)) return;
+			try {
+				updateState(nextState => {
+					nextState.inventory = nextState.inventory.filter(candidate => candidate.id !== itemId);
+				});
+				showNotice(`Removed obsolete item "${item.name || item.Name}" from inventory.`);
+			} catch (error) {
+				showNotice(`Could not remove the obsolete item: ${error.message}`, true);
+			}
+			return;
+		}
 		const button = event.target.closest('[data-inventory-delta]');
 		if (!button) return;
 		const delta = Number(button.dataset.inventoryDelta);

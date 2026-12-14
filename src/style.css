@@ -78,22 +78,6 @@ main { padding: 24px 0 42px; }
 }
 .notice-error { border-color: var(--red); background: #f0d7c6; color: var(--red); }
 
-.status-dashboard {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 8px;
-  margin: 0 0 14px;
-  padding: 9px 10px;
-  border: 1px solid var(--line);
-  background: #fbf2dfc9;
-}
-.status-dashboard div {
-  display: grid;
-  gap: 2px;
-  text-align: center;
-}
-.status-dashboard span { color: var(--muted); font-size: 11px; }
-.status-dashboard strong { font-size: 16px; }
 .mobile-nav { display: none; }
 
 .tabs {
@@ -234,7 +218,7 @@ h3 { font-size: 18px; }
   border-radius: 999px;
   background: #f7e8c7;
   color: var(--ink);
-  font-size: 12px;
+  font-size: 11px;
   line-height: 1.2;
 }
 .keyword-tag-unknown { border-style: dashed; background: #e8dcc2; color: var(--muted); }
@@ -559,7 +543,6 @@ h3 { font-size: 18px; }
 
 @media (max-width: 600px) {
   .app-shell { width: 100%; padding: 0 26px 0 40px; }
-  .status-dashboard { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .inventory-filter-row { grid-template-columns: 1fr; }
   .tabs { display: none; }
   .mobile-nav {
@@ -575,7 +558,7 @@ h3 { font-size: 18px; }
     box-shadow: 0 -4px 18px #30291f26;
   }
   .mobile-nav button {
-    min-height: 44px;
+    min-height: 40px;
     border: 0;
     border-right: 1px solid var(--line);
     background: transparent;
@@ -585,7 +568,7 @@ h3 { font-size: 18px; }
   }
   .mobile-nav button:last-child { border-right: 0; }
   .mobile-nav button.active { background: var(--green); color: #fff3d8; }
-  main { padding-bottom: 102px; }
+  main { padding-bottom: 94px; }
   .site-header { min-height: 60px; }
   .brand strong { font-size: 17px; }
   main { padding-top: 17px; }
@@ -603,6 +586,7 @@ h3 { font-size: 18px; }
   .inventory-entry > summary { grid-template-columns: 12px minmax(0, 1fr) 52px; gap: 5px; padding-left: 7px; }
   .inventory-entry-title { column-gap: 6px; }
   .inventory-entry-details { padding-left: 20px; }
+  .inventory-entry-details > .button { margin-top: 8px; }
   .ability-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .skill-header, .skill-row { grid-template-columns: minmax(0, 1fr) 68px 68px 48px; gap: 4px; padding-inline: 3px; }
   .skill-header { font-size: 10px; }
