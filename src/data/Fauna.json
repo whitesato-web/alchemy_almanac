@@ -476,5 +476,1786 @@
         "Force"
       ]
     }
+  },
+    {
+    "id": "fauna-001",
+    "name": "Goblin",
+    "creatureType": "Humanoid",
+    "challengeRating": "1/4",
+    "habitat": [
+      "Forest",
+      "Underground"
+    ],
+    "normalHarvest": {
+      "itemName": "Goblin Ear",
+      "rarity": "Common",
+      "quantity": 2,
+      "keywords": [
+        "Creature",
+        "Mind",
+        "Movement",
+        "Life"
+      ]
+    },
+    "criticalHarvest": {
+      "itemName": "Goblin Shamanic Tooth",
+      "rarity": "Uncommon",
+      "quantity": 1,
+      "keywords": [
+        "Creature",
+        "Mind",
+        "Arcane",
+        "Life"
+      ]
+    }
+  },
+  {
+    "id": "fauna-002",
+    "name": "Kobold",
+    "creatureType": "Humanoid",
+    "challengeRating": "1/8",
+    "habitat": [
+      "Underground",
+      "Mountain"
+    ],
+    "normalHarvest": {
+      "itemName": "Kobold Venom Gland",
+      "rarity": "Common",
+      "quantity": 1,
+      "keywords": [
+        "Fire",
+        "Creature",
+        "Poison",
+        "Force"
+      ]
+    },
+    "criticalHarvest": {
+      "itemName": "Draconic Scale Shaving",
+      "rarity": "Uncommon",
+      "quantity": 2,
+      "keywords": [
+        "Fire",
+        "Creature",
+        "Protection",
+        "Earth"
+      ]
+    }
+  },
+  {
+    "id": "fauna-003",
+    "name": "Ghoul",
+    "creatureType": "Undead",
+    "challengeRating": "2",
+    "habitat": [
+      "Underground",
+      "Crypts"
+    ],
+    "normalHarvest": {
+      "itemName": "Ghoul Fang",
+      "rarity": "Uncommon",
+      "quantity": 2,
+      "keywords": [
+        "Necrotic",
+        "Poison",
+        "Movement",
+        "Creature"
+      ]
+    },
+    "criticalHarvest": {
+      "itemName": "Necrotic Salivary Gland",
+      "rarity": "Rare",
+      "quantity": 1,
+      "keywords": [
+        "Necrotic",
+        "Necrotic",
+        "Poison",
+        "Creature"
+      ]
+    }
+  },
+  {
+    "id": "fauna-004",
+    "name": "Owlbear",
+    "creatureType": "Monstrosity",
+    "challengeRating": "3",
+    "habitat": [
+      "Forest",
+      "Mountain"
+    ],
+    "normalHarvest": {
+      "itemName": "Owlbear Beak Scrapings",
+      "rarity": "Uncommon",
+      "quantity": 1,
+      "keywords": [
+        "Creature",
+        "Earth",
+        "Earth",
+        "Life"
+      ]
+    },
+    "criticalHarvest": {
+      "itemName": "Pristine Owlbear Talon",
+      "rarity": "Rare",
+      "quantity": 2,
+      "keywords": [
+        "Creature",
+        "Creature",
+        "Earth",
+        "Force"
+      ]
+    }
+  },
+  {
+    "id": "fauna-005",
+    "name": "Gelatinous Cube",
+    "creatureType": "Ooze",
+    "challengeRating": "2",
+    "habitat": [
+      "Underground"
+    ],
+    "normalHarvest": {
+      "itemName": "Gelatinous Residue",
+      "rarity": "Uncommon",
+      "quantity": 2,
+      "keywords": [
+        "Acid",
+        "Water",
+        "Force",
+        "Transformation"
+      ]
+    },
+    "criticalHarvest": {
+      "itemName": "Consolidated Acid Core",
+      "rarity": "Rare",
+      "quantity": 1,
+      "keywords": [
+        "Acid",
+        "Acid",
+        "Water",
+        "Force"
+      ]
+    }
+  },
+  {
+    "id": "fauna-006",
+    "name": "Displacer Beast",
+    "creatureType": "Monstrosity",
+    "challengeRating": "3",
+    "habitat": [
+      "Forest"
+    ],
+    "normalHarvest": {
+      "itemName": "Displacer Tentacle Tip",
+      "rarity": "Rare",
+      "quantity": 2,
+      "keywords": [
+        "Phase",
+        "Movement",
+        "Mind",
+        "Force"
+      ]
+    },
+    "criticalHarvest": {
+      "itemName": "Void-Shifted Pelt Strip",
+      "rarity": "Rare",
+      "quantity": 1,
+      "keywords": [
+        "Phase",
+        "Phase",
+        "Mind",
+        "Protection"
+      ]
+    }
+  },
+  {
+    "id": "fauna-007",
+    "name": "Basilisk",
+    "creatureType": "Monstrosity",
+    "challengeRating": "3",
+    "habitat": [
+      "Underground"
+    ],
+    "normalHarvest": {
+      "itemName": "Basilisk Gland",
+      "rarity": "Uncommon",
+      "quantity": 1,
+      "keywords": [
+        "Earth",
+        "Transformation",
+        "Poison",
+        "Life"
+      ]
+    },
+    "criticalHarvest": {
+      "itemName": "Petrifying Eye Lens",
+      "rarity": "Rare",
+      "quantity": 2,
+      "keywords": [
+        "Earth",
+        "Earth",
+        "Transformation",
+        "Mind"
+      ]
+    }
+  },
+  {
+    "id": "fauna-008",
+    "name": "Gorgon",
+    "creatureType": "Monstrosity",
+    "challengeRating": "5",
+    "habitat": [
+      "Plains",
+      "Underground"
+    ],
+    "normalHarvest": {
+      "itemName": "Gorgon Stomach Lining",
+      "rarity": "Rare",
+      "quantity": 1,
+      "keywords": [
+        "Earth",
+        "Earth",
+        "Transformation",
+        "Force"
+      ]
+    },
+    "criticalHarvest": {
+      "itemName": "Iron-Bull Horn",
+      "rarity": "Very Rare",
+      "quantity": 2,
+      "keywords": [
+        "Earth",
+        "Earth",
+        "Earth",
+        "Force"
+      ]
+    }
+  },
+  {
+    "id": "fauna-009",
+    "name": "Human Wizard / Cultist",
+    "creatureType": "Humanoid",
+    "challengeRating": "3",
+    "habitat": [
+      "Urban",
+      "Underground",
+      "Towers"
+    ],
+    "normalHarvest": {
+      "itemName": "Alchemical Reagent Pouch",
+      "rarity": "Uncommon",
+      "quantity": 1,
+      "keywords": [
+        "Arcane",
+        "Water",
+        "Earth",
+        "Fire"
+      ]
+    },
+    "criticalHarvest": {
+      "itemName": "Pristine Focus Crystal",
+      "rarity": "Rare",
+      "quantity": 1,
+      "keywords": [
+        "Arcane",
+        "Arcane",
+        "Mind",
+        "Radiant"
+      ]
+    }
+  },
+  {
+    "id": "fauna-010",
+    "name": "Lich",
+    "creatureType": "Undead",
+    "challengeRating": "21",
+    "habitat": [
+      "Crypts",
+      "Towers"
+    ],
+    "normalHarvest": {
+      "itemName": "Phylactery Residue Shard",
+      "rarity": "Legendary",
+      "quantity": 1,
+      "keywords": [
+        "Necrotic",
+        "Arcane",
+        "Arcane",
+        "Life"
+      ]
+    },
+    "criticalHarvest": {
+      "itemName": "Soul-Bound Essence Core",
+      "rarity": "Legendary",
+      "quantity": 1,
+      "keywords": [
+        "Necrotic",
+        "Necrotic",
+        "Arcane",
+        "Arcane"
+      ]
+    }
+  },
+  {
+    "id": "fauna-011",
+    "name": "Banshee",
+    "creatureType": "Undead",
+    "challengeRating": "4",
+    "habitat": [
+      "Crypts",
+      "Underground"
+    ],
+    "normalHarvest": {
+      "itemName": "Ectoplasmic Vocal Residue",
+      "rarity": "Uncommon",
+      "quantity": 1,
+      "keywords": [
+        "Thunder",
+        "Necrotic",
+        "Air",
+        "Force"
+      ]
+    },
+    "criticalHarvest": {
+      "itemName": "Resonant Wail Essence",
+      "rarity": "Rare",
+      "quantity": 1,
+      "keywords": [
+        "Thunder",
+        "Thunder",
+        "Necrotic",
+        "Mind"
+      ]
+    }
+  },
+  {
+    "id": "fauna-012",
+    "name": "Frost Salamander",
+    "creatureType": "Elemental",
+    "challengeRating": "9",
+    "habitat": [
+      "Arctic",
+      "Underground"
+    ],
+    "normalHarvest": {
+      "itemName": "Rime-Scale Plate",
+      "rarity": "Rare",
+      "quantity": 2,
+      "keywords": [
+        "Cold",
+        "Creature",
+        "Earth",
+        "Protection"
+      ]
+    },
+    "criticalHarvest": {
+      "itemName": "Heartfrost Gland",
+      "rarity": "Very Rare",
+      "quantity": 1,
+      "keywords": [
+        "Cold",
+        "Cold",
+        "Creature",
+        "Force"
+      ]
+    }
+  },
+  {
+    "id": "fauna-013",
+    "name": "Will-o'-Wisp",
+    "creatureType": "Undead",
+    "challengeRating": "2",
+    "habitat": [
+      "Swamp",
+      "Forest"
+    ],
+    "normalHarvest": {
+      "itemName": "Phosphor Vapor Vial",
+      "rarity": "Uncommon",
+      "quantity": 1,
+      "keywords": [
+        "Radiant",
+        "Phase",
+        "Air",
+        "Mind"
+      ]
+    },
+    "criticalHarvest": {
+      "itemName": "Captured Lantern Core",
+      "rarity": "Rare",
+      "quantity": 1,
+      "keywords": [
+        "Radiant",
+        "Lightning",
+        "Phase",
+        "Arcane"
+      ]
+    }
+  },
+  {
+    "id": "fauna-014",
+    "name": "Gargoyle",
+    "creatureType": "Elemental",
+    "challengeRating": "2",
+    "habitat": [
+      "Mountain",
+      "Underground"
+    ],
+    "normalHarvest": {
+      "itemName": "Resonant Stone Splinter",
+      "rarity": "Uncommon",
+      "quantity": 2,
+      "keywords": [
+        "Thunder",
+        "Force",
+        "Earth",
+        "Protection"
+      ]
+    },
+    "criticalHarvest": {
+      "itemName": "Harmonic Heartstone",
+      "rarity": "Rare",
+      "quantity": 1,
+      "keywords": [
+        "Thunder",
+        "Earth",
+        "Earth",
+        "Force"
+      ]
+    }
+  },
+  {
+    "id": "fauna-015",
+    "name": "Dragon Wyrmling (Any Chromatic/Metallic)",
+    "creatureType": "Dragon",
+    "challengeRating": "1-4",
+    "habitat": [
+      "Mountain",
+      "Forest",
+      "Swamp",
+      "Desert",
+      "Arctic",
+      "Coastal",
+      "Underground"
+    ],
+    "normalHarvest": {
+      "itemName": "Wyrmling Elemental Gland",
+      "rarity": "Uncommon",
+      "quantity": 1,
+      "keywords": [
+        "Creature",
+        "Fire",
+        "Force",
+        "Air"
+      ]
+    },
+    "criticalHarvest": {
+      "itemName": "Wyrmling Heartblood Vial",
+      "rarity": "Rare",
+      "quantity": 1,
+      "keywords": [
+        "Creature",
+        "Arcane",
+        "Transformation",
+        "Force"
+      ]
+    }
+  },
+  {
+    "id": "fauna-016",
+    "name": "Young Dragon (Any Chromatic/Metallic)",
+    "creatureType": "Dragon",
+    "challengeRating": "6-10",
+    "habitat": [
+      "Mountain",
+      "Forest",
+      "Swamp",
+      "Desert",
+      "Arctic",
+      "Coastal",
+      "Underground"
+    ],
+    "normalHarvest": {
+      "itemName": "Young Dragon Breath Sac",
+      "rarity": "Rare",
+      "quantity": 1,
+      "keywords": [
+        "Creature",
+        "Fire",
+        "Lightning",
+        "Force"
+      ]
+    },
+    "criticalHarvest": {
+      "itemName": "Young Dragon Scale Cluster",
+      "rarity": "Very Rare",
+      "quantity": 2,
+      "keywords": [
+        "Creature",
+        "Protection",
+        "Arcane",
+        "Force"
+      ]
+    }
+  },
+  {
+    "id": "fauna-017",
+    "name": "Adult Dragon (Any Chromatic/Metallic)",
+    "creatureType": "Dragon",
+    "challengeRating": "13-17",
+    "habitat": [
+      "Mountain",
+      "Forest",
+      "Swamp",
+      "Desert",
+      "Arctic",
+      "Coastal",
+      "Underground"
+    ],
+    "normalHarvest": {
+      "itemName": "Adult Dragon Elemental Core",
+      "rarity": "Very Rare",
+      "quantity": 1,
+      "keywords": [
+        "Creature",
+        "Arcane",
+        "Force",
+        "Thunder"
+      ]
+    },
+    "criticalHarvest": {
+      "itemName": "Adult Dragon True-Blood",
+      "rarity": "Legendary",
+      "quantity": 1,
+      "keywords": [
+        "Creature",
+        "Arcane",
+        "Transformation",
+        "Protection"
+      ]
+    }
+  },
+  {
+    "id": "fauna-018",
+    "name": "Ancient Dragon (Any Chromatic/Metallic)",
+    "creatureType": "Dragon",
+    "challengeRating": "20-24",
+    "habitat": [
+      "Mountain",
+      "Forest",
+      "Swamp",
+      "Desert",
+      "Arctic",
+      "Coastal",
+      "Underground"
+    ],
+    "normalHarvest": {
+      "itemName": "Ancient Dragon Heartstone",
+      "rarity": "Legendary",
+      "quantity": 1,
+      "keywords": [
+        "Creature",
+        "Arcane",
+        "Force",
+        "Vorpal"
+      ]
+    },
+    "criticalHarvest": {
+      "itemName": "Ancient Dragon Sovereign Ichor",
+      "rarity": "Legendary",
+      "quantity": 2,
+      "keywords": [
+        "Creature",
+        "Arcane",
+        "Life",
+        "Transformation"
+      ]
+    }
+  },
+  {
+    "id": "fauna-019",
+    "name": "Pseudodragon / Faerie Dragon",
+    "creatureType": "Dragon",
+    "challengeRating": "1/4-2",
+    "habitat": [
+      "Forest",
+      "Grassland"
+    ],
+    "normalHarvest": {
+      "itemName": "Mini-Wyrm Venom Tail",
+      "rarity": "Common",
+      "quantity": 1,
+      "keywords": [
+        "Creature",
+        "Poison",
+        "Air",
+        "Mind"
+      ]
+    },
+    "criticalHarvest": {
+      "itemName": "Prismatic Scale Dust",
+      "rarity": "Uncommon",
+      "quantity": 1,
+      "keywords": [
+        "Creature",
+        "Arcane",
+        "Phase",
+        "Mind"
+      ]
+    }
+  },
+  {
+    "id": "fauna-020",
+    "name": "Wyvern / Drake",
+    "creatureType": "Dragon",
+    "challengeRating": "3-6",
+    "habitat": [
+      "Mountain",
+      "Grassland",
+      "Coastal"
+    ],
+    "normalHarvest": {
+      "itemName": "Wyvern Stinger Gland",
+      "rarity": "Rare",
+      "quantity": 1,
+      "keywords": [
+        "Creature",
+        "Poison",
+        "Force",
+        "Air"
+      ]
+    },
+    "criticalHarvest": {
+      "itemName": "Wyvern Wing Membrane",
+      "rarity": "Rare",
+      "quantity": 1,
+      "keywords": [
+        "Creature",
+        "Movement",
+        "Air",
+        "Protection"
+      ]
+    }
+  },
+  {
+    "id": "fauna-021",
+    "name": "Mind Flayer / Intellect Devourer",
+    "creatureType": "Aberration",
+    "challengeRating": "2-7",
+    "habitat": [
+      "Underground"
+    ],
+    "normalHarvest": {
+      "itemName": "Psionic Nerve Fluid",
+      "rarity": "Rare",
+      "quantity": 1,
+      "keywords": [
+        "Creature",
+        "Mind",
+        "Arcane",
+        "Force"
+      ]
+    },
+    "criticalHarvest": {
+      "itemName": "Elder Brain Catalyst",
+      "rarity": "Very Rare",
+      "quantity": 1,
+      "keywords": [
+        "Creature",
+        "Mind",
+        "Phase",
+        "Arcane"
+      ]
+    }
+  },
+  {
+    "id": "fauna-022",
+    "name": "Beholder / Spectator / Gauth",
+    "creatureType": "Aberration",
+    "challengeRating": "3-13",
+    "habitat": [
+      "Underground"
+    ],
+    "normalHarvest": {
+      "itemName": "Eyestalk Optic Gel",
+      "rarity": "Very Rare",
+      "quantity": 2,
+      "keywords": [
+        "Creature",
+        "Arcane",
+        "Mind",
+        "Phase"
+      ]
+    },
+    "criticalHarvest": {
+      "itemName": "Central Antimagic Lens",
+      "rarity": "Legendary",
+      "quantity": 1,
+      "keywords": [
+        "Creature",
+        "Arcane",
+        "Protection",
+        "Vorpal"
+      ]
+    }
+  },
+  {
+    "id": "fauna-023",
+    "name": "Aboleth / Chuul / Cloaker",
+    "creatureType": "Aberration",
+    "challengeRating": "4-10",
+    "habitat": [
+      "Underground",
+      "Coastal",
+      "Swamp"
+    ],
+    "normalHarvest": {
+      "itemName": "Abyssal Mucus Membrane",
+      "rarity": "Rare",
+      "quantity": 1,
+      "keywords": [
+        "Creature",
+        "Water",
+        "Poison",
+        "Mind"
+      ]
+    },
+    "criticalHarvest": {
+      "itemName": "Aboleth Memory Pearl",
+      "rarity": "Very Rare",
+      "quantity": 1,
+      "keywords": [
+        "Creature",
+        "Mind",
+        "Transformation",
+        "Water"
+      ]
+    }
+  },
+  {
+    "id": "fauna-024",
+    "name": "Nothic / Gibbering Mouther / Carrion Crawler",
+    "creatureType": "Aberration",
+    "challengeRating": "2",
+    "habitat": [
+      "Underground"
+    ],
+    "normalHarvest": {
+      "itemName": "Mutant Ichor",
+      "rarity": "Uncommon",
+      "quantity": 1,
+      "keywords": [
+        "Creature",
+        "Acid",
+        "Mind",
+        "Necrotic"
+      ]
+    },
+    "criticalHarvest": {
+      "itemName": "Sight-Rot Eye",
+      "rarity": "Rare",
+      "quantity": 1,
+      "keywords": [
+        "Creature",
+        "Arcane",
+        "Necrotic",
+        "Mind"
+      ]
+    }
+  },
+  {
+    "id": "fauna-025",
+    "name": "Common Beast (Wolf, Bear, Boar, Lion)",
+    "creatureType": "Beast",
+    "challengeRating": "1/4-2",
+    "habitat": [
+      "Forest",
+      "Grassland",
+      "Mountain",
+      "Arctic"
+    ],
+    "normalHarvest": {
+      "itemName": "Beast Sinew & Tallow",
+      "rarity": "Common",
+      "quantity": 2,
+      "keywords": [
+        "Creature",
+        "Life",
+        "Earth",
+        "Movement"
+      ]
+    },
+    "criticalHarvest": {
+      "itemName": "Alpha Beast Heart",
+      "rarity": "Uncommon",
+      "quantity": 1,
+      "keywords": [
+        "Creature",
+        "Life",
+        "Force",
+        "Protection"
+      ]
+    }
+  },
+  {
+    "id": "fauna-026",
+    "name": "Venomous Beast (Giant Spider, Scorpion, Snake)",
+    "creatureType": "Beast",
+    "challengeRating": "1/4-3",
+    "habitat": [
+      "Forest",
+      "Desert",
+      "Swamp",
+      "Underground"
+    ],
+    "normalHarvest": {
+      "itemName": "Venomous Fang Sac",
+      "rarity": "Common",
+      "quantity": 2,
+      "keywords": [
+        "Creature",
+        "Poison",
+        "Earth",
+        "Movement"
+      ]
+    },
+    "criticalHarvest": {
+      "itemName": "Potent Neurotoxin Gland",
+      "rarity": "Uncommon",
+      "quantity": 1,
+      "keywords": [
+        "Creature",
+        "Poison",
+        "Necrotic",
+        "Life"
+      ]
+    }
+  },
+  {
+    "id": "fauna-027",
+    "name": "Aquatic Beast (Shark, Octopus, Crocodile)",
+    "creatureType": "Beast",
+    "challengeRating": "1/2-5",
+    "habitat": [
+      "Coastal",
+      "Swamp"
+    ],
+    "normalHarvest": {
+      "itemName": "Aquatic Gill Membrane",
+      "rarity": "Common",
+      "quantity": 1,
+      "keywords": [
+        "Creature",
+        "Water",
+        "Air",
+        "Movement"
+      ]
+    },
+    "criticalHarvest": {
+      "itemName": "Apex Leviathan Oil",
+      "rarity": "Rare",
+      "quantity": 1,
+      "keywords": [
+        "Creature",
+        "Water",
+        "Force",
+        "Protection"
+      ]
+    }
+  },
+  {
+    "id": "fauna-028",
+    "name": "Giant Flying Beast (Eagle, Vulture, Bat)",
+    "creatureType": "Beast",
+    "challengeRating": "1/4-1",
+    "habitat": [
+      "Mountain",
+      "Grassland",
+      "Underground"
+    ],
+    "normalHarvest": {
+      "itemName": "Hollow Pinion Feather",
+      "rarity": "Common",
+      "quantity": 2,
+      "keywords": [
+        "Creature",
+        "Air",
+        "Movement",
+        "Earth"
+      ]
+    },
+    "criticalHarvest": {
+      "itemName": "Soaring Crest Plume",
+      "rarity": "Uncommon",
+      "quantity": 1,
+      "keywords": [
+        "Creature",
+        "Air",
+        "Movement",
+        "Mind"
+      ]
+    }
+  },
+  {
+    "id": "fauna-029",
+    "name": "Lesser Celestial (Pegasus, Unicorn, Couatl)",
+    "creatureType": "Celestial",
+    "challengeRating": "2-5",
+    "habitat": [
+      "Forest",
+      "Grassland",
+      "Mountain"
+    ],
+    "normalHarvest": {
+      "itemName": "Luminous Hair / Feather",
+      "rarity": "Rare",
+      "quantity": 1,
+      "keywords": [
+        "Creature",
+        "Radiant",
+        "Life",
+        "Protection"
+      ]
+    },
+    "criticalHarvest": {
+      "itemName": "Celestial Pureblood",
+      "rarity": "Very Rare",
+      "quantity": 1,
+      "keywords": [
+        "Creature",
+        "Radiant",
+        "Life",
+        "Arcane"
+      ]
+    }
+  },
+  {
+    "id": "fauna-030",
+    "name": "Angel (Deva, Planetar, Solar)",
+    "creatureType": "Celestial",
+    "challengeRating": "10-21",
+    "habitat": [
+      "Mountain",
+      "Grassland"
+    ],
+    "normalHarvest": {
+      "itemName": "Empyrean Pinion",
+      "rarity": "Very Rare",
+      "quantity": 1,
+      "keywords": [
+        "Creature",
+        "Radiant",
+        "Protection",
+        "Air"
+      ]
+    },
+    "criticalHarvest": {
+      "itemName": "Solar Essence Vial",
+      "rarity": "Legendary",
+      "quantity": 1,
+      "keywords": [
+        "Creature",
+        "Radiant",
+        "Life",
+        "Vorpal"
+      ]
+    }
+  },
+  {
+    "id": "fauna-031",
+    "name": "Animated Object / Modron / Homunculus",
+    "creatureType": "Construct",
+    "challengeRating": "1/4-2",
+    "habitat": [
+      "Underground",
+      "Forest"
+    ],
+    "normalHarvest": {
+      "itemName": "Clockwork Brass Dust",
+      "rarity": "Common",
+      "quantity": 1,
+      "keywords": [
+        "Earth",
+        "Force",
+        "Arcane",
+        "Protection"
+      ]
+    },
+    "criticalHarvest": {
+      "itemName": "Binding Rune Shard",
+      "rarity": "Uncommon",
+      "quantity": 1,
+      "keywords": [
+        "Arcane",
+        "Force",
+        "Mind",
+        "Earth"
+      ]
+    }
+  },
+  {
+    "id": "fauna-032",
+    "name": "Golem (Clay, Flesh, Stone, Iron)",
+    "creatureType": "Construct",
+    "challengeRating": "5-16",
+    "habitat": [
+      "Underground",
+      "Mountain",
+      "Swamp"
+    ],
+    "normalHarvest": {
+      "itemName": "Golem Core Filings",
+      "rarity": "Very Rare",
+      "quantity": 1,
+      "keywords": [
+        "Earth",
+        "Protection",
+        "Force",
+        "Arcane"
+      ]
+    },
+    "criticalHarvest": {
+      "itemName": "Golem Prime Animus",
+      "rarity": "Legendary",
+      "quantity": 1,
+      "keywords": [
+        "Transformation",
+        "Protection",
+        "Arcane",
+        "Force"
+      ]
+    }
+  },
+  {
+    "id": "fauna-033",
+    "name": "Mephit / Minor Elemental (All Elements)",
+    "creatureType": "Elemental",
+    "challengeRating": "1/4-2",
+    "habitat": [
+      "Arctic",
+      "Desert",
+      "Mountain",
+      "Swamp",
+      "Coastal"
+    ],
+    "normalHarvest": {
+      "itemName": "Volatile Elemental Shard",
+      "rarity": "Uncommon",
+      "quantity": 1,
+      "keywords": [
+        "Fire",
+        "Water",
+        "Air",
+        "Earth"
+      ]
+    },
+    "criticalHarvest": {
+      "itemName": "Condensed Planar Dust",
+      "rarity": "Rare",
+      "quantity": 1,
+      "keywords": [
+        "Arcane",
+        "Cold",
+        "Lightning",
+        "Acid"
+      ]
+    }
+  },
+  {
+    "id": "fauna-034",
+    "name": "True Elemental (Air, Earth, Fire, Water)",
+    "creatureType": "Elemental",
+    "challengeRating": "5",
+    "habitat": [
+      "Arctic",
+      "Desert",
+      "Mountain",
+      "Coastal",
+      "Underground"
+    ],
+    "normalHarvest": {
+      "itemName": "Elemental Essence Core",
+      "rarity": "Rare",
+      "quantity": 1,
+      "keywords": [
+        "Fire",
+        "Water",
+        "Air",
+        "Earth"
+      ]
+    },
+    "criticalHarvest": {
+      "itemName": "Primal Mote of Power",
+      "rarity": "Very Rare",
+      "quantity": 1,
+      "keywords": [
+        "Arcane",
+        "Force",
+        "Thunder",
+        "Protection"
+      ]
+    }
+  },
+  {
+    "id": "fauna-035",
+    "name": "Genie / Myrmidon / Leviathan",
+    "creatureType": "Elemental",
+    "challengeRating": "7-18",
+    "habitat": [
+      "Desert",
+      "Coastal",
+      "Mountain",
+      "Arctic"
+    ],
+    "normalHarvest": {
+      "itemName": "Sovereign Elemental Ichor",
+      "rarity": "Very Rare",
+      "quantity": 1,
+      "keywords": [
+        "Arcane",
+        "Air",
+        "Fire",
+        "Water"
+      ]
+    },
+    "criticalHarvest": {
+      "itemName": "Wish-Forged Motes",
+      "rarity": "Legendary",
+      "quantity": 1,
+      "keywords": [
+        "Arcane",
+        "Phase",
+        "Force",
+        "Transformation"
+      ]
+    }
+  },
+  {
+    "id": "fauna-036",
+    "name": "Sprite / Pixie / Blink Dog / Satyr",
+    "creatureType": "Fey",
+    "challengeRating": "1/4-1/2",
+    "habitat": [
+      "Forest",
+      "Grassland"
+    ],
+    "normalHarvest": {
+      "itemName": "Feywild Pollen",
+      "rarity": "Common",
+      "quantity": 2,
+      "keywords": [
+        "Air",
+        "Mind",
+        "Life",
+        "Phase"
+      ]
+    },
+    "criticalHarvest": {
+      "itemName": "Glamour Dewdrop",
+      "rarity": "Uncommon",
+      "quantity": 1,
+      "keywords": [
+        "Arcane",
+        "Mind",
+        "Phase",
+        "Transformation"
+      ]
+    }
+  },
+  {
+    "id": "fauna-037",
+    "name": "Dryad / Hag (Green, Sea, Night)",
+    "creatureType": "Fey",
+    "challengeRating": "1-5",
+    "habitat": [
+      "Forest",
+      "Swamp",
+      "Coastal"
+    ],
+    "normalHarvest": {
+      "itemName": "Fey Bark / Hair",
+      "rarity": "Rare",
+      "quantity": 1,
+      "keywords": [
+        "Life",
+        "Transformation",
+        "Mind",
+        "Arcane"
+      ]
+    },
+    "criticalHarvest": {
+      "itemName": "Hag's Soul-Stone",
+      "rarity": "Very Rare",
+      "quantity": 1,
+      "keywords": [
+        "Necrotic",
+        "Arcane",
+        "Phase",
+        "Mind"
+      ]
+    }
+  },
+  {
+    "id": "fauna-038",
+    "name": "Archfey Spawn / Eladrin / Korred",
+    "creatureType": "Fey",
+    "challengeRating": "7-10",
+    "habitat": [
+      "Forest",
+      "Mountain"
+    ],
+    "normalHarvest": {
+      "itemName": "Seasonal Fey Tear",
+      "rarity": "Very Rare",
+      "quantity": 1,
+      "keywords": [
+        "Transformation",
+        "Phase",
+        "Arcane",
+        "Radiant"
+      ]
+    },
+    "criticalHarvest": {
+      "itemName": "Crown of Wild Magic",
+      "rarity": "Legendary",
+      "quantity": 1,
+      "keywords": [
+        "Arcane",
+        "Phase",
+        "Mind",
+        "Life"
+      ]
+    }
+  },
+  {
+    "id": "fauna-039",
+    "name": "Imp / Quasit / Dretch / Lemure",
+    "creatureType": "Fiend",
+    "challengeRating": "0-1",
+    "habitat": [
+      "Underground",
+      "Swamp",
+      "Desert"
+    ],
+    "normalHarvest": {
+      "itemName": "Brimstone Ichor",
+      "rarity": "Common",
+      "quantity": 1,
+      "keywords": [
+        "Fire",
+        "Poison",
+        "Necrotic",
+        "Creature"
+      ]
+    },
+    "criticalHarvest": {
+      "itemName": "Infernal / Abyssal Ash",
+      "rarity": "Uncommon",
+      "quantity": 1,
+      "keywords": [
+        "Fire",
+        "Arcane",
+        "Necrotic",
+        "Mind"
+      ]
+    }
+  },
+  {
+    "id": "fauna-040",
+    "name": "Lesser Devil/Demon (Bearded, Shadow, Hell Hound)",
+    "creatureType": "Fiend",
+    "challengeRating": "3-6",
+    "habitat": [
+      "Underground",
+      "Desert",
+      "Mountain"
+    ],
+    "normalHarvest": {
+      "itemName": "Fiendish Sulfur Gland",
+      "rarity": "Rare",
+      "quantity": 1,
+      "keywords": [
+        "Fire",
+        "Necrotic",
+        "Poison",
+        "Creature"
+      ]
+    },
+    "criticalHarvest": {
+      "itemName": "Tainted Blood Phial",
+      "rarity": "Very Rare",
+      "quantity": 1,
+      "keywords": [
+        "Fire",
+        "Arcane",
+        "Protection",
+        "Necrotic"
+      ]
+    }
+  },
+  {
+    "id": "fauna-041",
+    "name": "Greater Devil/Demon (Balor, Pit Fiend, Glabrezu)",
+    "creatureType": "Fiend",
+    "challengeRating": "9-20",
+    "habitat": [
+      "Underground",
+      "Desert",
+      "Mountain"
+    ],
+    "normalHarvest": {
+      "itemName": "Hellfire Marrow",
+      "rarity": "Very Rare",
+      "quantity": 1,
+      "keywords": [
+        "Fire",
+        "Force",
+        "Necrotic",
+        "Arcane"
+      ]
+    },
+    "criticalHarvest": {
+      "itemName": "True-Name Heart",
+      "rarity": "Legendary",
+      "quantity": 1,
+      "keywords": [
+        "Arcane",
+        "Vorpal",
+        "Fire",
+        "Transformation"
+      ]
+    }
+  },
+  {
+    "id": "fauna-042",
+    "name": "Ogre / Troll / Ettin / Hill Giant",
+    "creatureType": "Giant",
+    "challengeRating": "2-5",
+    "habitat": [
+      "Mountain",
+      "Swamp",
+      "Forest",
+      "Grassland"
+    ],
+    "normalHarvest": {
+      "itemName": "Giant Sinew & Marrow",
+      "rarity": "Uncommon",
+      "quantity": 2,
+      "keywords": [
+        "Creature",
+        "Earth",
+        "Force",
+        "Life"
+      ]
+    },
+    "criticalHarvest": {
+      "itemName": "Troll Regenerating Bile",
+      "rarity": "Rare",
+      "quantity": 1,
+      "keywords": [
+        "Creature",
+        "Life",
+        "Transformation",
+        "Force"
+      ]
+    }
+  },
+  {
+    "id": "fauna-043",
+    "name": "True Giant (Frost, Fire, Stone, Cloud, Storm)",
+    "creatureType": "Giant",
+    "challengeRating": "7-13",
+    "habitat": [
+      "Mountain",
+      "Arctic",
+      "Desert",
+      "Coastal"
+    ],
+    "normalHarvest": {
+      "itemName": "Runic Giant Blood",
+      "rarity": "Rare",
+      "quantity": 1,
+      "keywords": [
+        "Creature",
+        "Earth",
+        "Force",
+        "Thunder"
+      ]
+    },
+    "criticalHarvest": {
+      "itemName": "Titan-Touched Heart",
+      "rarity": "Very Rare",
+      "quantity": 1,
+      "keywords": [
+        "Creature",
+        "Force",
+        "Lightning",
+        "Protection"
+      ]
+    }
+  },
+  {
+    "id": "fauna-044",
+    "name": "Orc / Gnoll / Bugbear / Hobgoblin",
+    "creatureType": "Humanoid",
+    "challengeRating": "1/2-3",
+    "habitat": [
+      "Grassland",
+      "Forest",
+      "Mountain",
+      "Underground"
+    ],
+    "normalHarvest": {
+      "itemName": "Warrior's Tallow",
+      "rarity": "Common",
+      "quantity": 1,
+      "keywords": [
+        "Creature",
+        "Force",
+        "Life",
+        "Earth"
+      ]
+    },
+    "criticalHarvest": {
+      "itemName": "Warlord's Blood",
+      "rarity": "Uncommon",
+      "quantity": 1,
+      "keywords": [
+        "Creature",
+        "Force",
+        "Protection",
+        "Life"
+      ]
+    }
+  },
+  {
+    "id": "fauna-045",
+    "name": "Lycanthrope (Werewolf, Wererat, Werebear)",
+    "creatureType": "Humanoid",
+    "challengeRating": "2-5",
+    "habitat": [
+      "Forest",
+      "Mountain",
+      "Grassland",
+      "Underground"
+    ],
+    "normalHarvest": {
+      "itemName": "Cursed Pelt Tuft",
+      "rarity": "Rare",
+      "quantity": 1,
+      "keywords": [
+        "Creature",
+        "Transformation",
+        "Life",
+        "Force"
+      ]
+    },
+    "criticalHarvest": {
+      "itemName": "Moon-Touched Fang",
+      "rarity": "Very Rare",
+      "quantity": 1,
+      "keywords": [
+        "Creature",
+        "Transformation",
+        "Necrotic",
+        "Protection"
+      ]
+    }
+  },
+  {
+    "id": "fauna-046",
+    "name": "Griffin / Hippogriff / Manticore / Chimera",
+    "creatureType": "Monstrosity",
+    "challengeRating": "1-6",
+    "habitat": [
+      "Mountain",
+      "Grassland",
+      "Coastal"
+    ],
+    "normalHarvest": {
+      "itemName": "Monstrous Talon & Hide",
+      "rarity": "Rare",
+      "quantity": 1,
+      "keywords": [
+        "Creature",
+        "Air",
+        "Force",
+        "Earth"
+      ]
+    },
+    "criticalHarvest": {
+      "itemName": "Apex Predator Heart",
+      "rarity": "Very Rare",
+      "quantity": 1,
+      "keywords": [
+        "Creature",
+        "Force",
+        "Transformation",
+        "Protection"
+      ]
+    }
+  },
+  {
+    "id": "fauna-047",
+    "name": "Purple Worm / Remorhaz / Bulette",
+    "creatureType": "Monstrosity",
+    "challengeRating": "5-15",
+    "habitat": [
+      "Underground",
+      "Arctic",
+      "Desert",
+      "Mountain"
+    ],
+    "normalHarvest": {
+      "itemName": "Carapace Plate Shard",
+      "rarity": "Very Rare",
+      "quantity": 2,
+      "keywords": [
+        "Creature",
+        "Earth",
+        "Acid",
+        "Protection"
+      ]
+    },
+    "criticalHarvest": {
+      "itemName": "Thermal / Venom Gullet",
+      "rarity": "Legendary",
+      "quantity": 1,
+      "keywords": [
+        "Creature",
+        "Fire",
+        "Poison",
+        "Force"
+      ]
+    }
+  },
+  {
+    "id": "fauna-048",
+    "name": "Kraken / Roc / Tarrasque-Kin",
+    "creatureType": "Monstrosity",
+    "challengeRating": "11-23",
+    "habitat": [
+      "Coastal",
+      "Mountain",
+      "Desert"
+    ],
+    "normalHarvest": {
+      "itemName": "Leviathan Scale",
+      "rarity": "Legendary",
+      "quantity": 1,
+      "keywords": [
+        "Creature",
+        "Lightning",
+        "Thunder",
+        "Protection"
+      ]
+    },
+    "criticalHarvest": {
+      "itemName": "Mythic Titan Essence",
+      "rarity": "Legendary",
+      "quantity": 2,
+      "keywords": [
+        "Creature",
+        "Force",
+        "Vorpal",
+        "Arcane"
+      ]
+    }
+  },
+  {
+    "id": "fauna-049",
+    "name": "Gray Ooze / Ochre Jelly / Black Pudding",
+    "creatureType": "Ooze",
+    "challengeRating": "1/2-4",
+    "habitat": [
+      "Underground",
+      "Swamp"
+    ],
+    "normalHarvest": {
+      "itemName": "Caustic Slime Residue",
+      "rarity": "Uncommon",
+      "quantity": 1,
+      "keywords": [
+        "Acid",
+        "Water",
+        "Transformation",
+        "Earth"
+      ]
+    },
+    "criticalHarvest": {
+      "itemName": "Corrosive Core Gel",
+      "rarity": "Rare",
+      "quantity": 1,
+      "keywords": [
+        "Acid",
+        "Transformation",
+        "Force",
+        "Protection"
+      ]
+    }
+  },
+  {
+    "id": "fauna-050",
+    "name": "Twig/Needle/Vine Blight / Shrieker / Violet Fungus",
+    "creatureType": "Plant",
+    "challengeRating": "1/8-1/2",
+    "habitat": [
+      "Forest",
+      "Swamp",
+      "Underground"
+    ],
+    "normalHarvest": {
+      "itemName": "Animated Root Sap",
+      "rarity": "Common",
+      "quantity": 1,
+      "keywords": [
+        "Life",
+        "Earth",
+        "Poison",
+        "Water"
+      ]
+    },
+    "criticalHarvest": {
+      "itemName": "Blighted Heartwood",
+      "rarity": "Uncommon",
+      "quantity": 1,
+      "keywords": [
+        "Life",
+        "Necrotic",
+        "Earth",
+        "Transformation"
+      ]
+    }
+  },
+  {
+    "id": "fauna-051",
+    "name": "Shambling Mound / Treant / Myconid Sovereign",
+    "creatureType": "Plant",
+    "challengeRating": "2-9",
+    "habitat": [
+      "Forest",
+      "Swamp",
+      "Underground"
+    ],
+    "normalHarvest": {
+      "itemName": "Living Amber Resin",
+      "rarity": "Rare",
+      "quantity": 1,
+      "keywords": [
+        "Life",
+        "Earth",
+        "Protection",
+        "Lightning"
+      ]
+    },
+    "criticalHarvest": {
+      "itemName": "Elder Spore Heart",
+      "rarity": "Very Rare",
+      "quantity": 1,
+      "keywords": [
+        "Life",
+        "Mind",
+        "Transformation",
+        "Arcane"
+      ]
+    }
+  },
+  {
+    "id": "fauna-052",
+    "name": "Skeleton / Zombie / Wight / Mummy",
+    "creatureType": "Undead",
+    "challengeRating": "1/4-3",
+    "habitat": [
+      "Underground",
+      "Desert",
+      "Swamp"
+    ],
+    "normalHarvest": {
+      "itemName": "Grave-Dust & Bone",
+      "rarity": "Common",
+      "quantity": 2,
+      "keywords": [
+        "Necrotic",
+        "Earth",
+        "Life",
+        "Creature"
+      ]
+    },
+    "criticalHarvest": {
+      "itemName": "Desiccated Bandage / Marrow",
+      "rarity": "Uncommon",
+      "quantity": 1,
+      "keywords": [
+        "Necrotic",
+        "Protection",
+        "Transformation",
+        "Mind"
+      ]
+    }
+  },
+  {
+    "id": "fauna-053",
+    "name": "Wraith / Ghost / Vampire Spawn",
+    "creatureType": "Undead",
+    "challengeRating": "4-5",
+    "habitat": [
+      "Underground",
+      "Forest",
+      "Swamp"
+    ],
+    "normalHarvest": {
+      "itemName": "Ectoplasmic Residue",
+      "rarity": "Rare",
+      "quantity": 1,
+      "keywords": [
+        "Necrotic",
+        "Phase",
+        "Air",
+        "Mind"
+      ]
+    },
+    "criticalHarvest": {
+      "itemName": "Bound Soul-Vapor",
+      "rarity": "Very Rare",
+      "quantity": 1,
+      "keywords": [
+        "Necrotic",
+        "Phase",
+        "Arcane",
+        "Life"
+      ]
+    }
+  },
+  {
+    "id": "fauna-054",
+    "name": "Vampire / Death Knight / Mummy Lord",
+    "creatureType": "Undead",
+    "challengeRating": "13-17",
+    "habitat": [
+      "Underground",
+      "Desert",
+      "Mountain"
+    ],
+    "normalHarvest": {
+      "itemName": "Sovereign Undeath Ichor",
+      "rarity": "Very Rare",
+      "quantity": 1,
+      "keywords": [
+        "Necrotic",
+        "Arcane",
+        "Protection",
+        "Transformation"
+      ]
+    },
+    "criticalHarvest": {
+      "itemName": "Immortal Heart Ash",
+      "rarity": "Legendary",
+      "quantity": 1,
+      "keywords": [
+        "Necrotic",
+        "Life",
+        "Arcane",
+        "Vorpal"
+      ]
+    }
   }
 ]

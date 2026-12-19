@@ -24,7 +24,7 @@
           "Air",
           "Fire",
           "Force",
-          "Nature"
+          "Life"
         ],
         "description": "Hardy trees with gleaming blue leaves withstand heavy snow and wind. Their durable wood is prized by northern craftsfolk; burning chips gives blue flames and can yield vivid blue dye."
       },
@@ -48,9 +48,9 @@
         "rarity": "Uncommon",
         "keywords": [
           "Life",
-          "Magic",
-          "Nature",
-          "Healing"
+          "Arcane",
+          "Life",
+          "Life"
         ],
         "description": "A rare holly-like leaf retains magic when used as a druidic focus. It can amplify the area and duration of spells that target plants."
       },
@@ -62,8 +62,8 @@
         "keywords": [
           "Fire",
           "Force",
-          "Nature",
-          "Healing"
+          "Life",
+          "Life"
         ],
         "description": "This orchid burns continually. With herbalism tools, its pollen can be prepared for a blade to deal extra fire damage; handling it without proper tools is hazardous."
       },
@@ -73,7 +73,7 @@
         "name": "Basilisk Breath",
         "rarity": "Very Rare",
         "keywords": [
-          "Shadow",
+          "Necrotic",
           "Poison",
           "Water",
           "Air"
@@ -92,9 +92,9 @@
         "rarity": "Common",
         "keywords": [
           "Water",
-          "Nature",
+          "Life",
           "Transformation",
-          "Healing"
+          "Life"
         ],
         "description": "A slender coastal plant with spear-shaped leaves and a single flower stalk. Its ground leaves make a salve for sore feet."
       },
@@ -106,8 +106,8 @@
         "keywords": [
           "Life",
           "Earth",
-          "Nature",
-          "Healing"
+          "Life",
+          "Life"
         ],
         "description": "This gnarled herb has wavy leaves and clustered pink flowers. Its root is used in a long-boiled infusion traditionally given during outbreaks of plague."
       },
@@ -118,9 +118,9 @@
         "rarity": "Uncommon",
         "keywords": [
           "Air",
-          "Nature",
-          "Healing",
-          "Vitality"
+          "Life",
+          "Life",
+          "Life"
         ],
         "description": "A sponge-like plant stores air; a piece held in the mouth provides several minutes of breathing before it wilts."
       },
@@ -130,9 +130,9 @@
         "name": "Sand Vine",
         "rarity": "Uncommon",
         "keywords": [
-          "Shadow",
+          "Necrotic",
           "Water",
-          "Nature",
+          "Life",
           "Movement"
         ],
         "description": "A rope-like seaweed grows above and below warm coastal water. It can be dried as cordage or processed into a topical anesthetic oil."
@@ -144,9 +144,9 @@
         "rarity": "Rare",
         "keywords": [
           "Earth",
-          "Nature",
-          "Healing",
-          "Vitality"
+          "Life",
+          "Life",
+          "Life"
         ],
         "description": "Small red-leaved palms form red crystals from built-up resin. The crystal dissolves in strong acid and is used for a brief, blissful respite."
       },
@@ -176,8 +176,8 @@
         "keywords": [
           "Mind",
           "Fire",
-          "Nature",
-          "Healing"
+          "Life",
+          "Life"
         ],
         "description": "A remote desert shrub bears small yellow berries. Their tea is used as a gentle sleep aid."
       },
@@ -188,9 +188,9 @@
         "rarity": "Common",
         "keywords": [
           "Earth",
-          "Healing",
+          "Life",
           "Water",
-          "Nature"
+          "Life"
         ],
         "description": "A bright-leaved herb with a faint honey-and-rain scent grows in dry gullies. Its resin is applied to bleeding wounds."
       },
@@ -200,10 +200,10 @@
         "name": "Rose Campion",
         "rarity": "Uncommon",
         "keywords": [
-          "Shadow",
+          "Necrotic",
           "Poison",
           "Protection",
-          "Nature"
+          "Life"
         ],
         "description": "This green-brown herb is taken to guard against scorpion and spider stings."
       },
@@ -215,8 +215,8 @@
         "keywords": [
           "Air",
           "Earth",
-          "Nature",
-          "Healing"
+          "Life",
+          "Life"
         ],
         "description": "A woody-stemmed desert plant has shallow roots that rise into a small teepee-like structure. Its dried stem is ground into a polishing oil."
       },
@@ -227,9 +227,9 @@
         "rarity": "Rare",
         "keywords": [
           "Life",
-          "Healing",
+          "Life",
           "Water",
-          "Nature"
+          "Life"
         ],
         "description": "A small succulent bears clusters of leaves that can be dried and ground into a healing poultice or potion additive."
       },
@@ -240,9 +240,9 @@
         "rarity": "Very Rare",
         "keywords": [
           "Water",
-          "Healing",
-          "Nature",
-          "Vitality"
+          "Life",
+          "Life",
+          "Life"
         ],
         "description": "A translucent desert succulent yields milky sap. A carefully prepared unguent promotes rapid healing; incorrect preparation can be deadly."
       }
@@ -258,9 +258,9 @@
         "rarity": "Common",
         "keywords": [
           "Life",
-          "Nature",
-          "Healing",
-          "Vitality"
+          "Life",
+          "Life",
+          "Life"
         ],
         "description": "A red-veined grass can be ground into a paste and mixed into food or drink as a day's rations."
       },
@@ -273,7 +273,7 @@
           "Air",
           "Fire",
           "Force",
-          "Nature"
+          "Life"
         ],
         "description": "Hardy trees with gleaming blue leaves withstand heavy snow and wind. Their durable wood is prized by northern craftsfolk; burning chips gives blue flames and can yield vivid blue dye."
       },
@@ -299,7 +299,7 @@
           "Fire",
           "Air",
           "Mind",
-          "Nature"
+          "Life"
         ],
         "description": "A foot-high herb bears spotted leaves and bell-shaped flowers that shift from pink to blue. It eases aches, though it can impair Intelligence checks for a time."
       },
@@ -309,10 +309,10 @@
         "name": "Darkberry",
         "rarity": "Rare",
         "keywords": [
-          "Shadow",
-          "Magic",
-          "Nature",
-          "Healing"
+          "Necrotic",
+          "Arcane",
+          "Life",
+          "Life"
         ],
         "description": "A sparse bush bears a few purple berries rich in shadowstuff. Crushing one creates a brief sphere of magical darkness."
       },
@@ -323,9 +323,9 @@
         "rarity": "Very Rare",
         "keywords": [
           "Water",
-          "Healing",
-          "Nature",
-          "Vitality"
+          "Life",
+          "Life",
+          "Life"
         ],
         "description": "A summer-flowering tree produces hard-rinded, sweet golden fruit in autumn. Eating it restores vitality and spent Hit Dice."
       }
@@ -342,8 +342,8 @@
         "keywords": [
           "Air",
           "Protection",
-          "Nature",
-          "Healing"
+          "Life",
+          "Life"
         ],
         "description": "Clusters of violet flowers ring as their seeds rattle in the breeze. The flowers are said to repel fiends, who must resist fear to approach."
       },
@@ -355,8 +355,8 @@
         "keywords": [
           "Fire",
           "Force",
-          "Nature",
-          "Healing"
+          "Life",
+          "Life"
         ],
         "description": "Sharp-awned grass can be rolled and smoked, briefly improving Strength checks while hindering other ability checks."
       },
@@ -367,9 +367,9 @@
         "rarity": "Uncommon",
         "keywords": [
           "Life",
-          "Nature",
-          "Healing",
-          "Vitality"
+          "Life",
+          "Life",
+          "Life"
         ],
         "description": "A red-veined grass can be ground into a paste and mixed into food or drink as a day's rations."
       },
@@ -379,10 +379,10 @@
         "name": "Fleshwort",
         "rarity": "Uncommon",
         "keywords": [
-          "Shadow",
-          "Healing",
+          "Necrotic",
+          "Life",
           "Air",
-          "Nature"
+          "Life"
         ],
         "description": "A short, gray-stemmed plant with hairy leaves thrives where the dead were buried. Healers use its fibrous body to aid recovery during a short rest."
       },
@@ -406,9 +406,9 @@
         "rarity": "Very Rare",
         "keywords": [
           "Earth",
-          "Nature",
-          "Healing",
-          "Vitality"
+          "Life",
+          "Life",
+          "Life"
         ],
         "description": "Small red-leaved palms form red crystals from built-up resin. The crystal dissolves in strong acid and is used for a brief, blissful respite."
       }
@@ -424,9 +424,9 @@
         "rarity": "Common",
         "keywords": [
           "Earth",
-          "Healing",
+          "Life",
           "Water",
-          "Nature"
+          "Life"
         ],
         "description": "A bright-leaved herb with a faint honey-and-rain scent grows in dry gullies. Its resin is applied to bleeding wounds."
       },
@@ -438,8 +438,8 @@
         "keywords": [
           "Fire",
           "Water",
-          "Nature",
-          "Healing"
+          "Life",
+          "Life"
         ],
         "description": "A dark-leaved highland bush bears sharp-smelling reddish-purple berries. Their juice is used in a pungent drink or as an astringent."
       },
@@ -463,9 +463,9 @@
         "rarity": "Uncommon",
         "keywords": [
           "Life",
-          "Healing",
+          "Life",
           "Water",
-          "Nature"
+          "Life"
         ],
         "description": "A small succulent bears clusters of leaves that can be dried and ground into a healing poultice or potion additive."
       },
@@ -476,9 +476,9 @@
         "rarity": "Rare",
         "keywords": [
           "Air",
-          "Healing",
+          "Life",
           "Earth",
-          "Nature"
+          "Life"
         ],
         "description": "Blood-red flowers grow directly from their roots in rocky soil. Their nectar grants a short-lived reserve of vitality."
       },
@@ -488,7 +488,7 @@
         "name": "Basilisk Breath",
         "rarity": "Very Rare",
         "keywords": [
-          "Shadow",
+          "Necrotic",
           "Poison",
           "Water",
           "Air"
@@ -506,10 +506,10 @@
         "name": "Goblin-Trap",
         "rarity": "Common",
         "keywords": [
-          "Shadow",
+          "Necrotic",
           "Protection",
-          "Nature",
-          "Healing"
+          "Life",
+          "Life"
         ],
         "description": "Leathery, ground-hugging plants conceal golden seed pods behind inward-pointing spines that can trap a careless hand."
       },
@@ -533,9 +533,9 @@
         "rarity": "Uncommon",
         "keywords": [
           "Air",
-          "Nature",
-          "Healing",
-          "Vitality"
+          "Life",
+          "Life",
+          "Life"
         ],
         "description": "Tall swamp stalks hold hard seed bulbs that rattle in the wind. Local folk turn them into noisemakers that can frighten the unwary."
       },
@@ -546,9 +546,9 @@
         "rarity": "Uncommon",
         "keywords": [
           "Fire",
-          "Nature",
-          "Healing",
-          "Vitality"
+          "Life",
+          "Life",
+          "Life"
         ],
         "description": "A fungus that colonizes damp tissue forms a gas-filled spore sack. When ignited, the sack bursts in a dangerous spray of fire and spores."
       },
@@ -559,9 +559,9 @@
         "rarity": "Rare",
         "keywords": [
           "Earth",
-          "Healing",
+          "Life",
           "Water",
-          "Nature"
+          "Life"
         ],
         "description": "A tall, purple-flowered plant has hard, sharp leaves. Ground leaves and flowers are made into a healing poultice."
       },
@@ -572,9 +572,9 @@
         "rarity": "Very Rare",
         "keywords": [
           "Life",
-          "Nature",
-          "Healing",
-          "Vitality"
+          "Life",
+          "Life",
+          "Life"
         ],
         "description": "A swamp succulent with thick red leaves has analgesic and euphoric effects, but also makes Dexterity saves more difficult."
       }
@@ -589,10 +589,10 @@
         "name": "Fleshwort",
         "rarity": "Common",
         "keywords": [
-          "Shadow",
-          "Healing",
+          "Necrotic",
+          "Life",
           "Air",
-          "Nature"
+          "Life"
         ],
         "description": "A short, gray-stemmed plant with hairy leaves thrives where the dead were buried. Healers use its fibrous body to aid recovery during a short rest."
       },
@@ -603,9 +603,9 @@
         "rarity": "Common",
         "keywords": [
           "Earth",
-          "Nature",
-          "Healing",
-          "Vitality"
+          "Life",
+          "Life",
+          "Life"
         ],
         "description": "A pale mushroom with five knobby protrusions resembles a skeletal hand reaching up from the soil. Its spores are feared in dark cellars."
       },
@@ -616,9 +616,9 @@
         "rarity": "Uncommon",
         "keywords": [
           "Fire",
-          "Nature",
-          "Healing",
-          "Vitality"
+          "Life",
+          "Life",
+          "Life"
         ],
         "description": "A fungus that colonizes damp tissue forms a gas-filled spore sack. When ignited, the sack bursts in a dangerous spray of fire and spores."
       },
@@ -655,9 +655,9 @@
         "rarity": "Very Rare",
         "keywords": [
           "Air",
-          "Shadow",
-          "Nature",
-          "Healing"
+          "Necrotic",
+          "Life",
+          "Life"
         ],
         "description": "A rare cave fungus has a translucent blue cap. Proper preparation can make a creature transparent for a short time without making it invisible."
       }

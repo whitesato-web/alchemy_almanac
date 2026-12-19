@@ -374,9 +374,7 @@
       "Protection",
       "Protection",
       "Force",
-      "Force",
-      "Arcane",
-      "Arcane"
+      "Force"
     ],
     "outputKeywords": [],
     "fullEffect": "Applied to armor or clothing, granting +3 bonus to AC for 1 hour."
@@ -429,8 +427,6 @@
       "Necrotic",
       "Force",
       "Force",
-      "Arcane",
-      "Arcane",
       "Protection",
       "Earth"
     ],
@@ -449,7 +445,7 @@
     "requiredKeywords": [
       "Water",
       "Necrotic",
-      "Movement",
+      "Air",
       "Protection"
     ],
     "outputKeywords": [],
@@ -625,7 +621,7 @@
       "Necrotic",
       "Mind",
       "Mind",
-      "Phase",
+      "Air",
       "Arcane"
     ],
     "outputKeywords": [],
@@ -717,7 +713,7 @@
       "Air",
       "Transformation",
       "Phase",
-      "Movement",
+      "Air",
       "Protection"
     ],
     "outputKeywords": [],
@@ -1005,7 +1001,7 @@
       "Life",
       "Mind",
       "Mind",
-      "Phase",
+      "Air",
       "Arcane"
     ],
     "outputKeywords": [],
@@ -1024,7 +1020,7 @@
       "Water",
       "Life",
       "Mind",
-      "Phase"
+      "Air"
     ],
     "outputKeywords": [],
     "fullEffect": "Divination spells targeting imbiber return false or misleading information for 8 hours."
@@ -1042,7 +1038,7 @@
       "Life",
       "Necrotic",
       "Protection",
-      "Phase"
+      "Air"
     ],
     "outputKeywords": [],
     "fullEffect": "Grants Nondetection spell effect for 8 hours."
@@ -1325,8 +1321,8 @@
     "outputType": "Throwable",
     "rarity": "Common",
     "requiredKeywords": [
-      "Air",
-      "Force"
+      "Thunder",
+      "Air"
     ],
     "outputKeywords": [],
     "fullEffect": "Hurled (20 ft); shatters with concussive sonic blast. Creatures within 10 feet take 1d6 thunder damage and fall prone (DC 11 Con save)."
@@ -1538,7 +1534,7 @@
     "rarity": "Rare",
     "requiredKeywords": [
       "Creature",
-      "Movement",
+      "Air",
       "Protection",
       "Air",
       "Force",
@@ -1962,7 +1958,7 @@
       "Creature",
       "Mind",
       "Mind",
-      "Phase",
+      "Air",
       "Arcane",
       "Life"
     ],
@@ -2056,7 +2052,7 @@
       "Creature",
       "Mind",
       "Protection",
-      "Movement"
+      "Air"
     ],
     "outputKeywords": [],
     "fullEffect": "Minotaur brain tissue potion; imbiber perfectly recalls pathways traversed over the last 30 days."
@@ -2199,7 +2195,7 @@
     "requiredKeywords": [
       "Necrotic",
       "Creature",
-      "Phase",
+      "Air",
       "Air"
     ],
     "outputKeywords": [],
@@ -2321,7 +2317,7 @@
       "Mind",
       "Mind",
       "Radiant",
-      "Phase",
+      "Air",
       "Transformation",
       "Arcane",
       "Arcane"
@@ -2490,22 +2486,6 @@
     ],
     "outputKeywords": [],
     "fullEffect": "As a Bonus Action, drink or administer within 5 feet. Regains 10d4 + 20 Hit Points."
-  },
-  {
-    "id": "rec-elem-001",
-    "name": "Alchemist's Fire (Standard)",
-    "pdfName": "Alchemist's Fire",
-    "type": "Flask",
-    "tableName": "Standard Recipes",
-    "tool": "Alchemist's supplies",
-    "outputType": "Throwable",
-    "rarity": "Common",
-    "requiredKeywords": [
-      "Fire",
-      "Air"
-    ],
-    "outputKeywords": [],
-    "fullEffect": "As an Action, hurl up to 20 feet. Target takes 1d4 fire damage at the start of each turn until extinguished."
   },
   {
     "id": "rec-elem-002",
@@ -2704,7 +2684,7 @@
       "Arcane",
       "Arcane",
       "Protection",
-      "Phase",
+      "Air",
       "Air"
     ],
     "outputKeywords": [],
@@ -2888,7 +2868,7 @@
     "outputType": "Throwable",
     "rarity": "Common",
     "requiredKeywords": [
-      "Force",
+      "Thunder",
       "Force"
     ],
     "outputKeywords": [],
@@ -3223,8 +3203,8 @@
     "outputType": "Throwable",
     "rarity": "Uncommon",
     "requiredKeywords": [
-      "Force",
-      "Force",
+      "Thunder",
+      "Thunder",
       "Earth"
     ],
     "outputKeywords": [],
@@ -3318,7 +3298,7 @@
       "Lightning",
       "Force",
       "Air",
-      "Movement",
+      "Air",
       "Arcane",
       "Arcane"
     ],
@@ -3360,7 +3340,7 @@
       "Earth",
       "Life",
       "Transformation",
-      "Movement"
+      "Air"
     ],
     "outputKeywords": [],
     "fullEffect": "As an Action, hurl up to 150 feet to force plants and undergrowth within a 100-foot radius to grow thick and twisted for 1 hour (or permanently enrich normal plants over 8 hours). Every 1 foot of movement through the overgrown area costs 4 feet of movement."
