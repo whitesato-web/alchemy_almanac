@@ -72,7 +72,51 @@ test('Recipes catalog preserves supported keyword recipes and product profiles',
 	assert.ok(craftableRecipes.length > 0);
 	assert.doesNotThrow(() => craftableRecipes.forEach(recipe => createRecipe(recipe)));
 	assert.ok(recipes.every(recipe => requiredCount(recipe) <= 9));
-	assert.ok(recipes.every(recipe => ['Potion', 'Throwable', 'Oil', 'Gear', 'Intermediate'].includes(recipe.outputType)));
+	assert.ok(recipes.every(recipe =>
+		['Potion', 'Throwable', 'Oil', 'Gear', 'Intermediate', 'Poison', 'Elixir', 'Bomb', 'Salve'].includes(recipe.outputType)
+	));
+	const dragonBreathRecipes = recipes.filter(recipe => recipe.tableName === 'Dragon Breath Alchemy');
+	assert.equal(dragonBreathRecipes.length, 10);
+	assert.deepEqual(
+		dragonBreathRecipes.map(recipe => recipe.id),
+		[
+			'pdf-recipe-drg-fire',
+			'pdf-recipe-drg-cold',
+			'pdf-recipe-drg-lightning',
+			'pdf-recipe-drg-acid',
+			'pdf-recipe-drg-poison',
+			'pdf-recipe-drg-necrotic',
+			'pdf-recipe-drg-radiant',
+			'pdf-recipe-drg-force',
+			'pdf-recipe-drg-thunder',
+			'pdf-recipe-drg-psychic'
+		]
+	);
+	const additionalHerbalRecipes = recipes.filter(recipe => recipe.id.endsWith('-herbal'));
+	assert.deepEqual(
+		additionalHerbalRecipes.map(recipe => recipe.name),
+		[
+			'Potion of Maximum Power',
+			'Potion of Hill Giant Strength',
+			'Potion of Frost Giant Strength',
+			'Potion of Stone Giant Strength',
+			'Potion of Fire Giant Strength',
+			'Potion of Cloud Giant Strength',
+			'Potion of Storm Giant Strength',
+			'Potion of Greater Healing',
+			'Potion of Superior Healing',
+			'Potion of Supreme Healing'
+		]
+	);
+	const rejuvenationRecipes = recipes.filter(recipe => recipe.id.startsWith('pdf-recipe-rej-'));
+	assert.deepEqual(
+		rejuvenationRecipes.map(recipe => [recipe.id, recipe.name]),
+		[
+			['pdf-recipe-rej-001', 'Potion of Rejuvenation'],
+			['pdf-recipe-rej-002', 'Potion of Rejuvenation (Greater)'],
+			['pdf-recipe-rej-003', 'Potion of Rejuvenation (Superior)']
+		]
+	);
 	assert.equal(recipes.find(recipe => recipe.name === 'Tanglefoot Bag')?.outputType, 'Throwable');
 	assert.ok(recipes.filter(recipe => recipe.outputType === 'Intermediate')
 		.every(recipe => recipe.outputKeywords.length >= 1 && recipe.outputKeywords.length <= 4));

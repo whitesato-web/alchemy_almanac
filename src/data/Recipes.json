@@ -3429,5 +3429,526 @@
     ],
     "outputKeywords": [],
     "fullEffect": "Upon drinking, the imbiber regains 4d8 + 15 hit points immediately and regains 10 hit points at the start of each of their turns for 1 hour. Severed body parts (fingers, limbs, tail) are restored if held to the stump for 1 minute."
+  },
+  {
+    "id": "pdf-recipe-drg-fire",
+    "name": "Cinderflare Draught",
+    "pdfName": "Cinderflare Draught",
+    "type": "herbalAlchemy",
+    "tableName": "Dragon Breath Alchemy",
+    "tool": "Alchemist's supplies",
+    "outputType": "Potion",
+    "rarity": "Very Rare",
+    "requiredKeywords": [
+      "Fire",
+      "Fire",
+      "Force",
+      "Arcane"
+    ],
+    "outputKeywords": [
+      "Fire",
+      "Force"
+    ],
+    "fullEffect": "Action: Throw the vial at a point within 30 feet. Creatures in a 15-foot radius sphere must make a DC 16 Dexterity saving throw, taking 8d6 fire damage on a failed save, or half as much on a success. Flammable objects ignite; each extra Fire keyword slot adds +1d6 fire damage."
+  },
+  {
+    "id": "pdf-recipe-drg-cold",
+    "name": "Rimefang Elixir",
+    "pdfName": "Rimefang Elixir",
+    "type": "herbalAlchemy",
+    "tableName": "Dragon Breath Alchemy",
+    "tool": "Alchemist's supplies",
+    "outputType": "Potion",
+    "rarity": "Very Rare",
+    "requiredKeywords": [
+      "Cold",
+      "Cold",
+      "Air",
+      "Arcane"
+    ],
+    "outputKeywords": [
+      "Cold",
+      "Movement"
+    ],
+    "fullEffect": "Action: Release a 30-foot cone of frost. Creatures must make a DC 16 Constitution saving throw, taking 7d8 cold damage and having their speed halved until the end of their next turn on a failed save (half damage, no slow on success). Each extra Cold keyword adds +1d8 cold damage."
+  },
+  {
+    "id": "pdf-recipe-drg-lightning",
+    "name": "Fulminate Conduit",
+    "pdfName": "Fulminate Conduit",
+    "type": "herbalAlchemy",
+    "tableName": "Dragon Breath Alchemy",
+    "tool": "Alchemist's supplies",
+    "outputType": "Potion",
+    "rarity": "Very Rare",
+    "requiredKeywords": [
+      "Lightning",
+      "Lightning",
+      "Air",
+      "Arcane"
+    ],
+    "outputKeywords": [
+      "Lightning",
+      "Air"
+    ],
+    "fullEffect": "Action: Hurl the flask at a target within 60 feet (ranged attack using your alchemy modifier). On a hit, deals 8d8 lightning damage and prevents reactions until the start of the target's next turn; arcs to up to 2 creatures within 15 feet for half damage. Each extra Lightning keyword adds +1d8 damage."
+  },
+  {
+    "id": "pdf-recipe-drg-acid",
+    "name": "Vitriol Solvent",
+    "pdfName": "Vitriol Solvent",
+    "type": "herbalAlchemy",
+    "tableName": "Dragon Breath Alchemy",
+    "tool": "Alchemist's supplies",
+    "outputType": "Oil",
+    "rarity": "Very Rare",
+    "requiredKeywords": [
+      "Acid",
+      "Acid",
+      "Transformation",
+      "Arcane"
+    ],
+    "outputKeywords": [
+      "Acid",
+      "Transformation"
+    ],
+    "fullEffect": "Action: Coat a weapon or launch a 20-foot line. Targets must make a DC 16 Dexterity saving throw, taking 7d6 acid damage and a -2 AC penalty until repaired or cured on a failed save (half damage, no AC penalty on success). Each extra Acid keyword adds +1d6 damage."
+  },
+  {
+    "id": "pdf-recipe-drg-poison",
+    "name": "Wyrmrot Distillate",
+    "pdfName": "Wyrmrot Distillate",
+    "type": "herbalAlchemy",
+    "tableName": "Dragon Breath Alchemy",
+    "tool": "Alchemist's supplies",
+    "outputType": "Poison",
+    "rarity": "Very Rare",
+    "requiredKeywords": [
+      "Poison",
+      "Poison",
+      "Creature",
+      "Arcane"
+    ],
+    "outputKeywords": [
+      "Poison",
+      "Creature"
+    ],
+    "fullEffect": "Action: Vaporize or administer within 15 feet. Targets must make a DC 16 Constitution saving throw, taking 8d6 poison damage and gaining the poisoned condition with disadvantage on attacks for 1 minute (repeat save at end of each turn; half damage, no condition on success). Each extra Poison keyword adds +1d6 damage."
+  },
+  {
+    "id": "pdf-recipe-drg-necrotic",
+    "name": "Graveash Tincture",
+    "pdfName": "Graveash Tincture",
+    "type": "herbalAlchemy",
+    "tableName": "Dragon Breath Alchemy",
+    "tool": "Alchemist's supplies",
+    "outputType": "Elixir",
+    "rarity": "Legendary",
+    "requiredKeywords": [
+      "Necrotic",
+      "Necrotic",
+      "Life",
+      "Arcane"
+    ],
+    "outputKeywords": [
+      "Necrotic",
+      "Life"
+    ],
+    "fullEffect": "Action: Unleash a 30-foot cone of necrotic mist. Creatures must make a DC 18 Constitution saving throw, taking 8d8 necrotic damage and reducing max HP by half the damage taken until a long rest (half damage, no reduction on success). You gain temporary HP equal to 2d8 + your alchemy modifier. Each extra Necrotic keyword adds +1d8 damage."
+  },
+  {
+    "id": "pdf-recipe-drg-radiant",
+    "name": "Sunflare Censer",
+    "pdfName": "Sunflare Censer",
+    "type": "herbalAlchemy",
+    "tableName": "Dragon Breath Alchemy",
+    "tool": "Alchemist's supplies",
+    "outputType": "Bomb",
+    "rarity": "Legendary",
+    "requiredKeywords": [
+      "Radiant",
+      "Radiant",
+      "Protection",
+      "Arcane"
+    ],
+    "outputKeywords": [
+      "Radiant",
+      "Protection"
+    ],
+    "fullEffect": "Action: Detonate a 20-foot radius burst of searing light within 60 feet. Creatures must make a DC 18 Constitution saving throw, taking 8d8 radiant damage and becoming blinded until the end of their next turn (half damage, no blind on success); undead and fiends have disadvantage. Each extra Radiant keyword adds +1d8 damage."
+  },
+  {
+    "id": "pdf-recipe-drg-force",
+    "name": "Aether Resonance",
+    "pdfName": "Aether Resonance",
+    "type": "herbalAlchemy",
+    "tableName": "Dragon Breath Alchemy",
+    "tool": "Alchemist's supplies",
+    "outputType": "Elixir",
+    "rarity": "Legendary",
+    "requiredKeywords": [
+      "Force",
+      "Force",
+      "Phase",
+      "Arcane"
+    ],
+    "outputKeywords": [
+      "Force",
+      "Phase"
+    ],
+    "fullEffect": "Action: Fire a 60-foot line of compressed gravity. Targets must make a DC 18 Strength saving throw, taking 7d10 force damage and being pushed 20 feet and knocked prone (half damage, no push/prone on success). Each extra Force keyword adds +1d10 damage."
+  },
+  {
+    "id": "pdf-recipe-drg-thunder",
+    "name": "Tempest Bell Phial",
+    "pdfName": "Tempest Bell Phial",
+    "type": "herbalAlchemy",
+    "tableName": "Dragon Breath Alchemy",
+    "tool": "Alchemist's supplies",
+    "outputType": "Bomb",
+    "rarity": "Very Rare",
+    "requiredKeywords": [
+      "Thunder",
+      "Thunder",
+      "Air",
+      "Force"
+    ],
+    "outputKeywords": [
+      "Thunder",
+      "Force"
+    ],
+    "fullEffect": "Action: Shatter within 40 feet for a 20-foot radius concussive boom audible up to 300 feet. Creatures must make a DC 16 Constitution saving throw, taking 7d8 thunder damage and becoming deafened for 1 minute (half damage, no deafened on success); structures and crystalline objects take double damage. Each extra Air keyword adds +1d8 damage."
+  },
+  {
+    "id": "pdf-recipe-drg-psychic",
+    "name": "Mindscorch Balm",
+    "pdfName": "Mindscorch Balm",
+    "type": "herbalAlchemy",
+    "tableName": "Dragon Breath Alchemy",
+    "tool": "Alchemist's supplies",
+    "outputType": "Salve",
+    "rarity": "Legendary",
+    "requiredKeywords": [
+      "Mind",
+      "Mind",
+      "Force",
+      "Arcane"
+    ],
+    "outputKeywords": [
+      "Mind",
+      "Force"
+    ],
+    "fullEffect": "Action: Project a 30-foot cone of psychic static. Targets must make a DC 18 Intelligence saving throw, taking 8d8 psychic damage and becoming frightened for 1 minute (repeat save at end of each turn; half damage, no frightened on success). Each extra Mind keyword adds +1d8 damage."
+  },
+  {
+    "id": "pdf-recipe-004-herbal",
+    "name": "Potion of Maximum Power",
+    "pdfName": "Potion of Maximum Power",
+    "type": "herbalAlchemy",
+    "tableName": "Herbal Alchemy",
+    "tool": "Alchemist's supplies",
+    "outputType": "Potion",
+    "rarity": "Rare",
+    "requiredKeywords": [
+      "Arcane",
+      "Arcane",
+      "Force",
+      "Transformation"
+    ],
+    "outputKeywords": [
+      "Arcane",
+      "Force"
+    ],
+    "fullEffect": "First damage-dealing spell of 4th level or lower cast within 1 minute uses the maximum value for each damage die."
+  },
+  {
+    "id": "pdf-recipe-016-herbal",
+    "name": "Potion of Hill Giant Strength",
+    "pdfName": "Potion of Hill Giant Strength",
+    "type": "herbalAlchemy",
+    "tableName": "Herbal Alchemy",
+    "tool": "Alchemist's supplies",
+    "outputType": "Potion",
+    "rarity": "Uncommon",
+    "requiredKeywords": [
+      "Force",
+      "Earth",
+      "Life"
+    ],
+    "outputKeywords": [
+      "Force",
+      "Earth"
+    ],
+    "fullEffect": "Strength score becomes 21 for 1 hour."
+  },
+  {
+    "id": "pdf-recipe-017-herbal",
+    "name": "Potion of Frost Giant Strength",
+    "pdfName": "Potion of Frost Giant Strength",
+    "type": "herbalAlchemy",
+    "tableName": "Herbal Alchemy",
+    "tool": "Alchemist's supplies",
+    "outputType": "Potion",
+    "rarity": "Rare",
+    "requiredKeywords": [
+      "Force",
+      "Cold",
+      "Earth"
+    ],
+    "outputKeywords": [
+      "Force",
+      "Cold"
+    ],
+    "fullEffect": "Strength score becomes 23 for 1 hour."
+  },
+  {
+    "id": "pdf-recipe-018-herbal",
+    "name": "Potion of Stone Giant Strength",
+    "pdfName": "Potion of Stone Giant Strength",
+    "type": "herbalAlchemy",
+    "tableName": "Herbal Alchemy",
+    "tool": "Alchemist's supplies",
+    "outputType": "Potion",
+    "rarity": "Rare",
+    "requiredKeywords": [
+      "Force",
+      "Earth",
+      "Earth"
+    ],
+    "outputKeywords": [
+      "Force",
+      "Earth"
+    ],
+    "fullEffect": "Strength score becomes 23 for 1 hour."
+  },
+  {
+    "id": "pdf-recipe-019-herbal",
+    "name": "Potion of Fire Giant Strength",
+    "pdfName": "Potion of Fire Giant Strength",
+    "type": "herbalAlchemy",
+    "tableName": "Herbal Alchemy",
+    "tool": "Alchemist's supplies",
+    "outputType": "Potion",
+    "rarity": "Rare",
+    "requiredKeywords": [
+      "Force",
+      "Fire",
+      "Earth"
+    ],
+    "outputKeywords": [
+      "Force",
+      "Fire"
+    ],
+    "fullEffect": "Strength score becomes 25 for 1 hour."
+  },
+  {
+    "id": "pdf-recipe-020-herbal",
+    "name": "Potion of Cloud Giant Strength",
+    "pdfName": "Potion of Cloud Giant Strength",
+    "type": "herbalAlchemy",
+    "tableName": "Herbal Alchemy",
+    "tool": "Alchemist's supplies",
+    "outputType": "Potion",
+    "rarity": "Very Rare",
+    "requiredKeywords": [
+      "Force",
+      "Air",
+      "Earth",
+      "Arcane"
+    ],
+    "outputKeywords": [
+      "Force",
+      "Air"
+    ],
+    "fullEffect": "Strength score becomes 27 for 1 hour."
+  },
+  {
+    "id": "pdf-recipe-021-herbal",
+    "name": "Potion of Storm Giant Strength",
+    "pdfName": "Potion of Storm Giant Strength",
+    "type": "herbalAlchemy",
+    "tableName": "Herbal Alchemy",
+    "tool": "Alchemist's supplies",
+    "outputType": "Potion",
+    "rarity": "Legendary",
+    "requiredKeywords": [
+      "Force",
+      "Lightning",
+      "Water",
+      "Arcane"
+    ],
+    "outputKeywords": [
+      "Force",
+      "Lightning"
+    ],
+    "fullEffect": "Strength score becomes 29 for 1 hour."
+  },
+  {
+    "id": "pdf-recipe-023-herbal",
+    "name": "Potion of Greater Healing",
+    "pdfName": "Potion of Greater Healing",
+    "type": "herbalAlchemy",
+    "tableName": "Herbal Alchemy",
+    "tool": "Alchemist's supplies",
+    "outputType": "Potion",
+    "rarity": "Uncommon",
+    "requiredKeywords": [
+      "Life",
+      "Life",
+      "Life"
+    ],
+    "outputKeywords": [
+      "Life"
+    ],
+    "fullEffect": "Regains 4d4 + 4 HP."
+  },
+  {
+    "id": "pdf-recipe-024-herbal",
+    "name": "Potion of Superior Healing",
+    "pdfName": "Potion of Superior Healing",
+    "type": "herbalAlchemy",
+    "tableName": "Herbal Alchemy",
+    "tool": "Alchemist's supplies",
+    "outputType": "Potion",
+    "rarity": "Rare",
+    "requiredKeywords": [
+      "Life",
+      "Life",
+      "Life",
+      "Arcane"
+    ],
+    "outputKeywords": [
+      "Life"
+    ],
+    "fullEffect": "Regains 8d4 + 8 HP."
+  },
+  {
+    "id": "pdf-recipe-025-herbal",
+    "name": "Potion of Supreme Healing",
+    "pdfName": "Potion of Supreme Healing",
+    "type": "herbalAlchemy",
+    "tableName": "Herbal Alchemy",
+    "tool": "Alchemist's supplies",
+    "outputType": "Potion",
+    "rarity": "Very Rare",
+    "requiredKeywords": [
+      "Life",
+      "Life",
+      "Life",
+      "Arcane",
+      "Arcane"
+    ],
+    "outputKeywords": [
+      "Life"
+    ],
+    "fullEffect": "Regains 10d4 + 20 HP."
+  },
+  {
+    "id": "pdf-recipe-rej-001",
+    "name": "Potion of Rejuvenation",
+    "pdfName": "Potion of Rejuvenation",
+    "type": "herbalAlchemy",
+    "tableName": "Herbal Alchemy",
+    "tool": "Alchemist's supplies",
+    "outputType": "Potion",
+    "rarity": "Uncommon",
+    "requiredKeywords": [
+      "Life",
+      "Life",
+      "Arcane"
+    ],
+    "outputKeywords": [
+      "Life",
+      "Arcane"
+    ],
+    "fullEffect": "Regain 3d4 + 3 Hit Points and one expended 1st-level spell slot. The magenta liquid glows faintly from within."
+  },
+  {
+    "id": "pdf-recipe-rej-002",
+    "name": "Potion of Rejuvenation (Greater)",
+    "pdfName": "Potion of Rejuvenation (Greater)",
+    "type": "herbalAlchemy",
+    "tableName": "Herbal Alchemy",
+    "tool": "Alchemist's supplies",
+    "outputType": "Potion",
+    "rarity": "Rare",
+    "requiredKeywords": [
+      "Life",
+      "Life",
+      "Life",
+      "Arcane",
+      "Arcane"
+    ],
+    "outputKeywords": [
+      "Life",
+      "Arcane"
+    ],
+    "fullEffect": "Regain 6d4 + 6 Hit Points and one expended spell slot of 1st to 3rd level (your choice). The magenta liquid glows faintly from within. (Source: WoW, p. 111)"
+  },
+  {
+    "id": "pdf-recipe-rej-003",
+    "name": "Potion of Rejuvenation (Superior)",
+    "pdfName": "Potion of Rejuvenation (Superior)",
+    "type": "herbalAlchemy",
+    "tableName": "Herbal Alchemy",
+    "tool": "Alchemist's supplies",
+    "outputType": "Potion",
+    "rarity": "Very Rare",
+    "requiredKeywords": [
+      "Life",
+      "Life",
+      "Life",
+      "Life",
+      "Arcane",
+      "Arcane",
+      "Arcane"
+    ],
+    "outputKeywords": [
+      "Life",
+      "Arcane"
+    ],
+    "fullEffect": "Regain 9d4 + 9 Hit Points and one expended spell slot of 1st to 5th level (your choice). The magenta liquid glows faintly from within. (Source: WoW, p. 111)"
+  },
+  {
+    "id": "rec-syn-003",
+    "name": "Necrotic Soul-Salt",
+    "pdfName": "Necrotic Soul-Salt",
+    "type": "Intermediate",
+    "tableName": "Synthesis Loops",
+    "tool": "Alchemist's supplies",
+    "outputType": "Intermediate",
+    "rarity": "Rare",
+    "requiredKeywords": [
+      "Necrotic",
+      "Earth",
+      "Water",
+      "Protection"
+    ],
+    "outputKeywords": [
+      "Arcane",
+      "Necrotic"
+    ],
+    "fullEffect": "Distills decay and mineral ash into a stabilizing catalyst granting [Arcane] and [Necrotic] for high-tier crafts."
+  },
+  {
+    "id": "rec-syn-004",
+    "name": "Aegis Resin",
+    "pdfName": "Aegis Resin",
+    "type": "Intermediate",
+    "tableName": "Synthesis Loops",
+    "tool": "Herbalism kit",
+    "outputType": "Intermediate",
+    "rarity": "Uncommon",
+    "requiredKeywords": [
+      "Life",
+      "Earth",
+      "Water",
+      "Air"
+    ],
+    "outputKeywords": [
+      "Protection",
+      "Life"
+    ],
+    "fullEffect": "Concentrates restorative sap and stone-dust into a warded resin granting [Protection] and [Life]."
   }
 ]

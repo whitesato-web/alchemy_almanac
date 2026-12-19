@@ -1243,7 +1243,7 @@ function validateBackup(value) {
 			keywordCount < 1 || keywordCount > 9 ||
 			normalizeKeywords(recipe && (recipe.requiredKeywords || recipe.keywordPool))
 				.some(keyword => normalizeName(keyword) === 'any') ||
-			!['potion', 'throwable', 'oil', 'gear', 'intermediate'].includes(outputType) ||
+			!['potion', 'throwable', 'oil', 'gear', 'intermediate', 'poison', 'elixir', 'bomb', 'salve'].includes(outputType) ||
 			(outputType === 'intermediate' &&
 				(productKeywordCount < 1 || productKeywordCount > 4)) ||
 			(outputType !== 'intermediate' && productKeywordCount > 4)) {
